@@ -1,6 +1,6 @@
 ---
 title: "Plans and billing"
-description: "Your Resk plan, invoices and payment method."
+description: "See your Resk plan and usage, choose or change a plan, set how you pay Resk and download your invoices."
 ---
 
 **Where to find it:** **Settings > Billing**
@@ -9,8 +9,87 @@ description: "Your Resk plan, invoices and payment method."
   <img src="/images/account/billing.jpg" alt="Plans and billing screen in Resk" />
 </Frame>
 
-## What you can do here
+Billing shows the Resk plan your business is on, what you have used this month, how you pay Resk and every invoice Resk has sent you. Only the owner can see it. Anyone else who opens it sees **Only the owner can see billing.**
 
-- See your plan
-- Download invoices
-- Change your payment method
+## What you see
+
+- **Plan**: your current plan. On **Free** you see your allowance meters (for example **Phone agent minutes** and **Emails this month**), how many calls the phone agent takes at once, which areas are **Limited** and which are **Not included**. On a paid plan you see the plan name, its price, its status and your **Next charge** with the date and a line for each part of the charge.
+- **How you pay Resk**: the payment method Resk charges. Only shows once you have a paid plan.
+- **This month**: your usage against the plan allowance, and your **Extra use limit**.
+- **Invoices**: every Resk invoice, with its period, number, status, total and a **PDF** button.
+- **Recent ad payments**: only shows if you have topped up an ads wallet. These Stripe top-ups and refunds are separate from your plan.
+
+## Upgrade from Free
+
+<Steps>
+  <Step title="Open the plans">
+    In the **Plan** card, select **Upgrade**. The **Choose your plan** window shows the two paid plans side by side. Select **See everything included** to read the full list for each.
+  </Step>
+  <Step title="Pick a plan">
+    Select **Choose Essentials**, or the choose button on the other plan.
+  </Step>
+  <Step title="Add a card or bank account">
+    Enter a card or a bank account for SEPA payments, then select **Start free month**.
+  </Step>
+</Steps>
+
+Every paid plan starts with a free month. Nothing is charged on the day you upgrade. After the free month, the card or bank account is charged each month.
+
+## Change plan
+
+<Steps>
+  <Step title="Open the plans">
+    In the **Plan** card, select **Change plan**.
+  </Step>
+  <Step title="Pick the new plan">
+    Choose the plan you want. Resk shows what the switch does before you confirm.
+  </Step>
+  <Step title="Confirm">
+    Select **Switch to** and the plan name.
+  </Step>
+</Steps>
+
+<Note>
+During your free month, the new plan starts straight away and your free month still ends on the same date. After that, a change starts on the 1st of next month and the current month stays on your old plan. To undo a change you have planned, open **Change plan** again and choose **Keep** on your current plan.
+</Note>
+
+You do not need a new card to change plan. The card or Mollie balance you already use keeps paying.
+
+## Choose how you pay Resk
+
+In **How you pay Resk**, pick one of two methods:
+
+- **From my Mollie balance**: Resk takes its fees from your Mollie sales, so no card is needed. This needs Mollie linked in [Connect](/intelligence/connect/mollie). If Mollie needs another permission, select **Reconnect Mollie**. The first time, tick the consent box, then select **Use my Mollie balance**. To go back, select **Stop paying from Mollie**.
+- **Card or bank (SEPA)**: select **Add card or bank** (or **Change card or bank** if one is saved) and enter the details, then **Save card**. If you already saved a card, select **Pay with** and the card to switch back to it.
+
+A change of method applies from your next charge. If you see **Add a payment method before your free month ends**, add one now so your plan keeps running.
+
+## Set an extra use limit
+
+If you go past your plan's allowance for phone minutes or AI use, Resk adds the extra to your bill. The **Extra use limit** caps that amount each month.
+
+1. In **This month**, type a whole number of euros from 0 to 500.
+2. Select **Save limit**.
+
+When you reach the limit, extra use stops until next month.
+
+## Download an invoice
+
+In **Invoices**, select **PDF** next to the invoice. It opens in a new tab, where you can save or print it. An invoice that still needs paying shows its status in red.
+
+## If a bill is overdue
+
+When a Resk bill is overdue, a notice appears at the top of the dashboard with a **Pay now** button. Only the owner can pay it. If it stays unpaid, Manager actions and Growth sends are paused until it is paid. Guest ordering, payments, bookings and the till keep working.
+
+<Warning>
+Paused areas stay readable, but you cannot send campaigns or run Manager actions until the bill is paid.
+</Warning>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Business settings" href="/account/business-settings">Name, address, hours and sites.</Card>
+  <Card title="Mollie" href="/intelligence/connect/mollie">Link Mollie to pay Resk from your sales.</Card>
+  <Card title="Team" href="/account/team">Invite people and manage their access.</Card>
+  <Card title="Contact support" href="/account/contact">Questions about a charge.</Card>
+</Columns>

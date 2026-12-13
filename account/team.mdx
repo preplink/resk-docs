@@ -1,16 +1,95 @@
 ---
 title: "Team"
-description: "Invite people and manage their access."
+description: "Invite people to your Resk dashboard, choose what they can open, suspend or remove them, and see who changed what."
 ---
 
-**Where to find it:** Sidebar > **Team** (`/settings/team`)
+**Where to find it:** Sidebar > **Team**
 
 <Frame>
   <img src="/images/account/team.jpg" alt="Team screen in Resk" />
 </Frame>
 
-## What you can do here
+Team is where you manage everyone who signs in to the Resk dashboard. Owners and admins can do everything. Staff only get the areas you choose for them. You can also select **Invite** next to **Team** in the sidebar to jump straight to the invite form.
 
-- Invite a team member
-- Remove someone
-- See team activity
+## What you see
+
+Team has four tabs:
+
+- **People**: everyone with a Resk login. The top row counts **People**, **Active**, **Invited**, **Admins** and **Staff**. Use **Find a person** to search the list.
+- **Cashiers**: till-only staff who sign in with a PIN. See [Cashiers](/account/cashiers).
+- **Roles**: named sets of access you can give in one step. See [Roles and permissions](/account/roles).
+- **Activity**: a log of sensitive changes such as voids, refunds and access changes.
+
+If your business is part of a group, **People** also shows **Group roles** and **My group brief** below the list.
+
+## Invite someone
+
+<Steps>
+  <Step title="Open the invite form">
+    Select **Invite someone**.
+  </Step>
+  <Step title="Enter their details">
+    Enter their **Name** and **Email**.
+  </Step>
+  <Step title="Choose what they can do">
+    Under **Start from a role**, pick a job to fill in the areas for you. Then, under **What can they do?**, pick **Admin** for everything including the team, billing and settings, one of **Your saved roles**, or **Custom** to choose a role for each area yourself.
+  </Step>
+  <Step title="Set an end date (optional)">
+    Tick **End their access on a date** and set **Access ends** for temporary staff. They are signed out automatically at that time.
+  </Step>
+  <Step title="Check and send">
+    Read the summary of what they will be able to do, then select **Send invite**.
+  </Step>
+</Steps>
+
+<Note>
+**Send invite** stays disabled until you choose what they can do. With **Custom**, choose a role for at least one area.
+</Note>
+
+## Change someone's access
+
+1. Select **View** on the person's row.
+2. Under **Details**, change their **Name**, **Business role** (**Admin** or **Staff**) or **Access expires**, then select **Save details**.
+3. For staff, choose a role for each area under **Areas**, then select **Save areas**.
+
+Admins already have every area. To pick areas for someone, set their business role to **Staff** first.
+
+<Note>
+You cannot change your own access here, and the owner is protected from changes. If you only have view access, ask an administrator.
+</Note>
+
+## Suspend or remove someone
+
+Select **View** on the person's row, then:
+
+- **Suspend**: they cannot sign in until you select **Reactivate**.
+- **Remove**: they lose access straight away. You can invite them again later.
+
+Confirm the action to finish.
+
+## Export the team list
+
+Select **Export visible people** at the bottom of the list. The export includes the people currently shown, so search first to export a subset. It lists name, email, role, status and access expiry.
+
+## Add a group role
+
+If you run several sites as a group, **Group roles** lists people who work across sites.
+
+1. Select **Add group role**.
+2. Enter their **Email** and pick a role: **Group admin** runs every site or only the sites you pick, and **Area manager** handles the day-to-day running of the sites you pick.
+3. Tick the sites they cover. Leave every site unticked to cover all sites. An area manager needs at least one site.
+4. Select **Add**.
+
+Use **Change** or **Remove** on a row to update it. Anyone who loses a site is signed out of it.
+
+## Check team activity
+
+Open the **Activity** tab to see sensitive changes across the business. Use the filter to show **Everything**, **Voided orders**, **Refunds**, **Access changes**, **Suspensions** or **Removals**. Select **Show changes** on an entry for the details, and **Older** or **Newer** to page through.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Roles and permissions" href="/account/roles">Create named sets of access.</Card>
+  <Card title="Cashiers" href="/account/cashiers">Till-only staff and their PINs.</Card>
+  <Card title="Multiple sites" href="/get-started/multiple-sites">Run several venues or shops.</Card>
+</Columns>

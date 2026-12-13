@@ -1,6 +1,6 @@
 ---
 title: "Orders"
-description: "Every order from the till, website, QR and delivery apps."
+description: "Run live orders from the board, search every past order, take an order by hand, and refund, cancel or reprint any order."
 ---
 
 **Where to find it:** Sidebar > **Orders** (`/orders`)
@@ -9,8 +9,178 @@ description: "Every order from the till, website, QR and delivery apps."
   <img src="/images/restaurant/orders.jpg" alt="Orders screen in Resk" />
 </Frame>
 
-## What you can do here
+Orders holds every order your restaurant takes: till orders, website and table QR orders, phone orders, orders you type in yourself and delivery app orders. Front of house and managers use the **Live** board during service, and owners use **All orders** to look things up, refund and export.
 
-- Find and open any order
-- Create an order
-- Refund or change an order
+## What you see
+
+Three tabs sit at the top, with **New order** on the right.
+
+- **Live**: the board of open orders for today, one column per next step. The tab shows a count when orders are waiting to be accepted.
+- **All orders**: every order, with search, filters, dates and export.
+- **Abandoned**: unpaid checkouts that never finished. A guest's unpaid online checkout shows here, and so does any unpaid draft left open for more than 30 minutes.
+
+If a guest at a table taps "Call staff", a **Guests asking** box appears above the tabs. Tap **On it** to clear the request.
+
+## The Live board
+
+A line above the board counts what is open, for example "3 open · 1 waiting to be accepted, oldest 6 min". The board has five columns:
+
+| Column | What is in it |
+| --- | --- |
+| **Needs accepting** | Website and phone orders, and delivery app orders, that nobody has accepted yet. |
+| **In the kitchen** | Orders sent to the kitchen or being prepared, including till orders. |
+| **Ready** | Orders waiting on the pass for the guest, a server or a driver. |
+| **On the way** | Your own delivery orders that have left with a driver. |
+| **Later** | Paid orders booked for a later time. They go to the kitchen on their own at their release time. |
+
+Each docket shows the order number, how long it has waited, the customer, the order type and table or time, the items, the payment state and the total. The wait time turns to a warning colour when an order sits too long: 8 minutes in **Needs accepting**, 25 in **In the kitchen** and 10 in **Ready**.
+
+A column shows four dockets. If there are more, tap **more in the list** (or the column title) to open **All orders** on today's orders at that stage. Tap **Show every order** to drop that filter.
+
+Open till tickets that have not been sent to the kitchen are not on the board, and neither are training orders.
+
+## Move an order along
+
+Each docket has one button for its next step. Tap it, and the order moves to the next column.
+
+- New website or phone order: **Accept**
+- Sent to the kitchen: **Start preparing**
+- Preparing: **Mark ready**
+- Ready, collection or dine in: **Complete**
+- Ready, delivery: **Out for delivery**, then **Mark delivered**
+- Booked for later: **Start now** sends it to the kitchen early
+
+<Note>
+An online order that is still waiting for payment cannot be prepared. You see "This order is awaiting payment before it can be prepared."
+</Note>
+
+Delivery app orders have their own steps and a **Reject** button. See [Delivery orders](/restaurant/delivery).
+
+## Pause online orders
+
+When the kitchen is full, you can stop new website and table QR orders for a while. At the top of the **Live** tab, **Online orders open** shows three buttons: **10 min**, **20 min** and **30 min**. Tap one to pause. A countdown shows how long is left and which channels the pause reached. Tap **Resume now** to open again early.
+
+Not every business sees this bar. You need permission to move orders to use it.
+
+## Orders left open from earlier days
+
+If orders from before today are still open, a banner shows how many. They are kept off the board so they do not crowd today.
+
+- Tap **Review** to see them in **All orders**.
+- Tap **Clear now**, then **Clear them**, to close them. Paid orders are completed. Unpaid ones are cancelled as never paid, so no money is recorded for them. Each order is filed under the day it was taken, never today.
+
+If end-of-day clearing is switched on for your till, they also close by themselves at your day's cutover time.
+
+## Find an order
+
+<Steps>
+  <Step title="Open All orders">
+    Tap the **All orders** tab.
+  </Step>
+  <Step title="Narrow the list">
+    Type in **Search orders**, or pick an **Order type** (Dine In, Collection, Delivery, or a delivery app) and an **Order status**. **Open** shows every order still in progress.
+  </Step>
+  <Step title="Pick the dates">
+    Tap **Today**, **Last 7 days**, **Last 30 days** or **Any date**, or set **From** and **To**. Both dates are needed for a custom range. Dates use your business time zone.
+  </Step>
+  <Step title="Open the order">
+    Tap a row to open the order. The **...** menu on each row also has the next step, **Print ticket**, **Refund** and **Cancel order** when they apply.
+  </Step>
+</Steps>
+
+Each row shows the order number, when it was placed and where it came from (Till, Website, Table QR, Kiosk, Phone, Manual entry or a delivery app), the customer, items, type, payment, status and total.
+
+## Export orders
+
+On **All orders** or **Abandoned**, tap **Export** and choose **PDF** or **Spreadsheet (CSV)**. The export holds every order that matches your filters and dates, not just the page on screen. Tap the button again to cancel a long export.
+
+## Take an order by hand
+
+Use **New order** for phone orders, walk-ins and larger jobs when you are not at the till.
+
+<Steps>
+  <Step title="Start the order">
+    Tap **New order**. The menu opens on the left and the order on the right.
+  </Step>
+  <Step title="Choose how the guest gets it">
+    Pick **Collection**, **Delivery** or **Dine in**. For **Dine in**, choose the **Table**. **Delivery** only shows if delivery is switched on for your restaurant or you have a delivery partner linked.
+  </Step>
+  <Step title="Add the customer">
+    Type the **Customer** name. Names from recent orders are suggested as you type. The name is needed for collection and delivery. A **Phone** number is needed for delivery.
+  </Step>
+  <Step title="Add items">
+    Search the menu (press `/` to jump to the search) or tap a category, then tap a dish. Dishes with sizes or choices open in place: pick them, add a note if needed and tap **Add**. Use the **+** and **-** buttons on the order to change quantities.
+  </Step>
+  <Step title="Add delivery details">
+    For delivery, type an Eircode or street in **Delivery address** and pick a suggestion, so the driver gets a map pin. If you have more than one delivery partner, choose one under **Delivery partner**.
+  </Step>
+  <Step title="Choose payment">
+    Pick **Pay on collection**, **Pay on delivery** or **Pay at the table**, or **Paid in cash**. For cash, enter **Cash handed over** and Resk shows the change.
+  </Step>
+  <Step title="Place it">
+    Tap **Place order**. Resk opens the new order.
+  </Step>
+</Steps>
+
+The total on this screen comes from your menu prices. Delivery fees, service charge and VAT are added when the order goes in.
+
+<Check>
+If placing the order fails part way, tap **Place order** again. Resk reuses the same order, so nothing is doubled.
+</Check>
+
+## The order page
+
+Opening an order shows its details on the right. At the top are the next step button, **Print ticket** and, when the order has a cash or own-machine card payment, **Change tender**. Below that:
+
+- **Items**: each line with its price, any voided or comped lines with their reason, and the totals.
+- **Kitchen**: when each course or line was sent and how many are done.
+- **Refund**: what was paid, refunded, pending and what can still be refunded, once a refund exists.
+- **Details**: customer, phone, type, when and where, where it came from, placed time, status, payment, delivery fee, tip, VAT basis and the order note.
+- **Deliver to** and **Courier**: for delivery orders. See [Delivery orders](/restaurant/delivery).
+- **Cancel or refund**: the buttons for both.
+
+## Refund an order
+
+<Steps>
+  <Step title="Open the order">
+    Open the order and tap **Refund**.
+  </Step>
+  <Step title="Choose what to refund">
+    Pick **Select items**, **Custom amount** or **Full remaining**.
+  </Step>
+  <Step title="Add a reason">
+    Pick a reason such as "Customer changed their mind" or type your own.
+  </Step>
+  <Step title="Confirm">
+    Tap the **Refund** button, which shows the amount. Check the order afterwards for the refund's status.
+  </Step>
+</Steps>
+
+<Note>
+Refunds open once the order is completed. Only one refund can wait on the card provider at a time: while one is pending, **Refund** pauses and says why.
+</Note>
+
+## Cancel an order
+
+Open the order and tap **Cancel order**, then confirm. You can cancel an order until it is completed, except while it is out for delivery. Delivery app orders are cancelled in the app, not here.
+
+<Warning>
+Cancelling does not refund money. If the guest already paid, process the refund separately.
+</Warning>
+
+## Change how an order was paid
+
+If staff rang up cash when the guest paid by card on your own machine, or the other way round, open the order and tap **Change tender**. Pick the payment, type why in **Why**, choose a drawer if Resk asks, and tap **Change to** cash or card.
+
+## Print a ticket
+
+Open the order, or use the row's **...** menu, and tap **Print ticket**. The receipt comes from the saved order, refunds included.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Delivery orders" href="/restaurant/delivery">Delivery app orders, drivers and couriers.</Card>
+  <Card title="Catering and bulk orders" href="/restaurant/catering">Large orders and event jobs.</Card>
+  <Card title="Menu" href="/restaurant/menu">The dishes you add to orders.</Card>
+  <Card title="Money" href="/restaurant/money">Takings, payments and cash-ups.</Card>
+</Columns>

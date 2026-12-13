@@ -1,6 +1,6 @@
 ---
 title: "Inventory"
-description: "Stock levels, counts, movements and stock requests."
+description: "Stock levels at each location, counts, every stock movement, transfers and requests between shops, and batches."
 ---
 
 **Where to find it:** Sidebar > **Inventory** (`/inventory`)
@@ -9,9 +9,76 @@ description: "Stock levels, counts, movements and stock requests."
   <img src="/images/retail/inventory.jpg" alt="Inventory screen in Resk" />
 </Frame>
 
-## What you can do here
+Inventory shows what you have in each location, what is running low and what is moving. Shop managers use it to keep stock right, count shelves and move stock between locations.
 
-- Do a count walk
-- See every stock movement
-- Request stock between locations
-- Track batches and provenance
+## What you see
+
+The tabs across the top are **Stock**, **Orders**, **Receive stock**, **Suppliers**, **Supplier stock**, **Delivery dockets**, **Batches**, **Counts**, **Movements**, **Activity**, **Labels** and **Settings**. If your business has several shops, you also see **Store transfers**, **Stock across sites** and **Transfer requests**. A number on a tab shows something to act on, such as low stock or draft orders. The location you are looking at shows at the right.
+
+On **Stock**:
+
+- **Available to sell**: units free to sell. Units held for orders are not counted.
+- **Low stock** and **Out of stock**: products below their low-stock level or at zero. Click **more** to see them all.
+- **Stock value**: on hand at cost. The full valuation is in Performance.
+
+The table shows each product's **Zone**, **On hand**, **Available**, **Level**, **Cover**, stock **Elsewhere**, **Value at cost** and **Status**. The **Level** bar shows available stock against target; the notch is the reorder minimum. **Cover** is how long stock lasts against the sales forecast. Filter by zone and status (for example **All stock**, **Low stock**), or search by product, SKU or barcode.
+
+## Correct stock
+
+Tick products and click **Adjust stock**. Type what is on the shelf and pick a reason. On hand becomes that number and the difference goes to **Activity**. Lot quantities do not change.
+
+The same bar has **Transfer**, **Reorder** (adds to a draft supplier order) and **Set low-stock level**. Click a product to open its drawer, where you can **Print label**, adjust stock or record wastage for that one item.
+
+## Do a count walk
+
+<Steps>
+  <Step title="Open Counts">
+    Go to **Counts**. Each zone (for example Stockroom) has a card showing when it was **Last counted** and its **Variance**.
+  </Step>
+  <Step title="Start the count">
+    Click **Start count** on a zone.
+  </Step>
+  <Step title="Scan or type">
+    Scan each item: an item barcode adds one, a box barcode adds that box size. Or type the count on each line. **Skip line** leaves a line for later.
+  </Step>
+  <Step title="Submit">
+    Click **Submit count**. On hand becomes what you counted.
+  </Step>
+</Steps>
+
+The cards show **Shrink found** (counted minus expected, at cost) and **Zones not counted**. **History** lists past counts. Click **Edit zones** to change zones and their walk order.
+
+<Note>Counts change on-hand totals only. Lot quantities follow deliveries and wastage.</Note>
+
+## See every stock movement
+
+- **Movements** lists where goods came from and where they went, with supplier and cost. Click a row to trace the stock back to its supplier and lot. Reservations do not move goods, so they are not listed.
+- **Activity** lists every unit in or out of a location, newest first: received, written off, returned to stock, and corrections from counts, imports and manual changes. Filter by type and location. **Bulk changes** shows one line per bulk edit.
+
+Use **Record wastage** or **Adjust stock** from either list.
+
+## Move stock between locations
+
+Click **Move stock** on the **Stock** tab. Choose **From** and **To**, add products and the quantity to send, and pick a **Batch** if you need a specific one. The stock leaves when you send and lands when the other location receives it. Open transfers are on **Orders** under **Transfers**.
+
+## Request stock from another shop
+
+If your business has several shops:
+
+- **Store transfers** shows stock **Incoming** to this shop and **Outgoing** from it. Click **Receive** when a delivery arrives and count what came; anything short stays open until it arrives or you close it.
+- Click **Ask our warehouse** to request stock. Nothing moves until they send it.
+- At the warehouse, **Requests to fill** lists what your shops asked for. **Accept** can hold the stock, then **Send now** sends it as a store transfer. **Decline** tells the shop why.
+- **Transfer requests** is for moves that need approval from each site.
+
+## Track batches
+
+**Batches** lists lots with the soonest expiry first, so you put the oldest out front. Cards show units expired on the shelf and expiring soon. Write off expired lots from here. Lots appear when you receive products that track expiry. See [Batches, trace and recall](/wholesale/batches) for how batch codes work.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Goods in and suppliers" href="/retail/goods-in">Receive deliveries and order from suppliers.</Card>
+  <Card title="Products" href="/retail/products">Your catalogue and prices.</Card>
+  <Card title="Labels" href="/retail/labels">Design and print labels.</Card>
+  <Card title="Stock at the till" href="/till/stock-at-the-till">What the till does with stock.</Card>
+</Columns>

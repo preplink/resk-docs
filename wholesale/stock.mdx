@@ -1,6 +1,6 @@
 ---
 title: "Stock levels and receiving"
-description: "Stock levels, receiving and purchase orders."
+description: "Check stock at each location, book supplier deliveries in, raise purchase orders and move stock between locations."
 ---
 
 **Where to find it:** **Wholesale > Stock**
@@ -9,8 +9,65 @@ description: "Stock levels, receiving and purchase orders."
   <img src="/images/wholesale/stock.jpg" alt="Stock levels and receiving screen in Resk" />
 </Frame>
 
-## What you can do here
+The **Stock** group in the Wholesale sidebar holds the same stock tools as **Inventory** in the main dashboard, so the warehouse team never leaves Wholesale. This page covers **Stock levels**, **Receive stock**, **Purchase orders** and **Suppliers**. Batches, counts, movements and labels have their own pages.
 
-- Check stock levels
-- Receive stock
-- Raise a purchase order
+## Stock levels
+
+Pick a location at the top, or **All locations**. The cards show:
+
+- **Available to sell**: units free to sell. Units reserved for trade orders or on hold are not available.
+- **Low stock** and **Out of stock**: the products below their low-stock level or at zero.
+- **Stock value**: on hand at cost.
+
+The table lists each product with its **Zone**, **On hand**, **Available** (and how many are held), a **Level** bar, **Cover**, stock **Elsewhere**, **Value at cost** and **Status**. The bar shows available stock against target; the notch is the reorder minimum. **Cover** is how long the stock lasts against the sales forecast. Filter by zone and stock status, or search by product, SKU or barcode. Click a product to see its lots, suppliers and stock history.
+
+### Change stock for several products
+
+Tick products in the table, then choose **Adjust stock**, **Transfer**, **Reorder** (adds them to a draft purchase order) or **Set low-stock level**. **Export CSV** downloads the selection.
+
+**Adjust stock** sets on hand to exactly the number you type. The difference is written to **Activity** with your reason. Lot quantities do not change.
+
+### Move stock between locations
+
+Click **Move stock**, choose **From** and **To**, add each product and the quantity to **Send**, and pick the **Batch** to send if you need a specific delivery. Stock leaves when you send and lands when the other location receives what arrived.
+
+## Receive stock
+
+<Steps>
+  <Step title="Start the delivery">
+    Open **Receive stock**. Choose the **Supplier**, the **Location** the stock goes to, the **Delivery reference** (docket number) and, if you ordered it, the **Purchase order**.
+  </Step>
+  <Step title="Add the lines">
+    Scan or search each product. Enter the **Quantity**, the **Batch** number from the pack, the date on the pack, the **Cost each** and any **Damaged** units. Cost fills in from the supplier's last price; change it if the docket differs.
+  </Step>
+  <Step title="Confirm">
+    Add a **Note** if needed and click **Confirm delivery**. Stock goes up straight away and each line becomes a batch with the delivery's batch code.
+  </Step>
+</Steps>
+
+<Check>If **Upload delivery note** shows, upload the supplier's note as a PDF, photo or spreadsheet and Resk fills in the lines for you to check.</Check>
+
+<Note>One delivery can have up to 200 lines, and each product can be on one line only. Book the rest as a second delivery.</Note>
+
+Booked deliveries are listed under **Deliveries** below the form. Search by batch code. Open one to **Print labels** or attach the delivery note. **Reverse** takes every unit of that delivery back out of stock and empties its batches; a matched purchase order goes back to what it was. You must say why.
+
+## Purchase orders
+
+**Purchase orders** has three lists: **Buying orders**, **Reorder suggestions** and **Transfers**.
+
+1. **Reorder suggestions** lists what is low at the location, grouped by each product's preferred supplier. Click **Draft order** next to a supplier, check the lines and click **Create draft**. Someone who can approve sees **Create approved order** instead.
+2. Drafts need a manager's approval. A manager clicks **Approve**.
+3. Place the order with the supplier, then click **Mark as sent**.
+4. When it arrives, click **Receive**, or book it in on **Receive stock** and pick the order under **Purchase order**. Accepted units go on the shelf; damaged and missing units stay off stock and keep the line open.
+
+## Suppliers
+
+**Suppliers** lists everyone you buy from. Open a supplier to see the batches still in stock from them, their orders, invoices and payments.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Batches, trace and recall" href="/wholesale/batches">Batch codes, holds and recalls.</Card>
+  <Card title="Counts and movements" href="/wholesale/counts">Shelf counts and the movement log.</Card>
+  <Card title="Labels" href="/retail/labels">Design and print pack labels.</Card>
+</Columns>

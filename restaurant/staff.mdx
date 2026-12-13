@@ -1,6 +1,6 @@
 ---
 title: "Staff"
-description: "Rota, timesheets, labour cost and payroll."
+description: "Plan the weekly rota, approve timesheets, compare labour cost with sales, set pay and export hours to payroll."
 ---
 
 **Where to find it:** Sidebar > **Staff** (`/staff`)
@@ -9,8 +9,139 @@ description: "Rota, timesheets, labour cost and payroll."
   <img src="/images/restaurant/staff.jpg" alt="Staff screen in Resk" />
 </Frame>
 
-## What you can do here
+Staff is where owners and managers plan who works when, check the hours people actually clocked on the till, and send approved hours to payroll. One week is in view at a time, and the week and tab are kept in the page address, so a shared link opens the same screen.
 
-- Build the rota
-- Approve timesheets
-- See labour cost against sales
+## What you see
+
+The tabs along the top:
+
+- **Rota**: the week grid of shifts, one row per person plus an **Open shifts** row.
+- **Timesheets**: clock-ins, breaks and paid time from the till, with approval. A number beside the tab shows entries still waiting for approval.
+- **Labour**: sales, planned and worked hours, and labour cost for the week.
+- **Staff pay**: each person's pay rate, contracted hours and payroll reference. Only shows to the owner and managers the owner allows to see pay.
+- **Export**: downloads approved hours as a file for your payroll tool.
+- **Team & PINs**: opens your till staff settings. The number beside it is how many active people are on the team.
+
+On the **Rota** tab, four figures sit above the grid:
+
+- **Planned hours**: total rostered hours and how many people are rostered.
+- **Est. labour cost**: the planned cost of the week, and its share of forecast sales when there is a forecast.
+- **On shift now**: who is clocked in on the till right now.
+- **Rota status**: **Nothing planned**, **Draft**, **Partly published** or **Published**. If there are unpublished shifts it shows how many are drafts and says **Ready to publish**.
+
+Your business timezone must be set before the rota and timesheets can show days. If it is missing, Staff shows **Set your business timezone** with a link to **Open business settings**.
+
+## Add a team member
+
+<Steps>
+  <Step title="Open the form">
+    Click **Add staff** at the top right of the **Rota** tab. You can also use **Add staff member** at the bottom of the grid, or **Add staff** on the **Staff pay** tab.
+  </Step>
+  <Step title="Fill in their details">
+    Enter **Name** and pick a **Role** (Server, Kitchen, Cashier, Manager or Inventory). **Email (optional)** is optional. If you can see pay, you can also set **Hourly rate (optional)** and **Contracted hours a week (optional)**.
+  </Step>
+  <Step title="Give them a till PIN">
+    Type a four-digit **Till PIN (4 digits)** and the same digits in **Confirm PIN**. This is the PIN they use to open the till.
+  </Step>
+  <Step title="Confirm with your password">
+    Enter **Your Resk password** and click **Add staff**. They appear on the rota straight away.
+  </Step>
+</Steps>
+
+To change a PIN, permissions or which sites someone can use, go to **Team & PINs**. See [Cashiers](/account/cashiers). People who sign in to the dashboard are managed in [Team](/account/team).
+
+## Build the rota
+
+<Steps>
+  <Step title="Pick the week">
+    Use the arrows beside the week to move back or forward, or click the week to jump to **Last week**, **This week**, **Next week** or **In 2 weeks**. Click **This week** to come back.
+  </Step>
+  <Step title="Add a shift">
+    Click the **+** in a person's day cell, or click **Add shift** at the top. In the dialog, choose **Who**, **Role** and **Day**, then set **Start** and **End** or tap a preset such as 09:00 to 17:00. Add a **Break (minutes)** and an optional **Note**.
+  </Step>
+  <Step title="Save it">
+    Click **Save shift**. The shift shows in the grid marked **Draft** until you publish the week.
+  </Step>
+</Steps>
+
+To move a shift, drag it to another day or another person. It keeps its start time and length. To change or remove a shift, click it: **Edit shift** opens with the same fields, plus **Delete shift** (or **Cancel shift** if it was already published).
+
+A shift that ends earlier than it starts is treated as running past midnight. A shift cannot run longer than a day, and the break must be shorter than the shift.
+
+Use **All roles** and **Find staff...** above the grid to narrow a large team.
+
+<Check>
+**Copy last week** appears when last week had shifts. It adds those shifts to this week as drafts, on the same days and times. Shifts already in this week stay. Nothing goes to staff until you publish.
+</Check>
+
+## Use open shifts
+
+Set **Who** to **Open shift** to add a shift with nobody assigned. It shows in the **Open shifts** row at the top of the grid. Drag it onto a person's row to give it to them.
+
+## Publish the week
+
+When the week has drafts, the top right button reads **Publish week** with the number of drafts. Click it, check the summary and click **Publish**. Staff with a phone number on file get their shifts by text. Resk tells you who has no phone on file so you can tell them yourself. When nothing is left to publish, the button reads **Week published** and is greyed out.
+
+## Approve and fix timesheets
+
+<Steps>
+  <Step title="Open Timesheets">
+    Click **Timesheets**. It opens on the week you were looking at. Change **From** and **To**, or use **Find a person**, to narrow it.
+  </Step>
+  <Step title="Check the hours">
+    **Hours by person** shows worked hours for each day against planned hours, plus **Worked**, **Overtime** and, if you can see pay, **Cost**. Click a day to see its clock entries.
+  </Step>
+  <Step title="Fix an entry if needed">
+    In the day's entries, click **Fix**. Change **Clock in**, **Clock out** or **Break (minutes)**, give a **Reason** and click **Save fix**. The original times stay on the record.
+  </Step>
+  <Step title="Approve">
+    Click **Approve** with the count of entries waiting, then **Approve** in the dialog. When everything is approved the button reads **All approved**.
+  </Step>
+</Steps>
+
+<Note>
+People still clocked in are left out of approval and named in the dialog. A shift still open after 16 hours shows as a **Missed clock-out**: it is left out of paid time and approval until you set the real clock-out time. Fixing an approved entry sends it back for approval.
+</Note>
+
+The four figures at the top are **Paid time** (clocked time minus breaks), **Staff**, **Entries** and **Clocked in now**. **Time entries** lists every clock-in, newest first, and **Export** downloads the list. If you run more than one site, **Hours across sites** shows people who worked at more than one of them.
+
+## Compare labour with sales
+
+The **Labour** tab shows the week you pick. **Hours from** says where worked hours came from: **Clock-ins** on the till or **Entered by hand**. The figures are **Sales** (paid orders for the week), **Worked**, **Labour cost** and **Labour % of sales**. Below, **By day** and **By service** (breakfast, lunch, dinner and so on) break them down with planned and actual cost.
+
+<Note>
+Cost and labour % only show to people who can see pay.
+</Note>
+
+## Set staff pay
+
+On **Staff pay**, click **Edit** beside a person. Choose **By the hour** with an **Hourly rate**, or **Salary** with a **Yearly salary**. Add **Contracted hours a week** (0 to 168) and a **Payroll reference**, which is their employee id in your payroll tool. Click **Save pay**.
+
+If your access does not include pay, the tab says **Pay is private**.
+
+## Export hours to payroll
+
+<Steps>
+  <Step title="Choose the dates">
+    On **Export**, set **From** and **To**. It starts on last week.
+  </Step>
+  <Step title="Choose a format">
+    Pick **CSV**, **BrightPay**, **Thesaurus**, **Sage** or **Xero** under **Format**. CSV works with every payroll tool.
+  </Step>
+  <Step title="Download">
+    Click **Download**. The file has one row per person with ordinary, overtime, Sunday, bank holiday and night hours, and gross pay for hourly staff.
+  </Step>
+</Steps>
+
+<Warning>
+Only approved hours are exported. If nothing in the dates is approved, Resk says so and no file downloads. If someone has no payroll reference, the export names them so you can add it in **Staff pay** first.
+</Warning>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Cashiers" href="/account/cashiers">Till PINs and permissions.</Card>
+  <Card title="Team" href="/account/team">Who can sign in to the dashboard.</Card>
+  <Card title="Shifts on the till" href="/till/shifts">Clocking in and out.</Card>
+  <Card title="Money" href="/restaurant/money">Takings and cash-ups.</Card>
+</Columns>

@@ -1,13 +1,83 @@
 ---
 title: "Shifts and cash drawer"
-description: "Open and close shifts, count cash, and print X and Z reports."
+description: "Clock in and out, open the register with a float, record cash in and out, count up at close, and print X and Z reports."
 ---
 
-**Where to find it:** Till > **More > My shift / Cash drawer**
+**Where to find it:** Till > **More > Cash drawer** and **More > Print reports**
 
-## What you can do here
+Two things run through a day on the till: your own shift (clocking in and out) and the register (the cash drawer, its float and its count). Each till has its own drawer, float and Z report, so closing one leaves the others selling.
 
-- Open and close a shift
-- Count the cash drawer
-- Print X and Z reports
-- Look up sales history
+## Clock in and out
+
+- **Clock in**: on the staff screen, tap **Clock in or out**, tap your name and enter your PIN. Or, once signed in, open the account menu and tap **Clock in**. If **Clock in at sign-in** is on in Features, signing in with your PIN starts your shift by itself.
+- **Take a break**: open the account menu and tap **Break**. The till locks while the break clock runs. When you sign back in, the till offers **End break and continue**.
+- **End your shift**: open the account menu and tap **End shift**. This clocks you out and signs you out, so the next person can sign in.
+
+## Open the register
+
+<Steps>
+  <Step title="Start">
+    Tap **Open register** on the **Register closed** banner, or open **More > Cash drawer**.
+  </Step>
+  <Step title="Count the float">
+    Enter the **Opening float**: the cash in the drawer before the first sale. The count at the end is checked against it.
+  </Step>
+  <Step title="Confirm">
+    Tap **Open register with** the amount. The till says **Register open** with the float.
+  </Step>
+</Steps>
+
+<Note>
+Opening the register can need a manager. If **Till without a cash drawer** is on in Features, staff can start a shift without counting in cash.
+</Note>
+
+## Record cash in and out
+
+On **More > Cash drawer**, under **Cash in and out**, choose:
+
+- **Pay in**: cash added, such as change from the bank.
+- **Pay out**: cash taken out, such as milk from the shop.
+- **Safe drop**: cash moved to the safe, such as twenties.
+
+Enter the **Amount** and **What for**, then tap **Record**. To open the drawer without a sale, tap **Open the drawer, no sale**. This is logged in **More > Activity**.
+
+The page also shows the float, cash sales, change given and what **Should be in the drawer**.
+
+## Count up and close
+
+<Steps>
+  <Step title="Start the count">
+    On **More > Cash drawer**, tap **Count and close**.
+  </Step>
+  <Step title="Count the drawer">
+    Enter how many of each note and coin you have. The till adds up the total under **Counted**.
+  </Step>
+  <Step title="Close">
+    Tap **Close the drawer**. A manager approves with their PIN if your role cannot close it.
+  </Step>
+  <Step title="Set the next float">
+    The **Drawer closed** sheet asks how much float to leave. The next person to open the drawer starts with this amount filled in. Tap **Open the Z report**.
+  </Step>
+</Steps>
+
+<Warning>
+You cannot close the drawer while bar tabs are still open. The till lists them so you can settle them first. If a drawer has been open for several days, the till warns you: every sale since then counts as one shift, so count and close it, then open a fresh drawer.
+</Warning>
+
+In shop mode, if the count does not match what is expected, the till shows **The count does not match**. Pick a reason or count again.
+
+## Print X and Z reports
+
+Open **More > Print reports**. Under **Shift** you can view and print:
+
+- **My shift**: your orders, payments and tips since the drawer opened. Print it when you clock out.
+- **X report**: the shift so far. Nothing is closed or reset.
+- **Z report**: the last closed drawer, with the count and the variance. Needs permission to close the drawer.
+
+Reports show orders, covers, gross and net sales, discounts, VAT, service charge, tips, refunds, voids, float, pay ins and outs, safe drops, expected cash, counted cash and variance.
+
+## Look up sales history
+
+**More > Sales history** shows net sales, number of sales, money collected and discounts for the day. Your role needs access to reports to see it.
+
+**Related:** [Taking payment](/till/payments) · [Cashiers](/account/cashiers) · [Staff](/restaurant/staff) · [Money](/restaurant/money)

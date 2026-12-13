@@ -1,9 +1,58 @@
 ---
 title: "Working offline"
-description: "What the till does when the internet drops."
+description: "What the till keeps doing when the internet drops, what waits for the connection, and how queued changes sync."
 ---
 
-## What you can do here
+**Where to find it:** Till > **More > Offline queue**
 
-- Keep selling offline
-- See queued orders sync when you are back online
+The till keeps a copy of your menu, open orders and staff on the device, so service does not stop when the internet drops. Changes made offline wait in a queue on the till and are sent when the connection is back.
+
+## What you see when the till is offline
+
+A banner says **Offline**: "Orders still save on this till", with the number of changes waiting to sync. When the connection returns, the till sends them by itself.
+
+If some changes could not be sent once the till is back online, a **Sync problem** banner shows how many. Tap **Try again**.
+
+## What works offline
+
+- Starting orders, adding items and changing tables.
+- Sending to the kitchen: the order saves on the till and goes to the kitchen when the connection is back. The ticket says it is saved on this till.
+- Taking cash. In shop mode the till says **Offline: cash only**.
+- Holding a sale in shop mode: it is kept on the till and sent later.
+- Staff signing in with their PIN. A person who signed in while offline can take cash only until the line is back.
+
+## What needs a connection
+
+- Card payments on a terminal and QR payments.
+- Spending rewards, wallet credit and referral codes.
+- Ingredient counts and receiving deliveries. The till says nothing was saved.
+- Pairing a till.
+
+## Check the offline queue
+
+<Steps>
+  <Step title="Open the queue">
+    Go to **More > Offline queue**.
+  </Step>
+  <Step title="See what is waiting">
+    Each step shows **Waiting**, **Sending**, **Retrying** or **Refused**. If nothing is waiting, the page says everything this till did has reached the server.
+  </Step>
+  <Step title="Send now">
+    Tap **Send all now**, or **Send now** on a single step, to try straight away.
+  </Step>
+</Steps>
+
+<Note>
+**Refused** means the server would not take a step, for example an order already paid on another till. The order then shows what the server has.
+</Note>
+
+<Warning>
+If the till warns **Storage nearly full**, offline sales may not save. Free up space on the device.
+</Warning>
+
+## Tips for a reliable till
+
+- Do not clear the browser's data on a till with changes waiting in the queue.
+- Use the [desktop app](/devices/desktop-app) on a counter computer. It keeps the till signed in and updates itself.
+
+**Related:** [Taking payment](/till/payments) · [Set up a till](/till/set-up) · [Troubleshooting](/account/troubleshooting)

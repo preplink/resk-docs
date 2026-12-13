@@ -1,6 +1,6 @@
 ---
 title: "Delivery apps"
-description: "Deliveroo, Uber Eats and Uber Direct."
+description: "Connect Deliveroo, Uber Eats and Just Eat so their orders arrive in Resk, and send your own deliveries out with Uber Direct."
 ---
 
 **Where to find it:** **Connect** > Delivery
@@ -9,8 +9,93 @@ description: "Deliveroo, Uber Eats and Uber Direct."
   <img src="/images/intelligence/connect/delivery.jpg" alt="Delivery apps screen in Resk" />
 </Frame>
 
-## What you can do here
+The **Delivery** section links your delivery platforms so their orders come into Resk next to your own, and your menu stays in step. It is for restaurants: shops see the cards, but cannot set them up. Owners and managers connect them.
 
-- Connect Deliveroo and import your menu
-- Connect Uber Eats
-- Use Uber Direct for your own delivery orders
+## What you see
+
+- **Deliveroo**, **Uber Eats** and **Just Eat**: marketplace orders. Click **Set up** to connect, or **Manage** once linked.
+- **Uber Direct**: an Uber courier for your own delivery orders.
+- **DoorDash**: not connected yet. Click **Request access** to ask for it.
+
+## Connect Deliveroo
+
+<Steps>
+  <Step title="Choose Resk in Partner Hub">
+    In Deliveroo Partner Hub, go to **Settings**, **Integrations** and choose **Preplink Limited** (the company behind Resk) as your POS. Your site location ID is listed there too.
+  </Step>
+  <Step title="Link your store">
+    In Connect, click **Set up** on **Deliveroo**, enter your **Deliveroo site location ID** and click **Link store**. Resk links the store within 5 minutes. Click **Check now** to look again.
+  </Step>
+  <Step title="Choose your menu">
+    Pick **Keep my Deliveroo menu** if you already sell on Deliveroo, or **Use my Resk menu** if you are new to it.
+  </Step>
+  <Step title="Send the menu">
+    Click **Send menu to Deliveroo**. Resk shows **Deliveroo is checking your menu** until it is accepted.
+  </Step>
+  <Step title="Switch orders on">
+    In Partner Hub, go to **Settings**, **Integrations** and click **Connect your Orders (POS)**. Only your Deliveroo account can do this. Click **Open Partner Hub** to get there.
+  </Step>
+</Steps>
+
+**Keep my Deliveroo menu**: open your store on deliveroo.ie, save the page (Cmd+S or Ctrl+S, as Webpage, HTML only or Single File), and upload it under **Saved Deliveroo page**. Resk shows how many items, options, photos and categories it found and how many are **Linked to Resk**. Click **Use this menu**, or **Discard**. Items with no Resk item still sell on Deliveroo, but without stock tracking.
+
+**Use my Resk menu**: set a **Markup %** and **Round to** (**Exact**, **Nearest 5c**, **Nearest 10c** or **Nearest 50c**), then click **Set Deliveroo prices**. Items without a Deliveroo price stay off Deliveroo. Menu changes reach Deliveroo within 5 minutes after the first send.
+
+## Connect Uber Eats
+
+<Steps>
+  <Step title="Sign in">
+    Click **Set up** on **Uber Eats**, then **Continue to Uber Eats**. Sign in with your Uber Eats merchant account and allow access.
+  </Step>
+  <Step title="Choose your store">
+    Back in Resk, pick the **Store** and click **Connect store**. Resk becomes the order manager for that store.
+  </Step>
+  <Step title="Wait for the check">
+    Resk shows **Uber Eats is confirming the store**, then **Connected**.
+  </Step>
+</Steps>
+
+## Connect Just Eat
+
+Click **Set up** on **Just Eat**, check **Restaurant name** and **Contact email**, add your **Just Eat location ID** if you have it, and click **Request setup**. Just Eat links your store on their side and contacts that email. The window turns green on its own when the store is linked. Then click **Start receiving orders**.
+
+## Order settings
+
+Once a platform is connected, its window has three switches:
+
+- **Accept orders automatically**
+- **Share menu updates**
+- **Receive orders**
+
+Click **More settings** for the **Delivery platforms** page. There you can set **Preparation time (minutes)** (1 to 180) and **Commission (%)**, and use **Check mapping**, **Import menu** and **Publish menu**. Click **Save preferences** after changes.
+
+## Disconnect a platform
+
+On the **Delivery platforms** page, click **Remove** under the platform and confirm. This clears the link between the platform and your restaurant. You can set it up again later. To stop orders without removing the link, turn off **Receive orders**.
+
+## Uber Direct courier delivery
+
+Uber Direct sends your own delivery orders out with an Uber courier. Click **Set up** on **Uber Direct**, or **Courier delivery** at the top of Connect. On the **Courier delivery** page:
+
+1. Turn on **Enable courier delivery**.
+2. Fill in your pickup details and your Uber Direct account details.
+3. Choose a **Dispatch mode**: **Manual request**, **After order acceptance** or **Automatic**.
+4. Choose a **Guest fee policy**: **Pass through courier fee**, **Existing delivery fee**, **Courier fee plus markup** or **Subsidized delivery**.
+5. Click **Save settings**.
+
+Use **Check a delivery quote** and **Get quote** to test a price. It only asks for a price; no courier is booked.
+
+## If something goes wrong
+
+- **Deliveroo did not take the menu**: the window shows Deliveroo's reason. Fix it in **Menu** and send again.
+- **Just Eat reported a problem linking your store**: click **Check now**, or reply to the Resk email.
+- **Uber Eats sign-in did not finish**: start again from **Continue to Uber Eats**.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Delivery orders" href="/restaurant/delivery" />
+  <Card title="Menu" href="/restaurant/menu" />
+  <Card title="Orders" href="/restaurant/orders" />
+  <Card title="How Connect works" href="/intelligence/connect/overview" />
+</Columns>

@@ -1,6 +1,6 @@
 ---
 title: "Kitchen screens"
-description: "Show orders in the kitchen instead of printing tickets."
+description: "Show orders on any tablet or TV in the kitchen, move tickets from new to ready, and remove a screen."
 ---
 
 **Where to find it:** **Settings > Devices > Kitchen screens**
@@ -9,7 +9,47 @@ description: "Show orders in the kitchen instead of printing tickets."
   <img src="/images/devices/kitchen-screens.jpg" alt="Kitchen screens screen in Resk" />
 </Frame>
 
-## What you can do here
+A kitchen screen shows orders on any tablet or TV in the kitchen, so cooks work from a screen instead of paper tickets. Nobody signs in on the screen: you add it once from the dashboard. Kitchen screens are for restaurants.
 
-- Set up a kitchen screen
-- Bump orders when they are ready
+## Add a kitchen screen
+
+<Steps>
+  <Step title="Open the kitchen page on the screen">
+    On the tablet or TV, open your restaurant website with **/kitchen** at the end in the browser. The dashboard shows the exact address, for example quill-ember.resk.ai/kitchen. Select **Copy link** to copy it.
+  </Step>
+  <Step title="Read the code">
+    The screen shows **Add this kitchen screen** with a 6-digit code. The code changes after a few minutes; the screen shows when.
+  </Step>
+  <Step title="Add it in the dashboard">
+    Type the code under **Code on the screen**. Give it a name under **Name, optional**, such as Grill line, and select **Add screen**.
+  </Step>
+</Steps>
+
+The screen starts showing orders in a few seconds.
+
+<Note>
+If the dashboard says the code is not on any screen, check the screen or reload it for a new code.
+</Note>
+
+## Work the kitchen screen
+
+Tickets sit in three columns: **New**, **Cooking** and **Ready**.
+
+- **Start** moves a new ticket to **Cooking**.
+- **Ready** moves it to **Ready**.
+- For eat-in orders, **Served** clears the ticket. For delivery, **Sent out**. Takeaway and collection orders are handed over at the till.
+- **Back** moves a ticket back a step if it was tapped by mistake.
+
+Orders from delivery apps first ask to **Accept** or **Decline**. When you decline, pick a reason: **Item out of stock**, **Kitchen too busy** or **Closing soon**. Then tap **Start**, **Ready** and **Picked up**.
+
+Use **Sound on** and **Sound off** to control the alert for new orders.
+
+<Check>
+The till has its own **Kitchen** tab too. Tap **Open kitchen screen** there to use a till as a kitchen view.
+</Check>
+
+## Remove a kitchen screen
+
+Select **Remove** next to the screen, then **Remove screen**. It stops showing orders straight away. To bring it back, open **/kitchen** on it again and add it here.
+
+**Related:** [Restaurant till](/till/restaurant) · [Orders](/restaurant/orders) · [Delivery apps](/intelligence/connect/delivery) · [Your devices](/devices/overview)

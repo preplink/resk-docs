@@ -1,16 +1,75 @@
 ---
 title: "Guided setup"
-description: "The setup steps that unlock each part of your dashboard."
+description: "What each setup step asks: your details, website, web address, Google profile, payments, menu, ordering, phone agent and till."
 ---
 
 **Where to find it:** app.resk.ai/setup
 
-<Frame>
-  <img src="/images/get-started/guided-setup.jpg" alt="Guided setup screen in Resk" />
-</Frame>
 
-## What you can do here
+Guided setup opens one step of your [launch checklist](/get-started/launch-checklist) at a time, full screen. Each step saves straight into your account, so what you enter here is what your website, till and phone agent use. Guided setup is for the business owner only. Anyone else sees **Setup is for the business owner** and a link to the dashboard.
 
-- Work through the setup steps one at a time
-- See which sidebar items unlock when a step is done
-- Come back to an unfinished step later
+Open a step by selecting it in the launch checklist. The bar at the top shows your business, where you are, and **Go to dashboard** to leave at any time. Nothing you saved is lost.
+
+## How steps move on
+
+- When you finish a step, Resk opens the next step in the same section. At the end of a section it takes you back to the checklist.
+- If a step waits for another one, you see **One thing first**. Select **Go to that step**, or **Back to the checklist**.
+- Resk reads your website, Google listing and delivery apps in the background, so many steps open already filled in. Check what it found before you save.
+- For some new accounts, **AI phone agent**, **Orders**, **Menu** and **Money** show a lock in the sidebar until the matching step is done. Selecting a locked item opens that step.
+
+## Your business
+
+**Check your details**: confirm **Name**, **Country**, **Address**, **Phone guests call**, the website you have now, your **Kind of venue** and your opening hours. Select **Save details**. Every other step waits for this one.
+
+## Website
+
+- **Pick a template**: each template uses your name, and your dishes and photos when Resk has them. You can change the template, or anything on it, later.
+- **Choose your web address**: under **Where should guests find you?**, keep the free address ending in **.resk.ai** and select **Use this address**. Or choose **I have my own domain**, enter it and select **Add my domain**. You then add one record where you bought the domain, and Resk checks it works.
+- **Check your Google profile**: choose **I manage** (your business) **on Google** if you can sign in to its Google Business Profile, or **Not yet** if you have no profile or someone else runs it.
+- **Review and publish your website**: check the summary and put the site live.
+
+## Online ordering
+
+<Steps>
+  <Step title="Get paid">
+    Under **How do you want to get paid?**, connect card payments with **Connect Mollie** (or **Connect Stripe**, depending on your account). If you are new to Mollie, you can create an account from here. To start without cards, select **Skip for now, pay on collection**. You can connect cards later in **Money**.
+  </Step>
+  <Step title="Add your menu or products">
+    Resk reads your menu from your website, from files you upload, or from a delivery app. Check the dishes and prices under **Check your menu**, then save them. You can also open the full menu editor.
+  </Step>
+  <Step title="Choose how guests get their food">
+    Turn on what you offer: **Collection** (with a **Ready in** time), **Delivery** with your own drivers, and for restaurants **Order at the table** with a QR code on each table. Shops see **Collect in store** and **Delivery**. Select **Save settings**. You need at least one.
+  </Step>
+  <Step title="Turn on online ordering">
+    Select **Start taking orders**, or **Not now** to leave it for later.
+  </Step>
+  <Step title="Place a test order">
+    Select **Open ordering page**, order something small and choose to pay at collection. When the order arrives, select **It works, continue**. You can also select **Skip test order**.
+  </Step>
+</Steps>
+
+<Check>
+If your menu came from a delivery app, check the prices before you turn on ordering. Delivery apps often add a markup.
+</Check>
+
+## Phone and till
+
+- **Turn on your AI phone agent**: under **Pick a voice**, play the voices and choose one. Edit **What it says first**, then select **Turn on phone agent**. To keep your own number, open **Keep your own number: forward the calls you miss** and dial the codes shown on the phone guests call now. If your new number is still being set up, you see **Your number is on its way**.
+- **Connect your till**: choose **Resk CloudPOS** to get a pairing code, then open the till and enter it within the time shown and select **Check pairing**. Choose **Another till** if you use Square or another till, which you link from [Connect](/intelligence/connect/overview). Choose **I don't use a till** if orders and payments only run through Resk.
+
+## Optional extras
+
+After the last step, Resk offers three extras. Select **Skip for now** on any of them to move on.
+
+- **Invite your team**: everyone gets an email invite with their own login.
+- **Choose what Resk does on its own**: set how much the Manager handles alone. Select **Save and continue**.
+- **Connect your other apps**: delivery apps, Xero and more. Select **I'm done here** when finished.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Launch checklist" href="/get-started/launch-checklist">See every step and your progress.</Card>
+  <Card title="Online ordering" href="/growth/online-ordering">Change ordering settings after launch.</Card>
+  <Card title="AI phone agent" href="/growth/phone-agent">Change the voice, greeting and rules.</Card>
+  <Card title="Set up the till" href="/till/set-up">Pair a till and start selling.</Card>
+</Columns>

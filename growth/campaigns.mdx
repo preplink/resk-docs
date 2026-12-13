@@ -1,6 +1,6 @@
 ---
 title: "Campaigns and automations"
-description: "Send messages to the right customers, once or automatically."
+description: "Send a one-off email, text or website campaign, or set up automations that message customers when something happens."
 ---
 
 **Where to find it:** **Marketing > Campaigns** and **Automations**
@@ -9,8 +9,92 @@ description: "Send messages to the right customers, once or automatically."
   <img src="/images/growth/campaigns.jpg" alt="Campaigns and automations screen in Resk" />
 </Frame>
 
-## What you can do here
+A **campaign** is a message you send once to a group of customers, such as a Christmas opening hours email. An **automation** sends messages on its own when something happens, such as a customer's birthday or their first order. Both live under **Marketing > Bring them back** in the sidebar.
 
-- Send a campaign by SMS, email or WhatsApp
-- Set up an automation
-- See the results
+<Note>If your restaurant uses the Manager-first sidebar (no **Marketing** group), ask the [Manager](/intelligence/manager/overview) to write and send a campaign. Campaign results show on **Performance > Channels**. You can still open **Automations** from **Search**.</Note>
+
+## Who gets your messages
+
+Resk checks every customer against their marketing consent before each message goes out, not only when you build the audience.
+
+- A customer only gets a campaign email or text if they agreed to marketing on that channel. Someone who agreed to email but not texts gets the email only.
+- Customers who said no, opted out, unsubscribed or replied STOP are never sent a marketing message. If they opt out after you approve a campaign, they are still left out.
+- Customers whose consent is **Not recorded** are usually left out.
+- Marketing texts only go out between 9:00 and 20:00 in your business time zone. A text due outside those hours waits until the window opens.
+
+You can see each customer's consent in the **Consent** column on [Customers](/growth/customers).
+
+## What you see on Campaigns
+
+- **Search campaigns...** and status filters such as **All**, **Draft** and **Sent**, with counts.
+- The table: **Campaign** (with its channel and when it was sent or is scheduled), **Audience**, **Status**, **Delivered** (delivered out of attempted), **Redeemed** (offer codes used) and **Revenue** (sales linked to the campaign).
+- **Export results** downloads the results of sent campaigns as a PDF or spreadsheet (CSV).
+
+## Create and send a campaign
+
+<Steps>
+  <Step title="Start a campaign">
+    Click **New campaign**. The editor has four steps: **Audience**, **Message**, **Offer** and **Send**.
+  </Step>
+  <Step title="Choose the audience">
+    Enter a **Campaign name** and an **Objective**. Under **Audience tags**, type the customer tags to include, separated by commas. Leave it empty to reach everyone in your customer list. Tick the **Channels**: **Email**, **SMS** and **Website**.
+  </Step>
+  <Step title="Write the message">
+    Optionally pick a template under **Start from a template**. Add a **Subject** (for email) and the **Message**. The **Message preview** shows how it reads.
+  </Step>
+  <Step title="Add an offer and timing">
+    Tick **Include an offer** to add an **Offer name**, **Promo code**, **Value** and **Discount type** (**Percentage** or **Fixed amount**). Set **Schedule (your local time)**, or leave it empty to launch it yourself after approval.
+  </Step>
+  <Step title="Review">
+    On **Send**, check the **Audience**, **Channels**, **Recipients**, **Offer**, **From** address, email **Allowance** and **Timing**. Click **Save draft** at any point to come back later.
+  </Step>
+  <Step title="Approve and send">
+    Click **Approve and schedule** (if you set a time) or **Approve campaign**. Nothing is sent before approval. For an approved campaign with no schedule, click **Launch now**. Large campaigns send in batches: click **Send next batch** for the rest.
+  </Step>
+</Steps>
+
+After sending, **Delivery result** shows how many messages were **Sent**, **Failed**, **Skipped** and **Pending**.
+
+<Note>**SMS** can only be ticked once the SMS sender is set up and marketing texts are on. Hover the info icon beside SMS to see why texts are off. Website campaigns show the offer on your Resk website.</Note>
+
+### Change, copy or cancel
+
+- A draft can be edited at any time. Once a campaign is approved or sent, use **Duplicate** to start a new draft from it.
+- **Cancel campaign** stops a draft, approved or scheduled campaign. Messages already sent cannot be recalled.
+- If your business has several sites, **Share to** *(brand)* **sites** copies the campaign as a draft to the other sites. Each site reviews and sends its own.
+
+Sender name, from email and reply-to address are set under **Sender settings**.
+
+## Set up an automation
+
+Open **Automations** to see your automations, with filters for their status.
+
+<Steps>
+  <Step title="Start one">
+    Click **New automation**. Pick a template under **Quick picks** or **All templates** and click **Use template**, or click **Start from scratch**.
+  </Step>
+  <Step title="Choose when it starts">
+    Under **Starts when**, pick the trigger, such as an order completed, a birthday or a customer due a win-back. Everyone this happens to enters the flow, once.
+  </Step>
+  <Step title="Add the steps">
+    Drag steps into the flow, or click a step to add it at the end. Steps include **Wait**, **Send SMS**, **Send email**, **Send WhatsApp** (approved templates only), **Add to group**, **Remove from group**, **Check and stop**, **Give an offer** (a code they can use once) and **Give credit** (money off their next visit).
+  </Step>
+  <Step title="Set when it stops">
+    Under **Stop the flow if**, choose for example **Stops when they book or order** or **Stops when they reply**.
+  </Step>
+  <Step title="Test and turn on">
+    Click **Save draft**, then **Send me a test** to receive what is saved. Click **Turn on** when you are happy.
+  </Step>
+</Steps>
+
+Use **View results** to see each run, the customer and its status. **Duplicate as draft** copies an automation, and **Archive** retires it.
+
+<Note>Automations only message people who said yes to marketing. Anyone who opts out leaves the flow. **Give credit** has a monthly budget: once it is spent, the step is skipped until next month.</Note>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Customers" href="/growth/customers">Tags, groups and consent.</Card>
+  <Card title="Offers and recovery" href="/growth/offers">Promo codes and follow-ups.</Card>
+  <Card title="Loyalty, rewards and referrals" href="/growth/loyalty">Plays that message customers for you.</Card>
+</Columns>

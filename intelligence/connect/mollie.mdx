@@ -1,6 +1,6 @@
 ---
 title: "Mollie"
-description: "Connect Mollie for online, terminal and Tap to Pay payments."
+description: "Connect or create a Mollie account to take cards, wallets, payment links and terminal payments at the till."
 ---
 
 **Where to find it:** **Connect** > Mollie
@@ -9,7 +9,74 @@ description: "Connect Mollie for online, terminal and Tap to Pay payments."
   <img src="/images/intelligence/connect/mollie.jpg" alt="Mollie screen in Resk" />
 </Frame>
 
-## What you can do here
+Mollie is the recommended payment provider in Resk. Once it is connected, customers can pay by card, Apple Pay, Google Pay, iDEAL, Bancontact or Klarna online and on payment links, and your card terminals take payments at the till. Payouts go to your own Mollie account. Owners and managers set it up.
 
-- Connect your Mollie account
-- Check payouts and fees in **Money**
+## Connect your Mollie account
+
+<Steps>
+  <Step title="Open Mollie">
+    In **Connect**, go to **Payments** and click **Set up** on the **Mollie** card. The **Payment providers** window opens.
+  </Step>
+  <Step title="Start">
+    Click **Connect Mollie**. The button reads **Opening Mollie…** while Resk gets the link.
+  </Step>
+  <Step title="Sign in at Mollie">
+    Sign in to Mollie and allow access. Mollie sends you back to Connect.
+  </Step>
+  <Step title="Check it is active">
+    Open the window again. Mollie shows **Active** and lists your payment methods and how many terminals are linked.
+  </Step>
+</Steps>
+
+## Create a new Mollie account
+
+If you do not have Mollie yet, click **Create Mollie account** in the same window.
+
+<Steps>
+  <Step title="Fill in your business details">
+    Enter **Legal business name**, **Owner email**, **Owner first name**, **Owner last name** and **Country code (two letters)**, such as IE. Address, **Registration number** and **VAT number** are optional. Resk fills in what it already knows.
+  </Step>
+  <Step title="Continue to Mollie">
+    Click **Continue to Mollie**. Mollie takes you through its verification and brings you back.
+  </Step>
+</Steps>
+
+<Check>
+If your company already has a Mollie account linked to another of your sites, you may see **Use your company's Mollie account**. This site then takes payments through that account, with its own payment profile.
+</Check>
+
+## Turn payment methods on or off
+
+When Mollie is **Active**, the window lists each payment method with a switch and a status: **Active**, **Reviewing**, **Needs Mollie approval**, **Rejected** or **Off**.
+
+1. Click the switch next to a method.
+2. Confirm with **Turn on** or **Turn off**.
+
+Turning a method off removes it from checkout and payment links straight away. Payments already made are not affected. Some methods need Mollie to approve them first; Resk tells you when that applies.
+
+<Note>
+**Card terminals** always stay on, because your terminals depend on them. Turn them off in Mollie itself if you really need to. Only owners can switch methods; other staff see the status only.
+</Note>
+
+## Finish what Mollie still needs
+
+Under the methods, Resk shows checks on your Mollie account. If you see **Still to do in Mollie**, click **Continue Mollie onboarding** to finish verification at Mollie. If it lists **Mollie access to grant**, click **Reconnect Mollie** and allow everything Mollie asks for.
+
+## Disconnect Mollie
+
+Click **Manage** on the Mollie card, then **Disconnect**, and confirm with **Disconnect Mollie**. Payment links, deposits and checkout that use Mollie stop working until you connect it again. Money already paid stays in your Mollie account.
+
+## If something goes wrong
+
+- **Reconnect needed**: Mollie stopped accepting the saved sign-in, so payments through Mollie are paused. Click **Reconnect Mollie** and sign in with the same Mollie account.
+- **No methods switched on yet**: turn methods on in Mollie, then come back.
+- **Payment methods didn't load**: refresh the page.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Payments" href="/intelligence/connect/payments" />
+  <Card title="Payments at the till" href="/till/payments" />
+  <Card title="Card terminals and hardware" href="/till/hardware" />
+  <Card title="Money" href="/restaurant/money" />
+</Columns>

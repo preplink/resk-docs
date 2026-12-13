@@ -1,12 +1,80 @@
 ---
 title: "Multiple sites"
-description: "Run several venues or shops from one account."
+description: "Run several venues or shops from one login: switch between sites, compare them on the All sites page, and add a new site."
 ---
 
 **Where to find it:** Site switcher at the top of the sidebar
 
-## What you can do here
+If you run more than one venue or shop, each one is a separate site in Resk with its own orders, menu or products, tills and staff. You sign in once and switch between the sites you have access to. Owners and people with group access also get an **All sites** page that compares every site in the group.
 
-- Switch between sites
-- See all sites side by side in the group view
-- Add a new site from **Settings > Business**
+## Switch to another site
+
+<Steps>
+  <Step title="Open the site switcher">
+    Select your business name at the top of the sidebar.
+  </Step>
+  <Step title="Pick a site">
+    The menu lists every site you can open. Sites in a group appear under the group name, and under each brand if the group has more than one. Sites outside your group appear under **Other businesses**. The site you are in is shown in bold.
+  </Step>
+  <Step title="Wait for it to open">
+    The site shows **Opening…** while Resk switches, then the dashboard opens for that site.
+  </Step>
+</Steps>
+
+A site marked **Invited** is one you have been invited to but have not joined yet. The switcher only appears when your login can open more than one site.
+
+## Compare all your sites
+
+Select **All sites** at the top of the site switcher. The number next to it is how many sites the group has. You only see it if your role covers the whole group.
+
+The page shows the group name and how many sites it has, then:
+
+- **Today**: one card per site with **Sales**, **Orders**, **Covers** (restaurants only) and **Waiting for you**, the decisions open at that site. Select a card to switch to that site, or to open Home if it is the site you are in (marked **You're here**).
+- **Group totals** for the chosen period: **Sales**, **Gross profit**, **Orders**, **Average spend**, **Covers**, **Bookings**, **Calls**, **Website visits**, **Review rating**, and the jobs the Manager did.
+- **A table with one row per site**, with the same figures and **Your access** to each one. Select **Open** on a row to switch to that site.
+
+### Filter and export
+
+Use the controls above the totals:
+
+- **Period**: pick a preset, or **Custom** and set **From** and **To**.
+- **Compare**: compare with an earlier period to see the change on each figure.
+- **Site**, **Brand** and **Country**: narrow the figures. **Brand** and **Country** only appear when your group has more than one.
+- **Export group**: download the figures as a file.
+
+<Note>
+Each site's figures are that site's own Performance figures for the same days. If a site does not answer in time, it shows as **Stale** and is left out of the totals, never counted as zero. Covers add up restaurant sites only. Sales add up sites in the group currency only.
+</Note>
+
+Franchised sites you can read reports for, but not open, show **Reports only** in the table.
+
+## Add a new site
+
+Owners and admins add sites from business settings.
+
+<Steps>
+  <Step title="Open Add a site">
+    Go to **Settings > Add a site**.
+  </Step>
+  <Step title="Fill in the site">
+    Enter the name, address and type (**Restaurant**, **Shop** or **Restaurant & Shop**). Choose whether it uses the same company and bank account, whether to copy this site's menu or products, and which till staff can sign in there too.
+  </Step>
+  <Step title="Add it">
+    Select **Add site**. The new site appears in the site switcher.
+  </Step>
+</Steps>
+
+See [Business settings](/account/business-settings) for every option, including importing several sites from a CSV. If you sign up with several sites at once, you can list them during [signup](/get-started/create-account).
+
+<Check>
+A site that uses a different company gets its own Resk bill and its own card payments. A site on the same company shares payments, VAT and the Resk bill.
+</Check>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Business settings" href="/account/business-settings">Add a site and set its details.</Card>
+  <Card title="Team" href="/account/team">Give people access to one site or the whole group.</Card>
+  <Card title="Performance" href="/intelligence/performance">Each site's own figures in detail.</Card>
+  <Card title="Your dashboard" href="/get-started/dashboard">Find your way around one site.</Card>
+</Columns>

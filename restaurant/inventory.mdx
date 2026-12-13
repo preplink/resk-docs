@@ -1,6 +1,6 @@
 ---
 title: "Inventory"
-description: "Stock, recipes, prep, transfers and supplier invoices."
+description: "Track ingredient stock, set par levels, count your shelves, log prep batches and waste, and see what each dish costs."
 ---
 
 **Where to find it:** Sidebar > **Inventory** (`/inventory`)
@@ -9,9 +9,145 @@ description: "Stock, recipes, prep, transfers and supplier invoices."
   <img src="/images/restaurant/inventory.jpg" alt="Inventory screen in Resk" />
 </Frame>
 
-## What you can do here
+Inventory shows what you have in the kitchen, what is running low and what is on its way. Owners, managers and kitchen leads use it to keep stock levels right, run counts and place supplier orders.
 
-- Count stock
-- Build recipes from ingredients
-- Log prep and transfers
-- Add supplier invoices
+## What you see
+
+The switch at the top right picks one of two lists:
+
+- **Menu items**: what guests can order today. Inventory opens here. Each dish shows **Left today**, **Opens tomorrow**, **Low alert**, **Daily default** and a **Hide at zero** switch. Use the **All**, **Sold out** and **Running low** tabs to filter. Dishes with a recipe show **Follows ingredient stock** and their count comes from ingredient stock.
+- **Ingredients**: your stock list, with the cards, tiles and table below.
+
+On the **Ingredients** list:
+
+- **Stock value**: on hand times cost for every ingredient that has a cost.
+- **Below par**: ingredients under their par level, and how many are already on order.
+- **On order**: the value of open supplier orders.
+- **Out of stock**: ingredients at zero.
+
+Click a card to filter the table to those ingredients.
+
+The tiles open the other tools: **Orders**, **Prep**, **Counts**, **Suppliers** and **History**. If your business is part of a group with other restaurant sites, you also see **Incoming transfers** and **Stock across sites**.
+
+The **Stock** table lists each ingredient with its storage area, **On hand**, a **Level** bar, **Par**, **Cost / unit**, **Value** and **Status**. The bar shows on hand against par; the notch marks the reorder point. Filter by **All storage areas** and the stock filter (**All stock**, **Needs attention**, **Out of stock**, **Below par**, **On order**, **Prep items**, **In stock**, **Archived**).
+
+## Add an ingredient
+
+<Steps>
+  <Step title="Open the ingredient list">
+    Switch to **Ingredients** and click **Add ingredient** above the Stock table.
+  </Step>
+  <Step title="Fill in the details">
+    Enter the **Ingredient name**, then pick a **Category**, **Stock unit**, **Storage area** and **Supplier**. Add **On hand now**, **Cost per unit**, **Par level** and **Reorder point** if you know them.
+  </Step>
+  <Step title="Save">
+    Click **Save ingredient**. It appears in the Stock table straight away.
+  </Step>
+</Steps>
+
+<Check>If you leave the reorder point empty, Resk sets it to a third of the par level.</Check>
+
+## Open an ingredient
+
+Click any ingredient to open its page. It shows **On hand**, **Par** and **Reorder point**, buttons to **Order**, **Log waste** and **Adjust stock**, the supplier, which recipes use it, and its recent stock history.
+
+Under **Units and packs** you set how you buy it. Fill in **Buy unit** (for example case), **Contains**, **Unit** and **Pack cost**, then click **Save buy unit**. Resk works out the cost per stock unit from the pack cost. Add a conversion under **Conversions** if your recipes measure in a different unit from the one you stock.
+
+## Set par and reorder point
+
+Par is the level you want after a delivery. The reorder point is the level that triggers an order.
+
+- **One ingredient:** open it and type the new values under **Business stock** in the **Par** and **Reorder at** fields. They save when you press Enter or leave the field.
+- **Several at once:** tick the ingredients in the Stock table, click **Edit** in the bar at the bottom, and set **Par** or **Reorder point**.
+- **Like a spreadsheet:** click **Edit as grid**, type into the cells, then click **Save** in the bar at the bottom. Changing **On hand** here is logged as a count adjustment.
+
+Suggested orders use these levels, so keep them current.
+
+## Do a stock count
+
+<Steps>
+  <Step title="Open Counts">
+    Click the **Counts** tile. Each storage area shows its schedule, item count, when it was last counted and the variance. Areas that are due stand out.
+  </Step>
+  <Step title="Start the count">
+    Click **Count** next to an area. A count sheet lists every ingredient in that area.
+  </Step>
+  <Step title="Enter what is there">
+    Walk the shelves top to bottom and type what you find. Leave a line empty to skip it. Each line shows the difference against what was expected and its value.
+  </Step>
+  <Step title="Submit">
+    Click **Submit count**. On hand updates for every line you entered, and the variance is saved in the count history.
+  </Step>
+</Steps>
+
+To change your storage areas or how often each one is counted, click **Edit areas** on the Counts page.
+
+## Build a recipe and see dish cost
+
+Recipes live in **Menu > Recipes and costs**. Open a dish, click **Build recipe** (or **Review** if Resk has suggested ingredients), add the ingredients and quantity for one portion, and click **Save recipe**. The recipe shows the **Cost per serving**, the **Menu price** and the gross profit against your target.
+
+Once a dish has a recipe, every sale takes its ingredients off stock. The ingredient page lists which recipes use it. For the full steps, see [Menu](/restaurant/menu).
+
+## Log prep batches
+
+Prep items are things you make in house, like sauces or doughs.
+
+<Steps>
+  <Step title="Open Prep">
+    Click the **Prep** tile. You see your prep items, how many batches your raw stock can make, and the open batches.
+  </Step>
+  <Step title="Add a prep item">
+    Click **New prep item**. Enter a **Name**, **Yield per batch**, **Yield unit** and an optional **Shelf life in days**. Under **One batch uses**, add each ingredient with its quantity and unit, then click **Save prep recipe**.
+  </Step>
+  <Step title="Make a batch">
+    Click **Make a batch** on the prep item, enter how many batches, and confirm. Resk takes the ingredients off stock and records a batch with a use-by date.
+  </Step>
+</Steps>
+
+The **Batches** list shows the oldest batch first and marks the one to **Use first**. Batches close to or past their use-by date are highlighted, and the cards show how many expire in the next 48 hours.
+
+## Record waste
+
+Log waste from an ingredient's page, from **History** with **Log waste**, or for several ingredients at once by ticking them in the Stock table and clicking **Log waste** in the bottom bar. Enter the quantity and pick a **Reason**, then save. Stock goes down by that amount and the waste shows in **History** at cost.
+
+<Note>You cannot waste more than is on hand. For a correction that is not waste, use **Adjust stock** instead.</Note>
+
+## See stock history
+
+The **History** tile lists every stock movement: sales, deliveries, waste, comps, staff meals, counts and corrections. Cards at the top total **Deliveries in**, **Waste**, **Comps and staff meals** and **Corrections** for the loaded records. Filter by type, search, or export what is loaded.
+
+## Move stock between sites
+
+This only shows if your business is part of a group with other restaurant sites.
+
+<Steps>
+  <Step title="Send stock">
+    Open **Incoming transfers** and click **Send to another site**. Pick the **Destination site**, add each ingredient with an amount, add an optional **Transfer note**, and click **Send stock**.
+  </Step>
+  <Step title="Receive it at the other site">
+    The receiving site opens **Incoming transfers** and clicks **Receive**. They enter what arrived and match each line to one of their own ingredients, or create it there.
+  </Step>
+</Steps>
+
+Stock leaves the sending site when you send it, at its cost there. It is added to the other site only when they receive it. Anything short stays open on the transfer until it arrives or someone clicks **Close short**, which writes it off at the sending site.
+
+**Stock across sites** shows each ingredient's stock at every site you can open, side by side. Tick **Only low or out** to find gaps.
+
+## Inventory settings
+
+Click **Settings** at the top right of Inventory. The settings drawer has:
+
+- **Stock rules**: when the business day closes, how menu servings open tomorrow (**Set by hand**, **Reset to daily defaults**, **Carry remaining**, **Carry approved close** or **Manager confirms**), what happens when an ingredient runs out (**Allow with an alert**, **Manager override** or **Block the sale**), and the costing method (**Weighted average**, **Last purchase** or **Preferred supplier**).
+- **Units and conversions**: add conversions such as 1 case = 6 kg, for one ingredient or for all.
+- **Ordering**: whether suggested orders stay as drafts (**Draft only**) or need a manager to approve them (**Manager approval**).
+
+<Note>If a setting shows **Not available**, it cannot be changed for your business yet.</Note>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Suppliers and purchasing" href="/restaurant/suppliers">Order from suppliers and receive deliveries.</Card>
+  <Card title="Menu" href="/restaurant/menu">Dishes, recipes and food cost.</Card>
+  <Card title="Money" href="/restaurant/money">Takings, payments and what you owe.</Card>
+  <Card title="Settings" href="/restaurant/settings">Restaurant settings.</Card>
+</Columns>

@@ -1,16 +1,71 @@
 ---
 title: "Goods in and suppliers"
-description: "Receive deliveries against delivery dockets and purchase documents."
+description: "Book supplier deliveries in, receive purchase orders, reverse a wrong delivery, manage suppliers, and send delivery dockets with customer orders."
 ---
 
-**Where to find it:** **Inventory > Delivery dockets**
+**Where to find it:** **Inventory > Receive stock**
 
 <Frame>
   <img src="/images/retail/goods-in.jpg" alt="Goods in and suppliers screen in Resk" />
 </Frame>
 
-## What you can do here
+Goods in is how stock arrives in Resk. You book each supplier delivery on **Inventory > Receive stock**, against a purchase order or without one. **Suppliers** holds who you buy from, and **Delivery dockets** holds the packing lists for deliveries you send out to customers.
 
-- Receive a delivery
-- Match it to a purchase document
-- Manage suppliers
+## Receive a delivery
+
+<Steps>
+  <Step title="Open Receive stock">
+    Go to **Inventory > Receive stock**.
+  </Step>
+  <Step title="Fill in the header">
+    Choose the **Supplier** and the **Location** the stock goes to. Enter the docket number under **Delivery reference**. If you ordered it, choose the **Purchase order**; otherwise leave it on **None**.
+  </Step>
+  <Step title="Add the lines">
+    Under **Scan or search a product**, scan each barcode or type a name or SKU. For each line enter the **Quantity**, the **Batch** number from the pack, the date on the pack, the **Cost each** and any **Damaged** units.
+  </Step>
+  <Step title="Confirm">
+    Add a **Note** if needed and click **Confirm delivery**.
+  </Step>
+</Steps>
+
+Stock goes up when you confirm. Each line becomes a batch with this supplier, its batch number and its date. The cost fills in from the supplier's last price for that product; change it when the docket shows a different cost.
+
+<Check>If **Upload delivery note** shows above the form, upload the supplier's delivery note (PDF, photo or spreadsheet) and Resk fills in the lines. Check them before you confirm. If the note cannot be read, enter the lines by hand.</Check>
+
+<Note>One delivery can have up to 200 lines, and each product can be on one line only. A product set to track expiry needs its use-by date.</Note>
+
+## Find and reverse a delivery
+
+Booked deliveries are listed under **Deliveries**, with their **Batch code** (for example 091226-01: the day received, then the delivery's number that day). Type a batch code to find the delivery it came in on.
+
+Open a delivery to see **What arrived**, attach the delivery note file (PDF, PNG, JPEG or WebP, up to 10 MB) or **Print labels** for it.
+
+**Reverse** takes every unit of the delivery back out of stock and empties its batches. A matched purchase order goes back to what it was. You must say why, for example "Booked to the wrong supplier".
+
+## Receive a purchase order
+
+Purchase orders live on **Inventory > Orders** under **Buying orders**. Orders start as drafts and need a manager's approval. Once you have placed it with the supplier, click **Mark as sent**.
+
+When it arrives, click **Receive** on the order, or pick it under **Purchase order** on **Receive stock**. Enter **Accepted**, **Damaged** and **Missing** for each line. Accepted units go on the shelf. Damaged and missing units stay off stock and keep the line open. **Everything arrived** fills every line in one go.
+
+## Manage suppliers
+
+Go to **Inventory > Suppliers**. Click **Add supplier** and enter the **Supplier name**, contact, **Lead time (days)**, **Order cut-off**, delivery days and minimum order. Reordering uses the lead time.
+
+Open a supplier to see the products you buy from them and their codes, deliveries booked in Resk, batches still in stock, purchase orders, invoices and payments. Click **Receive stock** on a supplier to book a delivery from them.
+
+<Note>Resk never sends orders to suppliers. The supplier page records how your team places orders and when stock arrives.</Note>
+
+**Supplier stock** on Inventory shows where the stock in each location came from.
+
+## Delivery dockets
+
+**Delivery dockets** are packing lists for orders you deliver to customers, not for goods coming in. Choose an order and click **Create delivery docket**. Fill in the delivery address, notes, driver name and phone, and where each line is picked from. Save it, then print it or use **Copy docket link** to share it. Anyone with the link can read the docket.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Inventory" href="/retail/inventory">Stock levels, counts and movements.</Card>
+  <Card title="Labels" href="/retail/labels">Print labels for a delivery.</Card>
+  <Card title="Batches, trace and recall" href="/wholesale/batches">Batch codes and recalls.</Card>
+</Columns>

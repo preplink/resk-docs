@@ -1,6 +1,6 @@
 ---
 title: "Labels"
-description: "Food labels and shelf labels, designed in Label Studio."
+description: "Print shelf and food labels, design your own labels in Label studio, and add in-store barcodes to products that have none."
 ---
 
 **Where to find it:** **Inventory > Labels**
@@ -9,7 +9,71 @@ description: "Food labels and shelf labels, designed in Label Studio."
   <img src="/images/retail/labels.jpg" alt="Labels screen in Resk" />
 </Frame>
 
-## What you can do here
+Resk prints two kinds of labels. Quick shelf and food labels print from any product or delivery. **Label studio**, on **Inventory > Labels**, is where you design your own label layouts and print runs of them. Wholesalers find the same studio under **Wholesale > Labels**.
 
-- Print food labels
-- Design labels in Label Studio
+## Print shelf labels
+
+<Steps>
+  <Step title="Pick the products">
+    On **Products**, tick products and click **Print labels**. You can also click **Print label** on a product, or print labels for a delivery or a purchase order you just received.
+  </Step>
+  <Step title="Set up the sheet">
+    Stay on **Shelf labels**. Choose the **Label size**, how many of each product, and what goes **On each label**: product name, variant, price and barcode. If you are reusing a part-used sheet, set **Skip labels already used on the first sheet**.
+  </Step>
+  <Step title="Print">
+    Check the **Preview** and click **Print**.
+  </Step>
+</Steps>
+
+<Check>Printing opens your browser's print dialog. Set margins to none and scale to 100%, and choose the label printer.</Check>
+
+## Print food labels
+
+In the same window, switch to **Food labels**. Fill in what the pack needs: **Ingredients** (in descending order of weight), **Allergens**, **Net quantity**, **Allergy advice**, **Storage**, **Place of origin**, **Instructions for use**, **Packed by**, **Alcohol % vol** and **Shelf life (days)**. Click **Save label** to keep it on the product for next time, then print.
+
+Fields you save but do not want printed can go under **Leave off the label**.
+
+## Design a label in Label studio
+
+<Steps>
+  <Step title="Start a label">
+    Open **Inventory > Labels**. On **Design**, click **New**. Give it a **Label name** and choose the **Label stock** (for example Roll 50 × 25 mm), or a custom width and height.
+  </Step>
+  <Step title="Choose what is on every label">
+    Under **On every label**, tick **Price**, **Barcode**, **Best before**, **Use by**, **Packed on**, **DRS deposit** and **Border** as needed.
+  </Step>
+  <Step title="Add your own pieces">
+    Under **Add**, click **Text**, **Product detail** or **Image or logo**. Select anything on the label to change it: drag to move it, drag the corner to resize, use the arrow keys to nudge.
+  </Step>
+  <Step title="Preview and save">
+    Pick a product in **Preview with** to see real data on the label. Click **Save**. Turn on **Default label for this shop** to make it the one used by default.
+  </Step>
+</Steps>
+
+**Start again from the basic layout** resets the design. **Save as new** keeps the original and saves a copy.
+
+### Put the batch code on a label
+
+Select the barcode and set **Bars carry** to **The delivery batch code** instead of **The product barcode**. Scanning it finds the delivery the stock came in on. The batch code prints when you print labels from a delivery or a batch.
+
+### DRS deposit
+
+**DRS deposit** prints each product's Re-turn deposit (for example €0.15). Products without a deposit print nothing there.
+
+## Print a run from Label studio
+
+On the **Print** tab, add the products and how many labels of each. Set the **Dates on this run** if the label prints best before, use by or packed on dates. Click **Print** (the button shows how many labels).
+
+If the products use different saved labels, print each label in its own run.
+
+## Fix missing barcodes
+
+The **Barcodes** tab lists active products without a scannable EAN-13 barcode, for example "Barcodes (15 missing)". Tick them, or **Select all**, and click **Generate** to add in-store barcodes. Generating barcodes needs permission to manage products.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Products" href="/retail/products">Barcodes, dates and storage on each product.</Card>
+  <Card title="Goods in" href="/retail/goods-in">Print labels for a delivery.</Card>
+  <Card title="Retail settings" href="/retail/settings">Default label format and barcode type.</Card>
+</Columns>

@@ -1,15 +1,55 @@
 ---
 title: "Stripe"
-description: "Connect Stripe for online payments."
+description: "Stripe takes card checkout, deposits and payment links for businesses outside the EU. EU businesses use Mollie."
 ---
 
 **Where to find it:** **Connect** > Stripe
 
-<Frame>
-  <img src="/images/intelligence/connect/stripe.jpg" alt="Stripe screen in Resk" />
-</Frame>
 
-## What you can do here
+Stripe is the payment provider Resk offers to businesses outside the EU, such as in the UK, the US, Canada and Australia. It takes card checkout, deposits and payment links, and the money goes to your own Stripe account.
 
-- Connect your Stripe account
-- Check the connection status
+<Note>
+If your business is in an EU country, you will not see a Stripe card in Connect. EU businesses take payments through [Mollie](/intelligence/connect/mollie) instead. The screenshot above is from an EU demo business, so it shows no Stripe card. A business that already has Stripe connected keeps seeing it wherever it is.
+</Note>
+
+Resk decides which provider to offer from the country in your business settings. If Stripe is missing and your business is outside the EU, check the country in [Business settings](/account/business-settings).
+
+## Connect Stripe
+
+<Steps>
+  <Step title="Open payment setup">
+    In **Connect**, go to **Payments** and click **Set up** on the **Stripe** card. The **Payment providers** window opens.
+  </Step>
+  <Step title="Start">
+    Find the **Stripe** row and click **Connect**.
+  </Step>
+  <Step title="Sign in at Stripe">
+    Sign in to Stripe, or create your account there, and allow access. Stripe sends you back to Connect.
+  </Step>
+  <Step title="Check the status">
+    The Stripe row shows **Active** once it can take payments. While Stripe checks your business it shows **Verifying**.
+  </Step>
+</Steps>
+
+If you stopped part way, the row shows **Finish setup** and the button reads **Resume setup**.
+
+## Open your Stripe dashboard
+
+When Stripe is **Active**, click **Open Stripe** to go to your Stripe account.
+
+## Disconnect Stripe
+
+Click **Manage** on the Stripe card, then **Disconnect** on the Stripe row, and confirm with **Disconnect Stripe**. Payment links, deposits and checkout that use Stripe stop working until you connect it again. Money already paid stays in your Stripe account.
+
+## If something goes wrong
+
+- **Couldn't check**: Resk could not reach Stripe. Click **Check again**.
+- **The buttons are greyed out**: only an owner or manager can change payment setup.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Payments" href="/intelligence/connect/payments" />
+  <Card title="Mollie" href="/intelligence/connect/mollie" />
+  <Card title="Business settings" href="/account/business-settings" />
+</Columns>

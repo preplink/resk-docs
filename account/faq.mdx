@@ -1,6 +1,95 @@
 ---
 title: "FAQ"
-description: "Answers to common questions."
+description: "Answers to common questions about signing in, your team, the till, card payments, VAT, the Manager and running several sites."
 ---
+
+Short answers to the questions people ask most. Each one links to the full guide. If something is broken rather than unclear, see [Troubleshooting](/account/troubleshooting).
+
+## Your account
+
+<AccordionGroup>
+  <Accordion title="I forgot my password. How do I reset it?">
+    On the sign-in screen at app.resk.ai/login, select **Reset password**, enter your email and select **Send reset link**. Open the link in the email and set a new password. If the link says it has expired or is invalid, ask for a new one and use the newest email. See [Create your account](/get-started/create-account#reset-a-forgotten-password).
+  </Accordion>
+  <Accordion title="How do I change my password or login email?">
+    Go to **Settings > Account & security**. Use **Change password** for your password (you need your current one), and **Login email** to change the email you sign in with.
+  </Accordion>
+  <Accordion title="I signed in on a device I no longer have. What do I do?">
+    Go to **Settings > Account & security** and select **Sign out other devices** under **Signed-in devices**. This signs out every other browser, till and phone app. The device you are using stays signed in.
+  </Accordion>
+  <Accordion title="Signup says my business is already on Resk.">
+    Someone on your team already set it up. Sign in if it is your account, or ask that person to invite you from **Settings > Team**. If it is a different business with the same name, select **That is not my business** and search again.
+  </Accordion>
+  <Accordion title="Why can't I open the launch checklist or guided setup?">
+    Setup is for the business owner only. Anyone else sees **Setup is for the business owner**. Ask the owner to finish it.
+  </Accordion>
+</AccordionGroup>
+
+## Your team
+
+<AccordionGroup>
+  <Accordion title="What is the difference between a team member and a cashier?">
+    A team member has their own login to the dashboard, with the pages their role allows. Invite them from **Settings > Team**. A cashier only uses the till and signs in with a PIN. Add them from **Cashiers**. See [Team](/account/team) and [Cashiers](/account/cashiers).
+  </Accordion>
+  <Accordion title="A cashier forgot their PIN.">
+    An owner or manager can set a new PIN for them in Cashiers. See [Reset a forgotten PIN](/account/cashiers#reset-a-forgotten-pin).
+  </Accordion>
+  <Accordion title="Someone can't see a page they need.">
+    Resk hides the pages a person's role does not allow. Change their role, or the role's permissions, in [Roles and permissions](/account/roles).
+  </Accordion>
+</AccordionGroup>
+
+## The till and payments
+
+<AccordionGroup>
+  <Accordion title="Does the till work without internet?">
+    Yes. The till keeps selling while offline and syncs when the connection comes back. See [Working offline](/till/offline).
+  </Accordion>
+  <Accordion title="How do I pair a new till?">
+    Get a pairing code in the dashboard and enter it on the till under **Pairing code**. See [Set up the till](/till/set-up).
+  </Accordion>
+  <Accordion title="How do I take card payments online?">
+    Connect a payment provider in **Money > Settings**, or in the **Get paid** step of [guided setup](/get-started/guided-setup). Until you do, online orders can be paid on collection. See [Payments](/intelligence/connect/payments).
+  </Accordion>
+  <Accordion title="Where do I pair a card terminal?">
+    In the dashboard, not on the till. Go to **Money > Settings**. The **Payment providers** panel shows how many terminals are linked to your provider. Then, under **Order handling**, set till orders to **Send to a linked card terminal** and choose the terminal. See [Payments at the till](/till/payments).
+  </Accordion>
+  <Accordion title="Receipts are not printing.">
+    On the till, open **More > Devices** and check the **Printing** status. Printing straight to a receipt printer needs the Resk desktop app. In a plain browser, receipts open the print dialog. See [Troubleshooting](/account/troubleshooting#receipts-are-not-printing).
+  </Accordion>
+</AccordionGroup>
+
+## VAT
+
+<AccordionGroup>
+  <Accordion title="The VAT on my orders is wrong.">
+    For a restaurant, check **Settings > Restaurant settings > Payments and tax**: the **VAT rate (%)**, and whether **VAT** is **Included in prices**, **Added on top** or **No VAT**. Then check the VAT class on each dish in [Menu](/restaurant/menu#set-vat-classes). Shops set rates in **Settings > Retail settings > VAT rules**.
+  </Accordion>
+  <Accordion title="Will fixing the VAT setting change past orders?">
+    No. A VAT change applies to new orders only. Orders already placed keep the VAT they were made with.
+  </Accordion>
+</AccordionGroup>
+
+## The Manager
+
+<AccordionGroup>
+  <Accordion title="Will the Manager change things without asking me?">
+    Only what you allow. You choose, area by area, what it may do on its own and what always waits for your approval. See [What Resk can do](/intelligence/manager/autonomy). Everything it did alone is listed in [What Resk did on its own](/intelligence/manager/on-its-own).
+  </Accordion>
+  <Accordion title="Can I talk to the Manager on WhatsApp?">
+    Yes, once you link your phone. See [The Manager on WhatsApp](/intelligence/manager/whatsapp).
+  </Accordion>
+</AccordionGroup>
+
+## Several sites
+
+<AccordionGroup>
+  <Accordion title="Can I run more than one venue or shop?">
+    Yes. Add each one from **Settings > Add a site**, then switch between them from your business name at the top of the sidebar. See [Multiple sites](/get-started/multiple-sites).
+  </Accordion>
+  <Accordion title="Can I change the dashboard layout?">
+    Restaurants that have both layouts can switch between **Manager-first** and **Classic** in **Settings > Dashboard layout**. Only owners and admins can change it, and it applies to everyone. See [Your dashboard](/get-started/dashboard).
+  </Accordion>
+</AccordionGroup>
 
 Can't find your answer here? [Contact support](/account/contact).

@@ -1,6 +1,6 @@
 ---
 title: "Retail settings"
-description: "Outlets, receipts and VAT."
+description: "Outlets, store profile, currency and VAT, receipts and returns, checkout options, label defaults, scale labels and online collection times."
 ---
 
 **Where to find it:** **Settings > Retail**
@@ -9,8 +9,82 @@ description: "Outlets, receipts and VAT."
   <img src="/images/retail/settings.jpg" alt="Retail settings screen in Resk" />
 </Frame>
 
-## What you can do here
+Retail settings hold the shop-wide choices behind your till, online shop and stock. The owner, or anyone with access to change settings, edits them here. Others can view them.
 
-- Add an outlet
-- Customise receipts
-- Set VAT rates
+Change a section and click **Save** in it. A section with changes shows **Not saved** until you save. If a save is not confirmed, Resk asks you to refresh the saved settings and check them before you change anything else; it never retries a save on its own.
+
+## Outlets
+
+Outlets are your stock locations, such as the shop floor and a stockroom.
+
+<Steps>
+  <Step title="Add one">
+    Click **Add outlet** and enter the **Outlet name**. Click **Save outlet**.
+  </Step>
+  <Step title="Set its type">
+    Click **Edit** on the outlet. Choose the **Outlet type**, whether it **Keeps stock**, and whether it is the **Default outlet**.
+  </Step>
+</Steps>
+
+<Note>Receiving or moving chilled or frozen goods into a warmer outlet shows a warning.</Note>
+
+## Store profile and branding
+
+Pick the **Store profile** that matches your shop (for example Full grocery retail) and add a **Logo URL** (an http or https image link). The logo is used on your shop and receipts. Changing the profile keeps your saved checkout choices. **Business details and hours** opens your business settings.
+
+## Region and language
+
+Set the **Retail time zone** and **Retail language**. They are the defaults for dates and the language customers see in your shop. English is the only language included.
+
+## Currency and tax
+
+Choose the **Retail currency** and how **VAT** works: **Included in prices**, **Added on top** or **No VAT**. A change applies to new orders only; orders already placed keep the VAT mode they had. Pick **No VAT** only if the business is not VAT-registered.
+
+## Receipts
+
+- **VAT registration number**: printed on receipts.
+- **Return policy**: **Refund or exchange**, **Refund only**, **Exchange only**, or **Store credit or exchange unless faulty**. The policy is checked when a return is recorded; faulty items can still be refunded.
+- **Receipt footer**: a note at the bottom of every receipt, up to 500 characters. Leave it empty for none.
+
+## Checkout and fulfilment
+
+Turn on what your shop does:
+
+- **In-store checkout**: take orders and payments at the till.
+- **Barcode scanning**: find products by scanning at checkout.
+- **Online ordering**, **Collection** and **Delivery**: let customers order online and choose how they get it.
+- **Supplier reordering**: use purchase orders with suppliers.
+- **Substitutions**: allow alternatives when an ordered product is unavailable.
+
+## Barcode labels
+
+Defaults for printing labels. You can still pick a format each time you print.
+
+- **Label format**: **Shelf label, 57 x 32 mm**, **Item label, 40 x 30 mm** or **Thermal roll, 80 mm**.
+- **Barcode type**: for example **EAN-13**, **UPC** or **Code 128**.
+- **Copies per product**, **Price on label** and **Unit size on label**.
+
+## Scale labels
+
+If your scale prints labels with a weight or price inside the barcode, set the **Label layout** so the till reads them the same way: the **Prefixes** your scale uses (for example 02, 20-29), whether **The value is** a weight or a price, **Item digits**, **Value digits**, **Decimals in the value**, and whether there is a **Check digit before the value**.
+
+Type or scan the number under a real label in **Check a real label**. Resk shows the item code and what it reads, or "Not a label for this layout".
+
+Leave it **Not set** to keep the usual rule: a weighed item reads grams, anything else reads a price.
+
+## Online collection
+
+Set when online orders can be collected:
+
+- Hours for each day, as 09:00-18:00. Split a day with a comma (09:00-12:00, 13:00-18:00). Leave a day empty to close it.
+- **Closed dates**: no collections on these dates.
+- **Prep time (minutes)**: the earliest an order can be ready after it is placed.
+- **Bank transfers expire after (days)**: an unconfirmed bank transfer is cancelled after this many days. The default is 14.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Online shop" href="/retail/storefront">Publish your shop.</Card>
+  <Card title="Labels" href="/retail/labels">Print and design labels.</Card>
+  <Card title="Business settings" href="/account/business-settings">Name, address and opening hours.</Card>
+</Columns>

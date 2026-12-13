@@ -1,6 +1,6 @@
 ---
 title: "Day and Needs someone"
-description: "Today's work and the jobs waiting for a person."
+description: "See one day's orders, collections, invoices and payments, and claim the jobs waiting for a person."
 ---
 
 **Where to find it:** **Wholesale > Today**
@@ -9,7 +9,71 @@ description: "Today's work and the jobs waiting for a person."
   <img src="/images/wholesale/day.jpg" alt="Day and Needs someone screen in Resk" />
 </Frame>
 
-## What you can do here
+The **Today** group in the Wholesale sidebar holds two pages. **Day** is the office's daily sheet: what happened on one date. **Needs someone** is the queue of work nobody has picked up yet. Picking on the warehouse tablet has its own page, [Floor](/wholesale/floor).
 
-- See today's orders and deliveries
-- Pick up a job that needs someone
+## Day
+
+Pick a date at the top. The cards total that day:
+
+- **Orders placed**: the value of trade orders placed.
+- **Collected**: what left the building.
+- **Invoices issued**: what was invoiced.
+- **Payments in**: payments recorded in Wholesale.
+
+The tabs under the cards show the matching list: **Orders placed**, **Collected**, **Invoices issued** and **Payments**. Search by order, invoice, account or amount.
+
+### Print or export the day
+
+Click **Print** for a paper copy, or **Export** to download the day.
+
+<Note>Payments only include what was recorded in Wholesale. Card links and payments taken elsewhere are not on this sheet. If a list is cut at 500 rows, export from each list to get the full day.</Note>
+
+## Needs someone
+
+The cards show:
+
+- **Need someone**: order work waiting for a person.
+- **Late**: picking that has been open too long. The info icon on the card says how long counts as late.
+- **With nobody**: work nobody has claimed yet.
+- **Department work**: lines sent to a department, such as the butcher or the packing bench.
+
+Switch between **Order work** and **Department work** with the tabs. Each row shows the **Work**, **Why** it is waiting, how long it has been **Waiting**, and who it is **With**. Overdue invoices also appear here so someone chases them.
+
+### Claim a job
+
+Click **Claim** on a row. The job is yours and the list shows your name. Click the row to open the order, or the account's **Chasing** section for an overdue invoice.
+
+### Hand a job to someone else
+
+<Steps>
+  <Step title="Open the row menu">
+    Click the menu at the end of the row.
+  </Step>
+  <Step title="Choose the move">
+    Choose **Hand over** to pass your job to a colleague, **Assign** or **Reassign** to give it to someone, or **Unclaim** to put it back in the queue.
+  </Step>
+  <Step title="Add a note">
+    Pick the colleague, add a note for them, and click the button at the bottom (**Hand over**, **Assign** or **Reassign**).
+  </Step>
+</Steps>
+
+**History** in the same menu shows who did what on that job.
+
+<Note>
+- Only the person who has a job can hand it over or unclaim it.
+- You can only give work to someone with Wholesale access.
+- If someone else claims a job first, the list refreshes to show who has it.
+</Note>
+
+### Other things that show here
+
+- **Invoice not raised**: collected orders whose automatic invoice failed. Click the order and use **Retry**.
+- Shop stock requests to fill, if your shops ask your warehouse for stock. Click **Open store transfers** to send them.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Orders" href="/wholesale/orders">Pick, check and invoice trade orders.</Card>
+  <Card title="Floor" href="/wholesale/floor">Department queues on the warehouse tablet.</Card>
+  <Card title="Cheques and ageing" href="/wholesale/money">Chase what accounts owe.</Card>
+</Columns>

@@ -1,6 +1,6 @@
 ---
 title: "Roles and permissions"
-description: "Choose what each role can see and do."
+description: "Create named roles that set what someone can see and change in Resk, and give them in one step when you invite."
 ---
 
 **Where to find it:** **Settings > Team > Roles**
@@ -9,7 +9,57 @@ description: "Choose what each role can see and do."
   <img src="/images/account/roles.jpg" alt="Roles and permissions screen in Resk" />
 </Frame>
 
-## What you can do here
+A role is a named set of access, such as "Floor manager" or "Bookkeeper". When you invite someone on the [Team](/account/team) page, you can pick a saved role instead of choosing every area by hand. Roles here are for dashboard logins. Till staff get their permissions on the [Cashiers](/account/cashiers) tab.
 
-- Use a preset role
-- Create a custom role
+## What you see
+
+- **Roles**: every role for your business. Built-in roles are marked **Built in**. Each row sums up what the role can do. Use **Find a role** to search.
+- **What each role can do**: a grid comparing your roles. **View** means the role can see an area. **Change** means it can also add, edit or approve there. This grid only shows once you have at least one role.
+
+## Create a role
+
+<Steps>
+  <Step title="Start a new role">
+    Select **New role**.
+  </Step>
+  <Step title="Name it">
+    Enter a **Role name** and, if you like, a **Description**.
+  </Step>
+  <Step title="Choose areas">
+    Under **Areas**, pick the role this person gets in each part of Resk, or leave it at **No access**.
+  </Step>
+  <Step title="Add extra permissions (optional)">
+    Under **Extra permissions**, open a group and tick single permissions to add on top of the areas, or tick **Everything in** that group.
+  </Step>
+  <Step title="Save">
+    Select **Create role**.
+  </Step>
+</Steps>
+
+## Edit or delete a role
+
+1. Select **View** on the role's row.
+2. Change the name, areas or permissions and select **Save role**.
+3. To delete it, select **Delete role**, then **Confirm delete**.
+
+<Note>
+Changing or deleting a role does not change people who already have it. They keep their current access. To change one person's access, open them on the **People** tab.
+</Note>
+
+Built-in roles are read-only. To give different access, create a new role.
+
+## Give someone a role
+
+Open **Team > People**, select **Invite someone**, and pick the role under **Your saved roles** in **What can they do?**.
+
+## Export your roles
+
+Select **Export visible roles** to download the roles currently shown, with their descriptions, permissions and areas.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Team" href="/account/team">Invite people and manage their access.</Card>
+  <Card title="Cashiers" href="/account/cashiers">Till staff and their permissions.</Card>
+  <Card title="Manager autonomy" href="/intelligence/manager/autonomy">What the Manager can do without asking.</Card>
+</Columns>

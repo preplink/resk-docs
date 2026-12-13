@@ -1,6 +1,6 @@
 ---
 title: "Cheques, ageing and payments"
-description: "What you are owed, cheques and payment reports."
+description: "Bank and clear cheques, see what each trade account owes by age, chase overdue invoices and report on payments."
 ---
 
 **Where to find it:** **Wholesale > Money**
@@ -9,8 +9,76 @@ description: "What you are owed, cheques and payment reports."
   <img src="/images/wholesale/money.jpg" alt="Cheques, ageing and payments screen in Resk" />
 </Frame>
 
-## What you can do here
+The **Money** group in the Wholesale sidebar has two pages. **Cheques** tracks every cheque from the day you take it until it clears or bounces. **Ageing** shows what each trade account owes and who is chasing it. The screenshot shows **Ageing**.
 
-- Record cheques
-- See ageing by account
-- Run the payment report
+## Cheques
+
+The cards show what is **To bank today**, **Awaiting clearance** and **Bounced**. The tabs filter the list the same way, plus **All**. Each row shows the **Cheque** number, **Account**, the date it is **Dated**, **Where it is** and the **Amount**. Search by number, drawer or account.
+
+### Take a cheque
+
+<Steps>
+  <Step title="Open the account">
+    Go to the trade account's **Payments** section and click **Take a cheque**.
+  </Step>
+  <Step title="Enter the cheque">
+    Fill in the **Cheque number**, **Amount**, who it is **From** as printed on it, the **Bank** (optional), the date written on it and **Taken on**.
+  </Step>
+  <Step title="Choose what it pays">
+    Under **Pays**, pick an invoice, or **Keep on the account** to apply it later.
+  </Step>
+  <Step title="Save">
+    Click **Record cheque**. If the cheque is dated in the future, the button reads **Keep post-dated cheque** and it waits until its date.
+  </Step>
+</Steps>
+
+### Bank, clear or bounce a cheque
+
+Use the row menu on **Cheques**:
+
+- **Record banked**: enter the day it was **Lodged on** and the **Lodgement reference** from the bank slip. A post-dated cheque can only be banked on or after its date.
+- **Mark cleared**: enter the day it showed on the statement.
+- **Record bounced**: the bank returned it unpaid.
+- **Late return**: use only if the bank returned a cheque unpaid after you marked it cleared.
+
+<Warning>When a cheque bounces, the payment comes off the account and its invoices reopen. If the returned cheque fee is on, Resk also invoices the fee, once per cheque, as a one-line invoice on that account. Set the fee under **Settings > Wholesale > General > Returned cheques**.</Warning>
+
+## Ageing
+
+The cards show what is **Owed** in total, **Past due** and **Not yet due**. The **Ageing** table lists each account with **Owed**, **Not due**, **1-30 days**, **31-60 days**, **61-90 days**, **Over 90 days** and **Other**. Days count past each invoice's due date. **Other** is a balance not on an open invoice, such as an opening balance brought over from your old system, less payments not yet applied.
+
+Use the **Show** filter to switch between **Everyone owing** and **Past due only**. **Export** downloads the table.
+
+### Update ageing
+
+Ageing is a saved snapshot, not live. Click **Update** (or **Update now** the first time) to capture what each account owes today. Invoices issued after the snapshot are not in it until you update again.
+
+### Chase an account
+
+<Steps>
+  <Step title="Start a follow-up">
+    In the row menu of an account that owes money, click **Start follow-up**. Choose who chases it and say what happens next.
+  </Step>
+  <Step title="Log each contact">
+    On the **Follow-up** tab, use **Log contact**. Pick **How** (**Phone**, **Email**, **Text** or **In person**), the **Outcome** (**Spoke to them**, **Promised to pay**, **No answer** or **Disputes it**), and the next action date.
+  </Step>
+  <Step title="Record a promise">
+    For **Promised to pay**, put the amount in the note. If the money has not arrived by the date, the case comes back as due.
+  </Step>
+</Steps>
+
+**Assign** passes a case to a colleague. The Manager also opens a follow-up for each invoice once it is past due, and closes it when the invoice is paid. Each account's **Chasing** section shows the same cases.
+
+## Payment reports
+
+- On a delivery run, **Payment report** prints what the driver should collect at each stop, with totals for cash, cheque and card and space for signatures. See [Deliveries](/wholesale/deliveries).
+- In [Reports](/wholesale/reports), **Payments in by method**, **Wholesale payments in**, **Payments by date** and **Payments by user** cover trade payments over any period.
+- The [Day](/wholesale/day) page shows one day's payments.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Trade accounts" href="/wholesale/trade-accounts">Record payments and credit invoices.</Card>
+  <Card title="Reports" href="/wholesale/reports">Payment, debtor and statement reports.</Card>
+  <Card title="Day" href="/wholesale/day">One day's orders, invoices and payments.</Card>
+</Columns>

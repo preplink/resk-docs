@@ -1,12 +1,76 @@
 ---
 title: "Retail till"
-description: "Scan, weigh and sell in a shop."
+description: "Scan, weigh and sell in a shop: ring up a sale, check ID, hold baskets, add codes and discounts, and handle returns."
 ---
 
-**Where to find it:** Till > **Register**
+**Where to find it:** Till > **Sell**
 
-## What you can do here
+In shop mode the till is built for a counter: scan or search products, take payment and get the next customer through. Shop staff use it all day; the back office stays in the dashboard.
 
-- Scan and weigh items
-- Check age-restricted items
-- Hold a basket, add coupons and discounts
+## What you see
+
+The top bar has four tabs:
+
+- **Home**: everyday jobs such as **Count stock**, **Request stock**, the **Calculator**, **Shortcuts and help**, **Register tools** and installing the register app.
+- **Sell**: the register. Products and categories on the left, the current sale on the right with **Total due** and **Checkout**.
+- **Sales**: today's sales, where you find a receipt, refund, exchange or void a sale.
+- **More**: cash drawer, receipts, customers, labels, waste, product sales and settings.
+
+If your business also runs a restaurant, the **Sell** screen has a switch back to **Restaurant**.
+
+## Open the register
+
+Before the first sale of the day, tap **Open Register** and count in the opening float. See [Shifts and cash drawer](/till/shifts). Until the register is open, the till will not take payment.
+
+## Ring up a sale
+
+<Steps>
+  <Step title="Add items">
+    Scan a barcode, or type a barcode, SKU or name in **Scan barcode or search name / SKU**. You can also tap a product in the grid. A barcode scanner works anywhere on the **Sell** screen.
+  </Step>
+  <Step title="Adjust the basket">
+    Change quantities on each line. Tap **Clear** to empty the basket.
+  </Step>
+  <Step title="Take payment">
+    Tap **Checkout** and choose how the customer pays. See [Taking payment](/till/payments).
+  </Step>
+</Steps>
+
+Other ways to add items:
+
+- **Scan with camera**: point the device camera at a product barcode.
+- **Custom item**: sell something that is not in your catalogue at a price you type.
+- **Quick charge**: charge an amount straight away. Needs permission to sell at an open price.
+
+## Weigh items
+
+Products sold by weight open a weigh sheet. If the till runs in the desktop app with a scale connected, the weight comes from the scale. Otherwise type the weight. If you scan a price label from a scale, the till checks the label against the shop price and tells you if they differ. See [Printers, scales and card terminals](/till/hardware).
+
+## Age-restricted items
+
+When an age-restricted item is in the basket, the till shows **Age verification required**. Tick **I have checked valid ID where required** before you take payment. If the customer cannot show ID, refuse the sale. The restricted items come off and the refusal is logged for the manager.
+
+## Hold a sale
+
+Tap **Hold** to park the basket and serve the next customer. Open **Held sales** to bring it back. If the till is offline, the held sale is kept on the till and sent when the line is back. Held sales only show if they are switched on for your shop.
+
+## Add codes, discounts and a customer
+
+- Type a code in **Promo, offer or coupon code**, or scan a coupon or Wallet card.
+- Tap **Discount** to take money off. A price change your role cannot make asks for a manager's PIN.
+- Tap the customer line (it says **Walk-in** by default) to add a customer, see their loyalty level and use their balance.
+
+## Refund, exchange or void
+
+Open **Sales**, find the sale by receipt number, name or item, and choose:
+
+- **Refund**: pick what comes back. Card money goes back to the card it came from, cash comes from the drawer. Store credit needs a customer on the sale.
+- **Exchange**: what comes back and what goes out are one sale. The customer pays or gets back only the difference.
+- **Return without a receipt**: each item goes back at today's shelf price, in cash, and back into stock.
+- **Void sale**.
+
+<Note>
+Cash refunds come out of the drawer, so the till shift must be open. Above the staff limit, a manager approves with their PIN.
+</Note>
+
+**Related:** [Taking payment](/till/payments) · [Stock at the till](/till/stock-at-the-till) · [Register-only till](/till/register-only) · [Products](/retail/products)

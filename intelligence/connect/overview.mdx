@@ -1,6 +1,6 @@
 ---
 title: "How Connect works"
-description: "Link your till, delivery apps, payments and accounts to Resk."
+description: "Link your till, delivery apps, payment providers, accounting and social accounts to Resk, and check each connection is working."
 ---
 
 **Where to find it:** Sidebar > **Connect** (`/connect`)
@@ -9,8 +9,88 @@ description: "Link your till, delivery apps, payments and accounts to Resk."
   <img src="/images/intelligence/connect/overview.jpg" alt="How Connect works screen in Resk" />
 </Frame>
 
-## What you can do here
+Connect is where you link the other apps your business uses to Resk: tills, delivery platforms, payment providers, accounting, WhatsApp, social accounts and Google. Owners and managers set connections up here; anyone with access to Connect can see what is linked.
 
-- Connect a new app
-- Map fields between the app and Resk
-- Check sync health and fix a broken connection
+## What you see
+
+- **Search connected and available**: filters every card by name, description or category.
+- **All categories**: a menu that shows one category at a time, such as **Payments** or **Delivery**.
+- **Tills and channels**: tills and ordering apps synced through Resk, with **Connect a till** for owners. Shows **No till connected yet.** until you add one. Online-only shops do not see this section.
+- **Connected**: a card for every app you have linked, with its status (**Connected**, **Needs attention** or **Pending**) and when it last synced.
+- **Category sections**: every app you can add, grouped as **Point of Sale**, **Payments**, **Delivery**, **Messaging**, **Social**, **Accounting** and more. The order depends on whether you run a restaurant or a shop.
+
+Restaurants also see two links at the top: **POS connections** and **Courier delivery**.
+
+Each card has a button. What it says tells you what happens next:
+
+| Button | What it does |
+| --- | --- |
+| **Set up** | Opens a step-by-step setup window on Connect. |
+| **Connect** | Sends you to the app to sign in and allow access, then brings you back. |
+| **Manage** | Opens the setup window of an app you already linked. |
+| **Reconnect** or **Finish setup** | Signs in again to fix or finish a connection. |
+| **Disable** | Stops Resk using a connected app. |
+| **Request access** | Asks the Resk team to connect an app for you. See [Apps coming soon](/intelligence/connect/coming-soon). |
+
+Hover the **i** next to a card name to read what the app does in Resk.
+
+## Connect an app
+
+<Steps>
+  <Step title="Find the app">
+    Scroll to its category or type its name in **Search connected and available**.
+  </Step>
+  <Step title="Start setup">
+    Click **Set up** or **Connect** on its card. A window opens with a progress bar across the top.
+  </Step>
+  <Step title="Follow the steps">
+    For most apps you click **Continue to** the app, sign in there and allow access. You come straight back to Connect.
+  </Step>
+  <Step title="Wait for the check">
+    Resk confirms the connection with the app. The step turns green and the card moves to **Connected**.
+  </Step>
+</Steps>
+
+<Note>
+If the app does not confirm within about a minute and a half, the window says so. Click **Check again**, or **Sign in again** to start over.
+</Note>
+
+## Connect a till
+
+<Steps>
+  <Step title="Open the till list">
+    In **Tills and channels**, click **Connect a till**. Only the owner sees this button.
+  </Step>
+  <Step title="Pick your till">
+    Click **Sign in** next to your till, or **Connect** if it uses an API key. Tills marked **Not available yet** cannot be linked today.
+  </Step>
+  <Step title="Choose what comes from where">
+    On the connection page, pick who keeps the master copy of each kind of data under **What comes from where**, and link matching items under **Items**.
+  </Step>
+  <Step title="Check the practice run, then go live">
+    Resk first runs a **Practice run**: it works out every change it would make but sends and saves nothing. When the changes look right, click **Go live**. Only the owner can go live.
+  </Step>
+</Steps>
+
+## Check a connection
+
+Click **Details** on a connected card. You see the **Status**, **Last sync**, **Connected since**, any **Problem** in plain words, and **What Resk can do** with the app. A card that says **Not synced yet** has never finished its first sync.
+
+If a card shows **Needs attention**, open it and click **Reconnect**. A message such as "stopped accepting Resk's access" means the sign-in expired or was removed on the app's side.
+
+## Disable a connection
+
+Click **Disable** on the card and confirm. Resk stops reading from the app and anything that depends on it pauses. Your account with that app is not changed, and you can connect again any time. Some apps disconnect from inside their own setup window instead; their pages explain how.
+
+<Warning>
+Only owners can connect or disable HubRise and tills. Payment providers, WhatsApp and Google need an owner or manager.
+</Warning>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Payments" href="/intelligence/connect/payments" />
+  <Card title="Delivery apps" href="/intelligence/connect/delivery" />
+  <Card title="WhatsApp" href="/intelligence/connect/whatsapp" />
+  <Card title="Apps coming soon" href="/intelligence/connect/coming-soon" />
+</Columns>

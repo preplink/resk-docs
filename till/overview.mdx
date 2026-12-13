@@ -1,11 +1,62 @@
 ---
 title: "Resk till (CloudPOS)"
-description: "The Resk till runs in the browser at pos.resk.ai and on Resk tablets."
+description: "The Resk till runs in the browser at pos.resk.ai, in the desktop app and on Android tablets. Learn how it is laid out for restaurants and shops."
 ---
 
-The Resk till runs in any browser at **pos.resk.ai** and in the [Resk tablet app](/devices/android-tablet). It uses the same menu, products, stock and staff as your dashboard.
+The Resk till runs in any browser at **pos.resk.ai**, in the [desktop app](/devices/desktop-app) for Windows and in the [Resk tablet app](/devices/android-tablet). It uses the same menu, products, stock, staff and payment setup as your dashboard, so a change you make in the dashboard reaches every till.
 
-- [Set up a till](/till/set-up)
-- [Restaurant till](/till/restaurant) or [retail till](/till/retail)
-- [Taking payment](/till/payments)
-- [Shifts and cash drawer](/till/shifts)
+Staff open the till with their own four-digit PIN. Everything they do (sales, refunds, voids, drawer openings) is recorded in their name.
+
+## Restaurant and shop modes
+
+The till shows the screens your business needs:
+
+- **Restaurant**: the top bar has **Floor**, **Bookings** (if switched on), **Orders**, **Kitchen** and **More**, plus a **New order** button. See [Restaurant till](/till/restaurant).
+- **Shop**: the top bar has **Home**, **Sell**, **Sales** and **More**. See [Retail till](/till/retail).
+
+If your business is both a restaurant and a shop, a **Restaurant / Shop** switch sits in the top bar. Tap it to change mode. No PIN is needed, and the till remembers the last mode on that device.
+
+## The top bar
+
+- **Your business name and your name**: tap it to open the account menu. From there you can **Clock in**, take a **Break**, **Lock till**, change **My PIN**, open the **Customer display**, start **Training mode** and **End shift**.
+- **Ask Resk**: ask a question about the till or today's trade.
+- The clock, and the till mode switch if you have both modes.
+
+## Banners you may see
+
+| Banner | What it means |
+| --- | --- |
+| **Offline** | The internet is down. Orders still save on this till and sync later. See [Working offline](/till/offline). |
+| **Sync problem** | Some changes could not be sent. Tap **Try again**. |
+| **Register closed** | Open the register with today's float before you take payment. See [Shifts and cash drawer](/till/shifts). |
+| **Training mode** | Orders are practice and stay out of sales and the drawer. Tap **End training** to stop. |
+| **No menu on this till yet** | Add a dish in Menu and publish it, then tap **Try again**. |
+
+## Training mode
+
+Training mode lets new staff practise. Orders rung up in training are marked as practice and stay out of sales, stock and the drawer.
+
+<Steps>
+  <Step title="Open the account menu">
+    Tap your name in the top left.
+  </Step>
+  <Step title="Start training">
+    Tap **Training mode**. If your role cannot start it, a manager approves with their PIN.
+  </Step>
+  <Step title="End training">
+    Tap **End training** on the banner, or **End training mode** in the account menu. The practice orders are cleared from the till.
+  </Step>
+</Steps>
+
+<Note>
+Training mode only shows if it is switched on under **More > Features**. A role without training access sees it greyed out. A manager can add it to the role under Team in the dashboard.
+</Note>
+
+## Get started
+
+<Columns cols={2}>
+  <Card title="Set up a till" href="/till/set-up">Pair a device and give staff their PINs.</Card>
+  <Card title="Taking payment" href="/till/payments">Cash, card terminals, QR, splits and refunds.</Card>
+  <Card title="Shifts and cash drawer" href="/till/shifts">Open the register, count up and print the Z report.</Card>
+  <Card title="Printers, scales and card terminals" href="/till/hardware">What you can connect.</Card>
+</Columns>

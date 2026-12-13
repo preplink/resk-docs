@@ -1,6 +1,6 @@
 ---
 title: "Suppliers and purchasing"
-description: "Suppliers, orders and deliveries."
+description: "Add suppliers, build and send purchase orders, receive deliveries into stock, and record supplier invoices and payments."
 ---
 
 **Where to find it:** **Inventory > Suppliers**
@@ -9,8 +9,164 @@ description: "Suppliers, orders and deliveries."
   <img src="/images/restaurant/suppliers.jpg" alt="Suppliers and purchasing screen in Resk" />
 </Frame>
 
-## What you can do here
+Suppliers is where you keep the people you buy from. Purchase orders, deliveries and till requests live next door in **Inventory > Orders**. Owners and managers use both to keep the kitchen stocked and to track what you owe.
 
-- Add a supplier
-- Order from a supplier
-- Receive a delivery
+## What you see
+
+On **Suppliers**:
+
+- **Active suppliers**: how many suppliers you have.
+- **Open orders**: orders not yet received. **See open orders** takes you to Orders.
+- **Suppliers with products**: suppliers that have at least one ingredient linked to them.
+
+The **Suppliers** table shows each supplier, what they supply, how they take orders (**Orders by**) and how many **Items** you buy from them. Search by name, or filter with **All order methods**.
+
+On **Inventory > Orders** there are three tabs:
+
+- **Purchase orders**: every order with its status, lines, expected date and total.
+- **Till requests**: stock your staff asked for from the till.
+- **Suggested**: suppliers with ingredients below their reorder point, ready to turn into an order.
+
+## Add a supplier
+
+<Steps>
+  <Step title="Open Suppliers">
+    Go to **Inventory**, switch to **Ingredients** and click the **Suppliers** tile.
+  </Step>
+  <Step title="Fill in the form">
+    Click **Add supplier**. Enter the **Supplier name**, **What they supply** (separate several with commas), the **Contact**, **Email**, **Phone** and **Lead time (days)**.
+  </Step>
+  <Step title="Save">
+    Click **Add supplier**.
+  </Step>
+</Steps>
+
+**Orders by** is set from what you save: a supplier with an email shows **Email** and can receive orders straight from Resk. Without an email they show **Phone**, and you place orders your usual way.
+
+To change a supplier later, open them and click **Edit supplier**.
+
+## Open a supplier
+
+Click a supplier to open their page. It shows:
+
+- **Ordering and delivery**: how they take orders, lead time and minimum order.
+- **Contact**: name, email and phone, with a button to email them.
+- **Supplies**: the ingredients you buy from them, with pack and cost. Click one to open it.
+- **Invoices**: their bills and what you have paid (see below).
+- **Orders**: every order with them and its status.
+
+## Supplier products and prices
+
+A supplier's products are the ingredients whose **Supplier** is set to them. To link an ingredient, set its supplier when you add it, or tick ingredients in the Stock table, click **Edit** and change **Supplier**.
+
+Set the price on the ingredient itself. Open it from **Inventory** and, under **Units and packs**, enter the **Buy unit**, what it **Contains** and the **Pack cost**, then click **Save buy unit**. Resk works out the cost per stock unit from the pack. Order and delivery quantities can then be entered in packs.
+
+## Create a purchase order
+
+There are three ways to start an order:
+
+- In **Inventory > Orders > Suggested**, click **Review order** next to a supplier. Resk fills in quantities that top each ingredient up to par.
+- On an ingredient's page, click **Order**.
+- In the Stock table, tick several ingredients and click **Add to order**. Resk puts each one on a draft for its supplier, topped up to par and rounded up to whole packs. An existing draft for that supplier is updated, not replaced.
+
+<Steps>
+  <Step title="Check the lines">
+    The order shows every ingredient from that supplier with **On hand**, **Par** and an **Order** quantity. Change any quantity, or set it to 0 to leave it out. The total and any minimum order show at the bottom.
+  </Step>
+  <Step title="Save it">
+    Click **Save draft**. If you already placed the order by phone, click **Mark as sent** instead.
+  </Step>
+</Steps>
+
+<Note>If ordering is set to **Manager approval** in Inventory settings, a draft needs **Approve** in Purchase orders before it can be sent. The **Approval** card on the Orders page shows which mode you are in.</Note>
+
+To change a draft, click **Edit** on its row in **Purchase orders**.
+
+## Send an order to the supplier
+
+<Steps>
+  <Step title="Find the order">
+    In **Inventory > Orders > Purchase orders**, find the draft or approved order.
+  </Step>
+  <Step title="Send it">
+    Click **Send**. Resk shows who it will email and the total. Click **Send order**.
+  </Step>
+</Steps>
+
+Resk emails the order to the supplier with your email for replies. The status changes to **Emailed by Resk** and the ingredients count as on order.
+
+<Warning>A sent order cannot be unsent. If Resk could not confirm the email went out, the order shows **Send not confirmed**: check with the supplier before sending again.</Warning>
+
+If the supplier has no email, the row shows **Mark as sent** instead. Place the order your usual way, then click it.
+
+## Receive a delivery
+
+<Steps>
+  <Step title="Open the order">
+    In **Purchase orders**, click **Receive** on an order that has been sent.
+  </Step>
+  <Step title="Enter what arrived">
+    Each line starts at the ordered quantity. Change **Received** to what actually came. Where an ingredient has a buy unit, switch the unit to enter cases or bags; **Into stock** shows the result in stock units and **Outstanding** shows anything short.
+  </Step>
+  <Step title="Note any problem">
+    Pick a **Delivery issue** if needed: **Short delivery**, **Damaged**, **Substituted** or **Price differs from expected**. Short delivery is picked for you when you receive less than ordered.
+  </Step>
+  <Step title="Confirm">
+    Click **Receive delivery**.
+  </Step>
+</Steps>
+
+The received amounts are added to on hand straight away and each line is logged in **History** as a supplier delivery. The order becomes **Received**, or **Received with issues** if anything was short or wrong.
+
+<Note>Receiving does not ask for prices. To record what the supplier actually charged, record their invoice on the supplier page.</Note>
+
+## Handle till requests
+
+When staff ask for stock from the till, the request lands in **Inventory > Orders > Till requests** as a draft. Click **Review** on a request to see its lines and costs, then choose **Approve request**, **Mark as sent manually** once your team has placed it, or **Cancel request**. To merge several draft requests into one order, use **Create combined draft**. Nothing is sent to the supplier from here.
+
+## Record a supplier invoice
+
+<Steps>
+  <Step title="Open the supplier">
+    Open the supplier and scroll to **Invoices**. Click **Record invoice**.
+  </Step>
+  <Step title="Enter the bill">
+    Fill in the **Invoice number**, **Invoice date**, **Due date** and **Invoice total**. Under **Purchase order**, link the order it belongs to, if any.
+  </Step>
+  <Step title="Add lines (optional)">
+    Click **Use order lines** to copy the linked order, or **Add line** to type them in. Click **Check invoice match** to compare the invoice with the order and see price differences.
+  </Step>
+  <Step title="Save">
+    Click **Record invoice**.
+  </Step>
+</Steps>
+
+The match check is a preview only. It flags differences for you to review against the paperwork; it does not change the order or your stock. Recording linked line costs updates the supplier's cost history.
+
+The **Invoices** list shows the 20 most recent bills with their date, due date, linked order, status (**Unpaid**, **Part paid**, **Paid** or overdue) and total.
+
+## Mark a bill paid
+
+Resk does not pay suppliers. Pay in your own bank, then record it:
+
+<Steps>
+  <Step title="Open the invoice">
+    In the supplier's **Invoices** list, click the invoice number.
+  </Step>
+  <Step title="Record the payment">
+    Click **Mark paid**. Enter the **Amount paid** (leave it empty to pay the rest), **Paid on**, **Paid by** and an optional **Bank reference**.
+  </Step>
+  <Step title="Save">
+    Click **Record as paid**, or **Record part payment** if you paid less than what is left.
+  </Step>
+</Steps>
+
+Recorded a payment by mistake? Click **Undo** next to it in **Payments**. To see what you still owe across all suppliers, go to **Money > Payments > What you owe**.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Inventory" href="/restaurant/inventory">Stock, counts, prep and waste.</Card>
+  <Card title="Money" href="/restaurant/money">Takings, payments and what you owe.</Card>
+  <Card title="Menu" href="/restaurant/menu">Dishes, recipes and food cost.</Card>
+</Columns>

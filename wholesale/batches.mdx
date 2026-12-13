@@ -1,6 +1,6 @@
 ---
 title: "Batches, trace and recall"
-description: "Batch codes, holds, traceability and recalls."
+description: "Read delivery batch codes, sell the oldest lots first, put suspect stock on hold, and trace or recall a product."
 ---
 
 **Where to find it:** **Wholesale > Stock > Batches and lots**
@@ -9,8 +9,77 @@ description: "Batch codes, holds, traceability and recalls."
   <img src="/images/wholesale/batches.jpg" alt="Batches, trace and recall screen in Resk" />
 </Frame>
 
-## What you can do here
+Every delivery you book in becomes one or more batches (lots). Resk follows each batch from the supplier to the shelf, onto trade orders and till sales. Use these pages to rotate stock, block anything suspect, and answer an inspector's question about where a product came from or went.
 
-- Read a batch code (day, month, year and delivery number)
-- Put stock on hold
-- Trace a batch and run a recall
+The pages sit in the **Stock** group of the Wholesale sidebar: **Batches and lots**, **Stock holds**, **Trace** and **Recall**.
+
+## Read a batch code
+
+Every delivery booked through **Receive stock** gets your own batch code, for example **091226-01**:
+
+- **091226** is the day it was received: 09 December 2026 (day, month, year).
+- **01** is the delivery's number that day. The second delivery that day is 02, and so on.
+
+The code is per delivery, not per item: every batch from that delivery carries it, whatever lot number the supplier printed. Numbers count across all your locations, and a reversed delivery keeps its code, so a code is never used twice. The code stays with the stock when it moves between locations.
+
+Type or scan a batch code in **Deliveries** on **Receive stock** to find the delivery it came in on. You can print it as a barcode on pack labels from **Labels**.
+
+## Batches and lots
+
+The cards show units **Expired on the shelf**, units **Expiring in** your warning window, **Lots on hand** and **Value in lots** at cost. Switch location at the top.
+
+**Lots, sell first** lists lots with the soonest expiry first: put the first good lot of each product out front. Each row shows the **Product**, **Lot**, **Expiry**, **Units**, when it was **Received** and its **Value at cost**. Filter with **All lots**, search by product, lot or order, or **Export**.
+
+To write off expired stock, click **Write off expired**, or tick lots and use **Write off**. Write-offs come out of the chosen lots.
+
+<Note>Counts only change on-hand totals, not lot quantities. That is why **Value in lots** can differ from the stock value on **Stock levels**.</Note>
+
+## Choose which batch leaves
+
+When you click **Move stock** on **Stock levels**, each line shows a **Batch** choice listing the batches at the location the stock leaves from, with their code, expiry and units left. Leave it on **Soonest expiry first** or pick a delivery.
+
+## Put stock on hold
+
+<Steps>
+  <Step title="Open Stock holds">
+    Go to **Stock holds** and click **Hold stock**.
+  </Step>
+  <Step title="Choose what to hold">
+    Find the product by name, code or barcode, choose the location, and enter units (or grams for weighed items).
+  </Step>
+  <Step title="Say why">
+    Add the reason, for example a damaged or recalled batch, and save.
+  </Step>
+</Steps>
+
+Held units stay counted as stock but cannot be sold at the till, online or wholesale. Wholesale orders at that location cannot be picked or collected while a hold is open. Only unreserved stock on hand can be held.
+
+To lift it, use **Release** in the row menu, enter how much can be sold again and why.
+
+## Trace a sale
+
+**Trace** follows every sale line back to the delivery it came from and the supplier. Enter an order, invoice or receipt number, or pick a product. For a product you see its **Deliveries**, **Suppliers** and **Sale lines traced**. Open a delivery to see who it went to. An order's more actions menu also has **Trace batches and suppliers**.
+
+## Run a recall
+
+<Steps>
+  <Step title="Pick the product">
+    Go to **Recall** and choose the product.
+  </Step>
+  <Step title="Choose how to find it">
+    Under **Find by**, choose **One delivery**, **Lot number** (as printed on the pack) or **Between dates**.
+  </Step>
+  <Step title="Find customers">
+    Click **Find customers**. The cards count the **Trade customers** and **Till sales** that got it, and the list shows each customer with their contact details.
+  </Step>
+</Steps>
+
+You can also start a recall from a delivery in **Trace** with **Recall this delivery**.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Stock levels and receiving" href="/wholesale/stock">Book deliveries in and move stock.</Card>
+  <Card title="Counts and movements" href="/wholesale/counts">Count shelves and see every movement.</Card>
+  <Card title="Reports" href="/wholesale/reports">Batch code search report.</Card>
+</Columns>

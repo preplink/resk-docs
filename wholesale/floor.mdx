@@ -1,6 +1,6 @@
 ---
 title: "Floor (packing tablet)"
-description: "Pick and pack orders on the warehouse tablet."
+description: "Each department's queue on a warehouse tablet: claim a job, scan and pick its lines, weigh, pack and hand over."
 ---
 
 **Where to find it:** **Wholesale > Floor** (`/wholesale/floor`)
@@ -9,8 +9,56 @@ description: "Pick and pack orders on the warehouse tablet."
   <img src="/images/wholesale/floor.jpg" alt="Floor (packing tablet) screen in Resk" />
 </Frame>
 
-## What you can do here
+Floor is the screen for the tablet on the warehouse floor. It shows one department's queue at a time, then one job at a time. The office sends work here from an order's **Departments** tab.
 
-- Pick an order
-- Choose the batch you pick from
-- Mark an order packed
+## What you see
+
+The tabs across the top are your departments, for example **Butcher**, **Picking** and **Packing**, each with the number of jobs waiting. Departments come from **Settings > Wholesale > Departments**; you only see the ones you belong to. **Updated** at the top right shows when the queue last refreshed. It refreshes on its own every 20 seconds and when you come back to the tab.
+
+Each job card shows the order number, trade account, when it is due, and a **Frozen** or **Chilled** mark when cold goods are on it. Its state is **Waiting**, **Claimed**, **In progress**, **Paused** or **Handed in**, and it says who has it.
+
+<Note>If you see "You are not in a department yet", ask the owner to add you to one under **Settings > Wholesale > Departments**.</Note>
+
+## Pick and pack a job
+
+<Steps>
+  <Step title="Open and claim it">
+    Tap a job in the queue, then tap **Claim**. Tap **Start** to begin work.
+  </Step>
+  <Step title="Pick each line">
+    Scan each item's barcode in the **Scan** box, or tap **Pick** on the line. A barcode that is not on the job shows "Not on this job".
+  </Step>
+  <Step title="Weigh weighed items">
+    For items sold by weight, type the kilos off the scale and tap **Save weight**. The screen shows what that weight will charge.
+  </Step>
+  <Step title="Pack">
+    Tap **Pack**. It saves what was picked and weighed on the order.
+  </Step>
+</Steps>
+
+**Pack** stays greyed out until every line on the job is picked and every weighed line has a weight. The hint under the button says what is missing.
+
+After packing, the order still needs its check by a second person. That happens on the order's **Picking** tab. See [Orders](/wholesale/orders).
+
+<Warning>A picked weight must be within the weight tolerance set in **Settings > Wholesale**. Outside it, the line cannot be finished.</Warning>
+
+## Hand a job over
+
+Tap **Hand over** on the job. Then either:
+
+- **Hand over to department**: choose the next department and tap **Send to** that department. For example, the butcher sends cut meat on to packing.
+- **Hand over to person**: choose a colleague and tap **Hand over**.
+
+Add a **Note** if the next person needs to know something. The job leaves your queue.
+
+## Who can use it
+
+You need floor access to open the screen and picking access to take work. Someone without picking access sees "You do not have access to take floor work". Packing needs access to pack trade orders.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Orders" href="/wholesale/orders">The full pick, check and collect flow.</Card>
+  <Card title="Needs someone" href="/wholesale/day">Department work waiting for a person.</Card>
+  <Card title="Wholesale settings" href="/wholesale/settings">Departments and weight tolerance.</Card>
+</Columns>

@@ -1,15 +1,88 @@
 ---
 title: "Payments"
-description: "Take card and online payments through Mollie, Stripe, PayPal, Viva or Tapaya."
+description: "Choose who takes card payments and payment links for you: Mollie, or Stripe outside the EU, plus PayPal, Viva or Tapaya where offered."
 ---
 
 **Where to find it:** **Connect** > Payments
 
-<Frame>
-  <img src="/images/intelligence/connect/payments.jpg" alt="Payments screen in Resk" />
-</Frame>
 
-## What you can do here
+The **Payments** section of Connect lists the payment providers you can link. A provider takes card payments, payment links, deposits and online checkout for you, and the money lands in your own account with that provider. Owners and managers set this up.
 
-- Choose a payment provider
-- See which provider handles which payments
+## What you see
+
+Every payment card opens the same **Payment providers** window. It shows:
+
+- **Mollie**, at the top, marked **Recommended** until you connect it. Before you connect, it lists what Mollie takes: **Cards**, **Apple Pay**, **Google Pay**, **iDEAL**, **Bancontact**, **Klarna** and **Card terminals**.
+- **Stripe**, for businesses outside the EU. See [Stripe](/intelligence/connect/stripe).
+- **PayPal**, **Viva** and **Tapaya**, only for businesses where Resk offers them so far.
+
+Each provider shows a status:
+
+| Status | Meaning |
+| --- | --- |
+| **Not connected** | Nothing linked yet. |
+| **Finish setup** | You started but did not finish the provider's sign-up. |
+| **Verifying** | The provider is checking your business. |
+| **Active** | Payments are going through this provider. |
+| **Reconnect needed** | The provider stopped accepting Resk's sign-in. Payments through it are paused. |
+| **Couldn't check** | Resk could not reach the provider. Click **Check again**. |
+
+<Note>
+Which providers you see depends on your business country. Businesses in the EU take payments through Mollie. Businesses in the UK, US, Canada, Australia and other countries outside the EU are offered Stripe.
+</Note>
+
+## Connect a payment provider
+
+<Steps>
+  <Step title="Open the window">
+    In **Connect**, click **Set up** on any payment card, such as **Mollie**.
+  </Step>
+  <Step title="Start the connection">
+    Click **Connect Mollie** (or **Connect** next to another provider).
+  </Step>
+  <Step title="Sign in at the provider">
+    You go to the provider's site. Sign in, or finish their sign-up, and allow access. You come back to Connect.
+  </Step>
+  <Step title="Check the status">
+    Open the window again. The provider shows **Active** once it is ready to take payments.
+  </Step>
+</Steps>
+
+If you started a sign-up and stopped, the button says **Resume Mollie setup** or **Resume setup**. Click it to carry on where you left off.
+
+## Open your provider's dashboard
+
+When a provider is **Active**, click **Open Mollie** (or **Open Stripe**, **Open PayPal**) to go to your account with that provider.
+
+## Disconnect a provider
+
+<Steps>
+  <Step title="Open the window">
+    Click **Manage** on the provider's card in **Connected**.
+  </Step>
+  <Step title="Disconnect">
+    Click **Disconnect** next to the provider.
+  </Step>
+  <Step title="Confirm">
+    Click **Disconnect** again in the confirmation, or **Keep it** to cancel.
+  </Step>
+</Steps>
+
+<Warning>
+Payment links, deposits and checkout that use that provider stop working until you connect it again. Money already paid stays in your account with the provider.
+</Warning>
+
+## If something goes wrong
+
+- **Couldn't reach your payment providers.** Click **Try again**. Nothing was changed.
+- **Reconnect needed.** Click **Reconnect Mollie** and sign in with the same Mollie account.
+- **The buttons are greyed out.** Only an owner or manager can change payment setup.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Mollie" href="/intelligence/connect/mollie" />
+  <Card title="Stripe" href="/intelligence/connect/stripe" />
+  <Card title="Payments at the till" href="/till/payments" />
+  <Card title="Money" href="/restaurant/money" />
+</Columns>

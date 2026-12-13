@@ -1,10 +1,115 @@
 ---
 title: "Troubleshooting"
-description: "Fixes for common problems."
+description: "Fixes for common problems: signing in, text codes, locked or missing pages, receipt printers, card terminals, wrong VAT, syncing apps and missing alerts."
 ---
 
-If something isn't working, start with these checks, then [contact support](/account/contact).
+Find the problem below and work through the checks in order. If it still does not work, [contact support](/account/contact) with what you tried.
 
-- **A sidebar item is locked:** finish the matching step in [guided setup](/get-started/guided-setup).
-- **A connected app stopped syncing:** open it in [Connect](/intelligence/connect/overview) and check its sync health.
-- **The till is offline:** it keeps selling and syncs when you are back online. See [working offline](/till/offline).
+## I can't sign in
+
+- **"Incorrect email or password"**: check the email for typos, then [reset your password](/get-started/create-account#reset-a-forgotten-password).
+- **"This email is not confirmed yet"**: open the confirmation link Resk emailed you. It works for 24 hours. If it has expired or not arrived, check your spam folder, then enter your email and select **Send a new link**.
+- **"Saved sign-in expired"** in the Resk desktop app: enter your password again.
+- **"Your session changed in another tab"**: you signed in or out somewhere else in the same browser. Sign in again.
+
+## The password reset link does not work
+
+If you see **This reset link has expired or is invalid**, go back to the sign-in screen, select **Reset password** and ask for a new link. Then use the link in the newest email.
+
+## The text code does not arrive at signup
+
+<Steps>
+  <Step title="Check the number">
+    The screen shows the number the code went to. If it is wrong, select **Use a different number**.
+  </Step>
+  <Step title="Ask for a new code">
+    Wait for the countdown to end, then select **Send a new code**.
+  </Step>
+  <Step title="Try again later">
+    If you see **We could not send a text just now**, wait a minute and try again.
+  </Step>
+</Steps>
+
+## A sidebar item shows a lock
+
+Some new accounts see **AI phone agent**, **Orders**, **Menu** or **Money** locked until the matching [launch](/get-started/launch-checklist) step is done. Select the locked item to open that step, finish it, and the item unlocks.
+
+## A page I need is missing
+
+Resk hides pages your role cannot open, and pages that do not apply to your business (for example, tables for a shop). Ask the owner to check your role in [Roles and permissions](/account/roles). If you see **Setup is for the business owner**, only the owner can run setup.
+
+## Receipts are not printing
+
+<Steps>
+  <Step title="Check the till's status">
+    On the till, open **More**, then **Devices**. The **Printing** figure shows **Ready**, **Check printer** or **Browser**.
+  </Step>
+  <Step title="If it says Browser">
+    The till is running in a web browser, so receipts open the print dialog instead of printing straight away. To print straight to a receipt printer, open the till in the [Resk desktop app](/devices/desktop-app).
+  </Step>
+  <Step title="If it says Check printer">
+    Make sure the printer is switched on and connected, and its driver is installed on this computer. Under **Receipt printer**, select **Look for printers**, pick it in **Printer** and select **Save printer**.
+  </Step>
+  <Step title="Print a test">
+    Select **Print a test**. If it does not print, the till shows why.
+  </Step>
+</Steps>
+
+Messages you may see:
+
+- **No printer is installed on this till**: connect the printer, install its driver, then select **Look for printers**.
+- **The saved printer is not connected**: reconnect it, or pick another printer.
+- **Update Resk Desktop to choose a printer here**: update the desktop app, then try again.
+
+<Note>
+Printer settings are saved on each till. A second till needs its own printer set up.
+</Note>
+
+## The card terminal does not take payments
+
+<Steps>
+  <Step title="Check the till">
+    On the till, open **More > Devices**. **Terminals** shows how many are active. If it shows 0 active, the till has no terminal to send payments to.
+  </Step>
+  <Step title="Check your payment provider">
+    In the dashboard, go to **Money > Settings**. Under **Payment providers**, check your provider is connected and shows how many terminals are linked. If your provider shows **Needs Mollie approval** for card terminals, finish the steps in Mollie first.
+  </Step>
+  <Step title="Choose the terminal for till orders">
+    Under **Order handling**, set till orders' **Card payments** to **Send to a linked card terminal**. Choose the **Terminal provider** and the terminal.
+  </Step>
+</Steps>
+
+If the till says **No ready terminals are linked to the selected provider**, the terminal is not linked to the provider you chose. Link it in your provider's account, then choose it again. See [Payments at the till](/till/payments).
+
+## The VAT on orders or receipts is wrong
+
+1. **Restaurants**: go to **Settings > Restaurant settings > Payments and tax**. Check the **VAT rate (%)** and the **VAT** setting: **Included in prices**, **Added on top** or **No VAT**. Pick **No VAT** only if your business is not VAT-registered.
+2. Check the VAT class on the items that look wrong. See [Set VAT classes](/restaurant/menu#set-vat-classes).
+3. **Shops**: check your rates in **Settings > Retail settings > VAT rules**.
+
+<Warning>
+A VAT change applies to new orders only. Orders already placed keep the VAT they were made with.
+</Warning>
+
+## Home says "No trading data yet"
+
+Resk has no sales to show. Pair a Resk till, or link your current till or online store from [Connect](/intelligence/connect/overview). Figures appear once sales reach Resk.
+
+## A connected app stopped syncing
+
+Open the app in [Connect](/intelligence/connect/overview) and check its status. If it asks you to reconnect, sign in to the app again. For payments, Mollie may stop accepting the saved sign-in. Reconnect the same Mollie account to carry on.
+
+## The till is offline
+
+The till keeps selling and syncs when you are back online. See [Working offline](/till/offline).
+
+## I am not getting alerts
+
+Check what you are told about in [Notifications](/account/notifications). Alerts go to the owner email and phone saved in [Business settings](/account/business-settings), so make sure they are current.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="FAQ" href="/account/faq">Answers to common questions.</Card>
+  <Card title="Contact support" href="/account/contact">Reach the Resk team.</Card>
+</Columns>

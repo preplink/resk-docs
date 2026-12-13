@@ -1,6 +1,6 @@
 ---
 title: "Orders"
-description: "Trade orders: take, edit, discount and invoice."
+description: "Take a trade order, reserve stock, pick, check, collect and invoice it, and change it when the customer rings back."
 ---
 
 **Where to find it:** **Wholesale > Orders**
@@ -9,9 +9,82 @@ description: "Trade orders: take, edit, discount and invoice."
   <img src="/images/wholesale/orders.jpg" alt="Orders screen in Resk" />
 </Frame>
 
-## What you can do here
+Orders is the list of everything your trade accounts have ordered, from the first line typed to the invoice. Office staff take and edit orders here, and anyone can open an order to see where it stands.
 
-- Take an order for a trade account
-- Edit any part of an order
-- Add a discount
-- Turn an order into an invoice
+## What you see
+
+- **Open orders**: orders with stock reserved, waiting to be picked or collected.
+- **Waiting for check**: picked orders a second person must check.
+- **Reserved value**: the total of open orders, VAT included.
+
+Under **Wholesale orders**, the stage tabs filter the list: **Held**, **Open**, **To pick**, **Picking**, **Waiting for check**, **Ready to collect**, **Collected**, **Cancelled** and **All**. Search by order number, account, code or amount, or use **Placed today** and the date range. Each row shows the **Progress** bar (for example 3 of 4 steps done), the **Total** and when it was **Placed**. Orders placed by customers themselves are marked **Trade portal**.
+
+## Take an order
+
+<Steps>
+  <Step title="Start the order">
+    Click **New order**. You can also click **New order** on a trade account's page.
+  </Step>
+  <Step title="Pick the account and location">
+    Type the account name or code, then choose **Reserve stock at**. Resk shows the account's credit straight away, so a hold or overdue invoice shows before anything is reserved.
+  </Step>
+  <Step title="Add the lines">
+    Search the trade catalogue by name, code or barcode. Enter **Boxes** or **Units**. For a product sold by weight, enter **About kg**; the picker records the real weight later.
+  </Step>
+  <Step title="Change a price if you agreed one">
+    Click **Change price** on a line and enter the new price before VAT, or **Or % off**, and a **Reason**. The price applies to this order only.
+  </Step>
+  <Step title="Reserve the stock">
+    Click **Reserve stock**. The order gets a number and its stock is held back from the till and online shop at that location until the order is collected or cancelled.
+  </Step>
+</Steps>
+
+<Check>The order saves itself as you type. If you close it, or click **Hold**, it waits under the **Held** tab. Click **Resume** to carry on or **Discard** to drop it. A held order reserves nothing.</Check>
+
+<Note>Your role may limit how far below the usual price you can go. Only active trade accounts and products turned on in the wholesale catalogue can be ordered.</Note>
+
+## When credit control refuses an order
+
+Resk checks every staff order against the account. It refuses the order when the account is on hold, when owed plus open orders plus this order would pass the credit limit, when an invoice is past due longer than your settings allow, or when the balance cannot be read.
+
+The refusal says why. You can record a payment, make the order smaller, or let this one order through. Only an owner or manager can do that: the button changes to **Reserve anyway**, which asks for a reason and allows one order for that account. The name and reason are kept. Orders customers place on the trade portal are never let through this way.
+
+## Pick, check and collect
+
+Open an order to see its **Lines**, **Picking**, **Departments**, **Returns** and **History** tabs. On **Picking**:
+
+1. Click **Start picking**. Tick each line picked in full, or type what was picked and why it is short. **Pick all** ticks every line. Click **Save picks**.
+2. Click **Packed, send for check**.
+3. A second person checks it and clicks **Pass check**, or **Send back** with a note saying what to recount.
+4. Click **Record collection** when the goods leave. Stock comes off at the reserved location.
+
+<Warning>The person who checks must not be anyone who started, counted or sent the order for check. Resk blocks the check otherwise.</Warning>
+
+Picking can also happen on the [Floor](/wholesale/floor) tablet. **Pick list** prints the order for the picker. **Pick sheet** on the list prints every open order, or the orders placed on one day, with product totals.
+
+## Raise the invoice
+
+With **Invoice on collection** on in settings, the invoice is raised for what was collected as soon as you record the collection. Otherwise click **Raise invoice** on the order. The invoice uses the order prices and VAT, and the collection date as the supply date. The account needs a postal address first.
+
+The person who recorded the collection cannot raise the invoice. If an automatic invoice fails, the order shows under **Needs someone** with a **Retry**.
+
+## Edit or cancel an order
+
+Click **Edit order**, change the lines and say **Why it changed**, then **Save changes**. Resk replaces the order with a new one: it gets today's prices, a fresh stock and credit check, and a new number. Both orders link to each other.
+
+**Cancel order** (under the order's more actions menu) puts the reserved stock back on sale. It cannot be undone.
+
+<Warning>
+- Once picking has started, only an owner or admin can edit or cancel the order, and the picked goods must go back on the shelf.
+- An order with a payment against it cannot be edited or cancelled.
+- Once an order is collected or invoiced it cannot be edited. Use **Edit invoice** instead: issued invoices never change, so Resk credits the original and issues a corrected invoice. See [Trade accounts](/wholesale/trade-accounts).
+</Warning>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Floor" href="/wholesale/floor">Pick and pack on the warehouse tablet.</Card>
+  <Card title="Trade accounts" href="/wholesale/trade-accounts">Credit limits, invoices and payments.</Card>
+  <Card title="Deliveries" href="/wholesale/deliveries">Send collected orders out on a run.</Card>
+  <Card title="Needs someone" href="/wholesale/day">Work waiting for a person.</Card>
+</Columns>

@@ -1,6 +1,6 @@
 ---
 title: "Customers"
-description: "Every customer, their visits, orders and preferences."
+description: "Find any customer, see their visits, orders, points and consent, add tags and notes, and import or export your list."
 ---
 
 **Where to find it:** Sidebar > **Customers** (`/customers`)
@@ -9,8 +9,81 @@ description: "Every customer, their visits, orders and preferences."
   <img src="/images/growth/customers.jpg" alt="Customers screen in Resk" />
 </Frame>
 
-## What you can do here
+Customers is your list of everyone who has ordered, booked, called or been added by your team. Use it to look someone up, see their history and points, tag them for campaigns, and keep notes your staff can see.
 
-- Find a customer and see their history
-- Add notes and tags
-- Build an audience
+## What you see
+
+- **Header:** **Customers** with the total, plus **Import**, **Export** and **Add customer**.
+- **Group chips:** **All** and each customer group you have, such as Regular or Birthday Club. Click one to show only that group.
+- **Search people...** finds a customer by name, mobile or email.
+- **The list:** **Customer** (name and email), **Group**, **Level**, **Visits**, **Spent**, **Last seen**, **Consent** and **Points**. Click **Level** to sort by level, highest first.
+
+**Consent** shows which channels a customer agreed to for marketing, such as "Email, SMS", or "Opted out: Email, SMS", or **Not recorded**. Shops also see a **Trade** tab for trade accounts.
+
+## Open a customer
+
+Click a customer to open their record:
+
+- **Details:** name, mobile, email, birthday and group. Click **Edit** to change them. The mobile number stays linked to the customer and cannot be edited here.
+- **Tags:** labels such as "vegan" or "office lunch" that you can use to build campaign audiences. Click **Add tag**.
+- **Marketing consent:** what the customer agreed to, per channel. Consent comes from the customer: staff cannot change it.
+- **Loyalty points:** the live balance, rewards ready to use and any store credit. Use **Adjust** to add or remove points.
+- **Referrals:** the customer's **Referral code** and who joined with it. **Get referral code** makes one without sending anything to the customer.
+- **Notes:** click **Add note** for things staff should know, like "Allergic to nuts. Prefers the window table."
+- **Activity:** orders, sales, payments, refunds and invoices, newest first. Training and draft orders are left out.
+
+## Add a customer
+
+<Steps>
+  <Step title="Open the form">
+    Click **Add customer**.
+  </Step>
+  <Step title="Enter their details">
+    Fill in the **Name** and a **Mobile** or **Email**. At least one of the two is required. Add a **Birthday** if you know it.
+  </Step>
+  <Step title="Save">
+    Click **Add customer**.
+  </Step>
+</Steps>
+
+<Note>Adding or importing a customer does not opt them in to marketing. They only get campaign messages once they agree themselves.</Note>
+
+## Import customers
+
+Click **Import**. Upload a **CSV file**, or paste rows under **Or paste rows**, with name, mobile and email, one person per line. A header row is fine, and so is a file exported from a spreadsheet. Before you import, Resk marks rows where the email looks wrong, details are missing, the person is listed twice, or they are already a customer. Click **Import** with the number of people to add the rows that are ready.
+
+## Adjust a customer's points
+
+<Steps>
+  <Step title="Open the adjustment">
+    Choose **Adjust points** from the **...** menu, or **Adjust** in the customer's **Loyalty points** section.
+  </Step>
+  <Step title="Enter the change">
+    Pick **Add points** or **Remove points**, enter a whole number and a **Reason**, such as "Goodwill for a late order".
+  </Step>
+  <Step title="Save">
+    Click **Save change**. The change goes to the customer's loyalty balance with your reason.
+  </Step>
+</Steps>
+
+## Message customers
+
+Tick customers in the list and click **Message selected**, or choose **Send message** from a customer's **...** menu.
+
+- For one customer with a mobile number, you can send a service update about an existing order or booking. Tick **This is an update about an existing order or booking, with no marketing** and click **Send service update**.
+- For several customers, Resk prepares the message and you can **Copy draft**. Bulk and marketing texts are not sent from here. Use [Campaigns](/growth/campaigns) for those.
+
+## Export or delete
+
+- **Export** downloads the customers you are looking at as a PDF or spreadsheet (CSV). Tick customers first to export only those.
+- **Delete customer** in the **...** menu removes the record with its contact details, tags and notes.
+
+<Warning>Deleting a customer cannot be undone.</Warning>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Campaigns and automations" href="/growth/campaigns">Message the customers who said yes.</Card>
+  <Card title="Loyalty, rewards and referrals" href="/growth/loyalty">How points and levels work.</Card>
+  <Card title="Bookings and waitlist" href="/growth/bookings">Guest bookings.</Card>
+</Columns>

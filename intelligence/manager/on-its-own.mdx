@@ -1,15 +1,61 @@
 ---
 title: "What Resk did on its own"
-description: "Actions the Manager took without asking, and why."
+description: "Review the actions the Manager took without asking, undo them, and change what it may do next time."
 ---
 
-**Where to find it:** **Manager > Activity** (`/activity`)
+**Where to find it:** Sidebar > **Resk handled** (classic layout), or **Manager > Records** (Manager-first layout)
 
-<Frame>
-  <img src="/images/intelligence/manager/on-its-own.jpg" alt="What Resk did on its own screen in Resk" />
-</Frame>
 
-## What you can do here
+When your settings in [What Resk can do](/intelligence/manager/autonomy) let the Manager act by itself in an area, it still keeps a record of every action. This is where you check what it did, and undo it if you need to.
 
-- Review what Resk handled by itself
-- Change what it is allowed to do next time
+## Where to look
+
+Where you find this depends on your dashboard layout.
+
+- **Manager-first layout** (some restaurants): everything the Manager did, on its own or after your approval, is in **Manager > Records**, shown above. In the **By** column, **Resk, approved** means the change was approved before it ran, and **Resk** means the Manager ran it without an approval. See [Records](/intelligence/manager/records).
+- **Classic layout** (shops and other restaurants): open **Resk handled**. Search for "Resk handled" with **Search** in the sidebar, or click **See what Resk did on its own** at the bottom of **Settings > What Resk can do**.
+
+The rest of this page covers the classic layout.
+
+## Resk handled
+
+**Resk handled** lists everything the Manager handled, newest first, grouped under **Today**, **Yesterday** and earlier dates. Each line shows what happened, the area it belongs to, and the time.
+
+- Lines that did not simply succeed carry a note: **Didn't complete**, **Needs you** or **In progress**.
+- **Completed work** at the bottom lists finished items from Work, marked **Verified** or **Not confirmed**.
+- Type in **Search activity...** to find a line. Click **Show earlier activity** to load older ones.
+- Click a line to open its detail.
+
+## Done on its own
+
+Click **Done on its own** next to the **Resk handled** heading to see only what the Manager did without asking first, because your settings allowed it. Each line says which area prepared it and how it went.
+
+## Undo an action
+
+<Steps>
+  <Step title="Open Done on its own">
+    Go to **Resk handled** and click **Done on its own**.
+  </Step>
+  <Step title="Find the action">
+    Look for the line you want to reverse.
+  </Step>
+  <Step title="Click Undo">
+    Click **Undo** on that line. You see "Undone." when it is reversed.
+  </Step>
+</Steps>
+
+If a line has no **Undo** button, it says why, for example "This one cannot be undone." If undo fails, you see "Couldn't undo this. It may have already finished."
+
+## Change what it may do next time
+
+At the top of **Done on its own**, click **Change what Resk does on its own**. This opens [What Resk can do](/intelligence/manager/autonomy), where you can lower an area to **Draft for me** so every change waits for your yes.
+
+<Note>
+The Manager never acts alone on messages to customers or suppliers, anything that moves money, or changes that cannot be undone. Those always wait for your approval, so they never appear here as done on its own.
+</Note>
+
+<Columns cols={2}>
+  <Card title="What Resk can do" href="/intelligence/manager/autonomy">Set the level for each area.</Card>
+  <Card title="Records" href="/intelligence/manager/records">The full proof trail.</Card>
+  <Card title="Decisions and approvals" href="/intelligence/manager/approvals">What waits for your yes.</Card>
+</Columns>

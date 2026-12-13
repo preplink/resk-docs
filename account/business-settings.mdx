@@ -1,6 +1,6 @@
 ---
 title: "Business settings"
-description: "Name, address, hours and sites."
+description: "Change your dashboard layout, business details, opening hours and holiday hours, and add another site."
 ---
 
 **Where to find it:** **Settings > Business**
@@ -9,8 +9,93 @@ description: "Name, address, hours and sites."
   <img src="/images/account/business-settings.jpg" alt="Business settings screen in Resk" />
 </Frame>
 
-## What you can do here
+Business settings hold the basic facts about your business: its name, contact details, address, time zone and hours. Resk uses them across the dashboard, your website and the phone agent. Anyone with access to Settings can view this page. Changing it needs write access, usually the owner or an admin.
 
-- Update your business details
-- Set opening hours
-- Add a site
+## What you see
+
+- **Dashboard layout**: choose how the dashboard looks for everyone in the business.
+- **Business details**: name, time zone, owner contact details and address.
+- **Opening hours**: your regular hours for each day of the week.
+- **Holiday hours**: closed days and special opening times on set dates.
+- **Add another site** (or **Sites in** your group name, if you already have more than one): add a branch or switch between sites.
+
+## Choose a dashboard layout
+
+Pick one of the two cards:
+
+- **Manager-first**: the Manager is your home, with the brief at the top. The sidebar is shorter, and Menu, Inventory and Staff stay in it.
+- **Classic**: Home and the full sidebar. You can still ask the Manager from any page.
+
+The choice applies to everyone in the business. Only owners and admins can change it. You can switch back at any time and nothing is lost.
+
+## Update your business details
+
+<Steps>
+  <Step title="Edit the fields">
+    In **Business details**, change any of **Business name**, **Time zone**, **Owner email**, **Owner phone**, **Address**, **City** or **Country**.
+  </Step>
+  <Step title="Save">
+    A bar appears at the bottom of the screen with **Unsaved changes**. Select **Save changes**, or **Discard** to undo.
+  </Step>
+</Steps>
+
+<Note>
+**Business name** cannot be empty. The owner email and phone are where Resk sends your alerts, so keep them current. See [Notifications](/account/notifications).
+</Note>
+
+If your business serves food, you also see **Kind of venue**: **Restaurant**, **Bar**, **Café**, **Takeaway** or **Other**. Pick **Bar** to turn on the bar tools: the drinks grid, happy hour, tab holds and drink VAT.
+
+## Set opening hours
+
+1. In **Opening hours**, tick a day to mark it **Open**, or untick it to mark it **Closed**.
+2. For each open day, set the opening and closing time.
+3. Select **Save changes** in the bar at the bottom.
+
+If a day already has more than one opening window, the extra windows are kept when you save, with a note such as **+1 more window kept**.
+
+## Add holiday hours
+
+<Steps>
+  <Step title="Add a date">
+    In **Holiday hours**, select **Add a date** and pick the date. Only today or later dates can be chosen.
+  </Step>
+  <Step title="Set closed or open">
+    Leave it unticked for a closed day. Tick **Open** to set special times. Select **Add times** for up to three windows on one day.
+  </Step>
+  <Step title="Save">
+    Select **Save changes** in the bar at the bottom.
+  </Step>
+</Steps>
+
+A closing time earlier than the opening time runs past midnight, marked "next day". To delete a date, select **Remove** on its row. If Google profile sync is on, Resk sends your holiday hours to Google.
+
+## Add another site
+
+You can run several branches from one login. Each site gets its own orders, tills and branch page.
+
+<Steps>
+  <Step title="Fill in the site">
+    In **Add another site**, enter **New site name** and **Street address**. City, postcode, country and phone are optional. Choose the type: **Restaurant**, **Shop** or **Restaurant & Shop**. If this is your first extra site, you can also give the group a name.
+  </Step>
+  <Step title="Choose the company">
+    Answer **Does this site use the same company and bank account?** Pick yes to share payments, VAT and the Resk bill. Pick no to give the site its own bill and its own card payments, then enter the **Company name** and, optionally, the **VAT number**.
+  </Step>
+  <Step title="Copy what you need">
+    Leave the box ticked to start the new site with this site's menu or products, or untick it to start from scratch. Under **Let these staff sign in here too**, tick the till staff who will work there. They use the same PIN at every site.
+  </Step>
+  <Step title="Add it">
+    Select **Add site**.
+  </Step>
+</Steps>
+
+To add many sites at once, select **Import several sites from CSV**, paste one site per line, then select **Import sites**.
+
+Once you have more than one site, the list shows each one. Select **Switch to site** to open it. See [Multiple sites](/get-started/multiple-sites).
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Multiple sites" href="/get-started/multiple-sites">Run several venues or shops from one account.</Card>
+  <Card title="Notifications" href="/account/notifications">Choose what Resk tells you and how.</Card>
+  <Card title="Plans and billing" href="/account/billing">Your plan, payment method and invoices.</Card>
+</Columns>

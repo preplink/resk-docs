@@ -1,6 +1,6 @@
 ---
 title: "Restaurant settings"
-description: "Opening hours, service settings and restaurant options."
+description: "Service style, online order pauses, minimum orders, bookings, guest texts, VAT, service charge, till rules and service windows."
 ---
 
 **Where to find it:** **Settings > Restaurant**
@@ -9,7 +9,114 @@ description: "Opening hours, service settings and restaurant options."
   <img src="/images/restaurant/settings.jpg" alt="Restaurant settings screen in Resk" />
 </Frame>
 
-## What you can do here
+Restaurant settings decide how you serve guests and how Resk, the till and your website behave. Owners and managers with settings access can change them; everyone else sees them read-only.
 
-- Set opening hours
-- Change service and ordering options
+<Note>
+Most sections save together. When you change something, a bar shows **Unsaved changes** with **Discard** and **Save changes**. Pausing online orders is the exception: it acts as soon as you select it.
+</Note>
+
+The sections appear in this order.
+
+## Tables, floor plan and QR links
+
+Select **Open floor plan** or **Manage tables and QR links** to go to your tables. See [Tables](/restaurant/tables).
+
+## Service model
+
+Choose a **Service style**: **Full service**, **Hybrid** or **Order-only kitchen**. Picking one sets the switches below to a sensible start; you can still change each one.
+
+| Switch | What it does |
+| --- | --- |
+| **Tables and dine-in seating** | Turn off for dark kitchens and delivery or collection only venues. |
+| **Reservations** | Guests can book a table from your website and Resk channels. Needs tables. |
+| **Waitlist** | Offer a waitlist when you are full. Needs reservations. |
+| **Website ordering** | Guests can order for collection on your website and when Resk answers them. |
+| **QR table ordering** | Guests order from the QR code on their table. Needs tables. |
+
+Resk only offers guests what is switched on here.
+
+## Online orders
+
+Shows **Taking orders** or **Paused until** a time.
+
+- Select **Pause 15 min**, **Pause 30 min**, **Pause 1 hour** or **Pause 2 hours** to stop new web and QR orders for a while. Select **Resume** to take orders again early.
+- Under **Closed dates**, type the days you take no online orders, written like 2026-12-25 and separated by commas. Past dates drop off on their own. You can list up to 100.
+
+## Minimum order
+
+Switch on **Ask for a minimum**, then set the **Amount**, what it **Applies to** (**Eat in**, **Collection**, **Delivery**) and, if you want, the **Days**. Leave every day unticked for a minimum that always applies.
+
+Only food and drink count towards it, never a bag or service charge. Guests see what is left to add, online and at the table, and the till holds **Pay** until the minimum is reached.
+
+## Bar
+
+Only shows for bars. Switch each bar tool on or off:
+
+- **Drinks grid**: your best sellers on one screen of the till, the same on every till. Pick up to 24 items and put them in order.
+- **Happy hour**: the till charges happy hour prices at the times set under **Menu > Happy hour**.
+- **Card holds on tabs**: opening a tab holds an amount on the guest's card. Set the **Hold on a new tab** amount.
+- **Service charge for groups**: adds service charge by itself from the party size you set. Staff can remove it with a reason.
+
+## Reservations
+
+Set the **Table time (minutes)**, the **Largest party** and how far ahead guests can book (**Book up to (days ahead)**). Switch on **Deposits** to ask larger parties for a deposit, then set the **Deposit per guest** and **From party size**.
+
+Turn bookings on or off under **Service model**.
+
+## Guest messages
+
+Texts Resk sends to guests about their booking: **Booking confirmation** and **Reminder before the booking**. With reminders on, set how many **Hours before**.
+
+## Payments and tax
+
+- **VAT rate (%)** and **VAT**: **Included in prices**, **Added on top** or **No VAT**.
+- **Service charge (%)**.
+- **Currency**, as a three-letter code such as EUR.
+- **Order number prefix**, optional, for example GL-.
+
+<Warning>
+A VAT change applies to new orders only. Orders already placed keep the VAT they were made with. Pick **No VAT** only if the business is not VAT-registered.
+</Warning>
+
+## Till rules
+
+- **Takeaways are paid before they go to the kitchen**.
+- **Round cash payments**: **Exact**, **Nearest 5c** or **Nearest 10c**.
+- **Largest open-price item**: staff cannot ring up a custom item above this.
+- **Waste needs a manager from (cost)** and **(items)**, and **Waste needs a photo from (items)**: when logged waste needs a manager's approval or a photo.
+
+## Venue profile
+
+**Cuisine**, **Dress code**, **Kitchen closes**, **Last seating**, **Parking** and **Menu link**. Resk uses these when it answers guest questions.
+
+## Service windows
+
+Times like lunch and dinner, each with its own table length. Without any, bookings follow your opening hours.
+
+<Steps>
+  <Step title="Add a window">
+    Select **Add window**.
+  </Step>
+  <Step title="Set the times">
+    Enter a **Name**, tick the **Days**, and set **Starts**, **Ends**, **Table time (minutes)** (30 to 240) and, if you want, **Most guests**.
+  </Step>
+  <Step title="Limit ordering, if you want">
+    Under **Ordering in this window**, tick **Website ordering**, **QR table ordering** or **Delivery** to limit that channel to these times. With none ticked, a channel takes orders whenever it is on.
+  </Step>
+  <Step title="Save">
+    Leave **In use** ticked and select **Add window**.
+  </Step>
+</Steps>
+
+Use **Edit** or **Delete** on a window to change it. Deleting cannot be undone.
+
+<Check>
+Your opening hours are under **Settings > Business**, and the morning digest and owner alerts are under **Settings > Notifications**.
+</Check>
+
+<Columns cols={2}>
+  <Card title="Tables" href="/restaurant/tables">Tables, floor plan and QR codes.</Card>
+  <Card title="Menu" href="/restaurant/menu">Dishes, prices and happy hour.</Card>
+  <Card title="Business settings" href="/account/business-settings">Opening hours and business details.</Card>
+  <Card title="Bookings" href="/growth/bookings">Where reservations land.</Card>
+</Columns>

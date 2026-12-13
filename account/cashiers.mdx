@@ -1,15 +1,87 @@
 ---
 title: "Cashiers"
-description: "Till-only staff and their PINs."
+description: "Add the people who use the till, set their four-digit PINs and what they can do, and turn off or remove access."
 ---
 
-**Where to find it:** **Settings > Cashiers**
+**Where to find it:** **Settings > Team > Cashiers**
 
 <Frame>
   <img src="/images/account/cashiers.jpg" alt="Cashiers screen in Resk" />
 </Frame>
 
-## What you can do here
+Cashiers are the people who open the till with their own four-digit PIN, so every sale, refund and cash count is recorded in their name. A cashier does not get a dashboard login. To give someone a dashboard login, invite them from [Team](/account/team) instead.
 
-- Add a cashier
-- Reset a PIN
+If your shop sells online only, this tab says nobody signs in at a counter, and there is nothing to set up.
+
+## What you see
+
+The **Cashiers** list shows each person with their role and status. Use **Find a cashier** to search, and the filter to show **Everyone**, **Can sign in**, **Setting a new PIN**, **Locked out** or **Access off**. Select **Refresh** to reload the list after changes made on a till.
+
+Each person has one of these statuses:
+
+- **Can sign in**: their PIN works.
+- **Sets a new PIN at next sign-in**: they must choose a new PIN the next time they open the till.
+- **Locked after wrong PINs**: too many wrong PINs were entered on a till.
+- **Access turned off**: their PIN does nothing until you turn access back on.
+
+## Add a cashier
+
+<Steps>
+  <Step title="Open the form">
+    Select **Add a cashier**.
+  </Step>
+  <Step title="Enter their details">
+    Enter their **Name**. **Email (optional)** is used for PIN reset emails. Choose a **Role**, such as **Cashier**, **Server**, **Kitchen** or **Manager**. The role starts with the usual permissions for that job, and you can change them later.
+  </Step>
+  <Step title="Set a PIN">
+    Type a four-digit **PIN** and the same in **PIN again**. Leave **Ask them to choose their own PIN** ticked if you want the PIN to work once only: at first sign-in they set a new one that only they know.
+  </Step>
+  <Step title="Pick sites">
+    If you have more than one site, tick the sites under **Assigned sites (one PIN across sites)**. One PIN works at all of them.
+  </Step>
+  <Step title="Confirm with your password">
+    Enter **Your Resk password** and select **Add cashier**.
+  </Step>
+</Steps>
+
+<Note>
+Resk asks for your password before anyone new can open the till. If adding fails, the password field is cleared and you need to type it again.
+</Note>
+
+## Change a cashier's role or permissions
+
+1. Select **Edit** on the person's row.
+2. Change their name, email or role. Under **Where they can sign in**, choose their sites, and pick a different role at another site if they do a different job there.
+3. Tick or untick permissions in the groups shown, such as **Orders and payments**, **Cash drawer** and **Stock**.
+4. Select **Save changes**.
+
+Changing the role resets the permissions to that role's usual set. Some permissions are marked **(always on for this role)** and cannot be unticked.
+
+## Reset a forgotten PIN
+
+1. Select **Edit** on the person's row.
+2. Under **New PIN**, type a four-digit PIN in **New PIN** and **New PIN again**.
+3. Select **Set new PIN**.
+
+The person is signed out of every till and uses the new PIN from then on.
+
+## Turn off till access
+
+To stop someone using the till without deleting them, select **Edit**, then **Turn access off** and confirm. They are signed out of every till straight away. Select **Turn access on** later to let them back in with their current PIN.
+
+## Delete a cashier
+
+Select **Edit**, then **Delete**, and confirm. They disappear from the till and from this list.
+
+<Warning>
+Deleting a cashier cannot be undone. If they may come back, turn their access off instead.
+</Warning>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Team" href="/account/team">Dashboard logins for your team.</Card>
+  <Card title="Roles and permissions" href="/account/roles">Named sets of dashboard access.</Card>
+  <Card title="Set up the till" href="/till/set-up">Pair a till and start selling.</Card>
+  <Card title="Shifts" href="/till/shifts">Open and close the cash drawer.</Card>
+</Columns>

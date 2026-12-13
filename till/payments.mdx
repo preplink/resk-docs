@@ -1,13 +1,113 @@
 ---
 title: "Taking payment"
-description: "Card, cash, split, bank transfer and invoice payments."
+description: "Take cash, card on a terminal, QR code, gift card and split payments on the till, add tips, and refund an order."
 ---
 
 **Where to find it:** Till > **Pay**
 
-## What you can do here
+The pay sheet is where a bill becomes a sale. On the restaurant till, tap **Pay** on an order (the button shows the amount due). In shop mode, tap **Checkout** on the **Sell** screen.
 
-- Split a bill
-- Take card payments on a terminal
-- Pay by bank transfer or invoice
-- Refund or return
+<Note>
+The register must be open before you can take payment. If it is closed, the till shows **Register closed** with an **Open register** button. See [Shifts and cash drawer](/till/shifts).
+</Note>
+
+## Restaurant: what you see
+
+- **How to split**: **Whole bill**, **By seat** (when Seat numbers is on), **Split evenly** or **By item**.
+- **Payment method**: **Card**, **Cash**, **QR code**, and when they apply **Gift card** and **Balance** (money the guest holds as top-ups or gift cards).
+- The bill, **Paid so far** and **Left to pay**.
+
+## Take cash
+
+<Steps>
+  <Step title="Choose Cash">
+    Tap **Cash**.
+  </Step>
+  <Step title="Enter what the guest gave">
+    Tap the notes and coins, type an amount under **Cash given**, or tap **Exact**.
+  </Step>
+  <Step title="Finish">
+    The till shows **Change to give**. If the till runs in the desktop app with a cash drawer on the receipt printer, the drawer opens.
+  </Step>
+</Steps>
+
+If your business rounds cash to the nearest 5p or 10p, the till rounds the cash total for you.
+
+## Take a card on a terminal
+
+<Steps>
+  <Step title="Choose Card">
+    Tap **Card**. If **Tips on card** is on, pick **No tip**, **10%**, **12.5%**, **15%** or **Other**.
+  </Step>
+  <Step title="Send to the terminal">
+    Tap **Send** with the amount, for example **Send £42.50 to** your terminal. The guest taps or inserts their card.
+  </Step>
+  <Step title="Wait for approval">
+    The sheet marks the bill paid when the terminal approves. To stop, tap **Cancel on terminal**.
+  </Step>
+</Steps>
+
+<Warning>
+A tip can never be more than the bill. A tip above a quarter of the amount asks you to tap again to confirm.
+</Warning>
+
+**If the terminal is not working**, tap **Terminal not working?**, key the amount on another card machine first, then tap **Card taken on another machine** to record it.
+
+**If no terminal is linked**, the till shows **No card terminal on this till**. With **Card on own machine** switched on in Features, tap **Card on own machine** to record a card you took on a separate machine. Link a terminal in the dashboard under **Money > Payment setup**, then choose it under **Till orders**. See [Payments in Connect](/intelligence/connect/payments).
+
+The till sends card payments to Mollie or Viva terminals linked to your business. To take cards on the tablet itself with Tap to Pay, use the [Resk tablet app](/devices/android-tablet).
+
+## Take a QR payment
+
+Choose **QR code**. Ask the guest to scan the code with their phone camera and pay on their phone. The order settles by itself. On a split bill, the QR code only shows on the last share, because it settles everything left.
+
+## Split a bill
+
+<Steps>
+  <Step title="Pick how to split">
+    Under **How to split**, tap **Split evenly**, **By item** or **By seat**.
+  </Step>
+  <Step title="Set the shares">
+    For **Split evenly**, set **Split between** with the plus and minus buttons. For **By item**, tap the items this guest pays for.
+  </Step>
+  <Step title="Take each share">
+    Take each share by card or cash. The sheet keeps count, for example **Share 2 of 4**, and shows what is **Left to pay**.
+  </Step>
+</Steps>
+
+To take part of a bill, use **Take part of it** and type the **Amount to take now**. The rest stays on the bill.
+
+## After payment
+
+The **Paid in full** sheet shows any change to give. From there you can print the receipt or send it to the guest by email or text. If Rewards is on, the guest can collect points too.
+
+## Shop: ways to pay
+
+At **Checkout** in shop mode you can choose:
+
+- **Cash**: enter the cash given and the till shows **Change due**.
+- **Card**: sends the total to your saved card terminal.
+- **Split payment** or **Cash + card**: split one sale across both.
+- **Charge via QR**: the customer scans and pays on their phone. **Resume QR** goes back to a live QR charge.
+- **Bank transfer**: shows your IBAN and a reference. You confirm the payment later.
+- **Coupon** or **Balance**, when the customer has one on the sale.
+
+## Refund an order
+
+<Steps>
+  <Step title="Find the order">
+    On the restaurant till, open **Orders**, filter by **Paid**, and tap the order. In shop mode, use **Sales**.
+  </Step>
+  <Step title="Start the refund">
+    Tap **Refund**. Choose **Items** or **Amount**, then pick what to refund and a reason under **Why**.
+  </Step>
+  <Step title="Confirm">
+    Tap **Refund** with the amount. Card refunds go back to the card. Cash comes out of the drawer.
+  </Step>
+</Steps>
+
+<Note>
+Refunds open once an order is completed. If your role cannot refund, a manager approves with their PIN. A card refund shows as pending until the card provider confirms it. Every refund is logged under **More > Activity**.
+</Note>
+
+**Related:** [Shifts and cash drawer](/till/shifts) · [Printers, scales and card terminals](/till/hardware) · [Working offline](/till/offline) · [Mollie](/intelligence/connect/mollie)

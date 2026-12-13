@@ -1,6 +1,6 @@
 ---
 title: "HubRise"
-description: "Connect tills and apps through HubRise."
+description: "Connect HubRise to bring in data from the tills and ordering apps linked to it, and optionally send Resk orders back."
 ---
 
 **Where to find it:** **Connect** > HubRise
@@ -9,6 +9,66 @@ description: "Connect tills and apps through HubRise."
   <img src="/images/intelligence/connect/hubrise.jpg" alt="HubRise screen in Resk" />
 </Frame>
 
-## What you can do here
+HubRise links tills and online ordering systems together. The **HubRise** card, under **Integration Middleware**, connects your HubRise account to Resk so the apps already linked to HubRise share their data with Resk. You can also choose to send Resk's delivery and collection orders back to HubRise.
 
-- Connect your HubRise account
+<Note>
+Only the owner can connect or disable HubRise, and only the owner can change order sending.
+</Note>
+
+## Connect HubRise
+
+<Steps>
+  <Step title="Start">
+    Click **Connect** on the **HubRise** card. The window shows the steps **Sign in to HubRise**, **Checking** and **Connected**.
+  </Step>
+  <Step title="Continue to HubRise">
+    Click **Continue to HubRise**. Sign in to your HubRise account and allow access. You come straight back to Connect.
+  </Step>
+  <Step title="Wait for the check">
+    Resk shows **Confirming with HubRise**, then **HubRise is connected.** The card moves to **Connected**.
+  </Step>
+</Steps>
+
+## Send Resk orders to HubRise
+
+By default, HubRise only shares its data with Resk. To send orders the other way:
+
+<Steps>
+  <Step title="Find the switch">
+    On the connected **HubRise** card, find **Send Resk orders to HubRise**. It shows **Off**.
+  </Step>
+  <Step title="Turn it on">
+    Click the switch. The **Send orders to HubRise** window explains what happens.
+  </Step>
+  <Step title="Confirm">
+    Click **Turn on**, or **Cancel** to leave it off. Resk says "Resk orders will now go to HubRise."
+  </Step>
+</Steps>
+
+Resk then sends each delivery and collection order to HubRise when it reaches the kitchen, and updates its status as it is prepared, ready and handed over.
+
+<Warning>
+Turning this on approves those sends for every order, so you are not asked each time. Apps connected to your HubRise account, such as a courier bridge, will act on them. Click the switch again to turn it off at any time; it turns off without asking.
+</Warning>
+
+## Check the connection
+
+Click **Details** on the card to see **Status**, **Last sync**, **Connected since**, any **Problem**, and **What Resk can do** with HubRise, listed as what it can read and write.
+
+## Disable HubRise
+
+Click **Disable** on the card and confirm with **Disable**. Resk stops reading from HubRise and anything that depends on it pauses. Your HubRise account is not changed, and you can connect again any time.
+
+## If something goes wrong
+
+- **HubRise has not confirmed the connection yet**: click **Check again**, or **Sign in again**.
+- **We could not change HubRise order sending. Nothing was changed.**: try the switch again.
+- **The HubRise connection stopped working. Reconnect to restore it.**: click **Reconnect** on the card.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="How Connect works" href="/intelligence/connect/overview" />
+  <Card title="Delivery apps" href="/intelligence/connect/delivery" />
+  <Card title="Orders" href="/restaurant/orders" />
+</Columns>

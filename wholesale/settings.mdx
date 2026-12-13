@@ -1,6 +1,6 @@
 ---
 title: "Wholesale settings"
-description: "Departments, roles, delivery, catalogue and price lists."
+description: "Switch wholesale on, set invoicing, trade portal access, weighed items and credit control, and manage departments, roles, drivers, the catalogue and price lists."
 ---
 
 **Where to find it:** **Settings > Wholesale**
@@ -9,8 +9,99 @@ description: "Departments, roles, delivery, catalogue and price lists."
   <img src="/images/wholesale/settings.jpg" alt="Wholesale settings screen in Resk" />
 </Frame>
 
-## What you can do here
+Wholesale settings decide how your trade side works. They live in the main **Settings**, not in the Wholesale sidebar. The tabs are **General**, **Departments**, **Roles**, **Drivers and vehicles**, **Catalogue** and **Price lists**. You can view them with Wholesale access; changing them needs wholesale settings access.
 
-- Set up departments and roles
-- Configure delivery
-- Build price lists
+## General
+
+### Wholesale
+
+- **Sell wholesale**: when off, no new wholesale orders can be placed. Existing orders stay readable and can still be cancelled.
+- **Currency**: must match your shop currency. It cannot change once a trade account exists.
+- **Invoice on collection**: collecting or dispatching an order raises its invoice for what left. Only for accounts with invoicing on. When off, raise each invoice on the order.
+- **Prices**: trade accounts order from your shop catalogue at shop prices, VAT included, unless a product has a wholesale price or the account has a price list.
+
+### Trade customer access
+
+What trade customers can do when they sign in to the trade portal:
+
+- **See their account and orders**: customers see the trade accounts they belong to and those accounts' orders.
+- **Place orders themselves**: customer orders reserve stock the same way staff orders do. Tick at least one location under **Order from**.
+
+Add the people who can sign in as **Buyers** on each [trade account](/wholesale/trade-accounts).
+
+### Weighed items
+
+Turn on **Sell by weight on trade orders** for items whose stock is kept in grams. The order takes an estimated weight, the picker records the real weight, and the invoice charges that weight at the trade price per kg. Each weighed item needs a trade price per kg before VAT.
+
+**Weight tolerance** (1 to 50%) is how far the picked weight may be from the ordered weight, either way. Outside it, the picker cannot finish the line.
+
+### Credit control
+
+Staff orders are checked against each account's limit, its past-due invoices and whether it is on hold. Set limits and terms on each trade account.
+
+- **Block orders after**: days past the due date before an unpaid invoice stops new orders. Leave it empty and past-due invoices never block.
+- **When the balance cannot be read**: **Refuse the order**, or **Let it through** and note it.
+
+### Credit note numbering
+
+Click **Set up numbering** and enter a **Prefix** (for example CN-), the **First number**, and the **Seller name** and **Seller address** as they print on credit notes. Numbers run on without gaps. A series cannot be changed once used; to change the seller details, add new numbering.
+
+### Returned cheques
+
+Turn on **Invoice a returned cheque fee** and set the fee and VAT %. When a cheque bounces, Resk invoices the fee once, as a one-line invoice on that account.
+
+## Departments
+
+Departments are the teams on your floor, such as a butcher or a packing bench. Work is sent to a department, and its people see it on the [Floor](/wholesale/floor) screen.
+
+<Steps>
+  <Step title="Add one">
+    Click **Add department** and give it a **Name**.
+  </Step>
+  <Step title="Add people">
+    Use **Find a person** to add team members. Invite people under **Team** first.
+  </Step>
+  <Step title="Save">
+    Click **Save**. Use the arrows to put departments in order.
+  </Step>
+</Steps>
+
+**Archive department** stops it taking new work; **Restore department** brings it back.
+
+## Roles
+
+**Staff roles** lists ready-made starting points for Wholesale staff and where each opens (trade accounts, orders, the floor or the driver run). Choose one when you invite someone or change their access in **Team**, then adjust any box. Click **What each role can do** for the full list.
+
+## Drivers and vehicles
+
+Add the drivers who take runs out and the vans they use. See [Deliveries](/wholesale/deliveries#add-drivers-and-vehicles).
+
+## Catalogue
+
+Turn a product on to let trade accounts order it. Turning it off stops new orders only. Click **Set price** to give it a wholesale price before VAT (per kg for weighed items); **Use shop price** goes back to the shop price. The form shows what trade accounts will pay, VAT included.
+
+## Price lists
+
+A price list gives a group of accounts their own prices, for example caterers.
+
+<Steps>
+  <Step title="Create it">
+    Click **New price list**, name it and click **Create**.
+  </Step>
+  <Step title="Add prices">
+    Search for each product, choose the unit or box size it is **Sold as**, enter the **Price before VAT**, and click **Save prices**.
+  </Step>
+  <Step title="Add accounts">
+    Under **Trade accounts**, click **Add a trade account** and pick the accounts that buy from this list.
+  </Step>
+</Steps>
+
+Accounts on a list pay its prices before VAT; products not on it use the catalogue trade price. Changes apply to new orders; orders already placed keep their prices. **Switch off** keeps the list and its accounts, and they pay catalogue prices until you switch it back on.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Wholesale overview" href="/wholesale/overview">How the trade side fits together.</Card>
+  <Card title="Trade accounts" href="/wholesale/trade-accounts">Per-account limits, terms and price lists.</Card>
+  <Card title="Roles" href="/account/roles">What each staff role can do.</Card>
+</Columns>

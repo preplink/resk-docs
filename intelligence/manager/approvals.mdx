@@ -1,6 +1,6 @@
 ---
 title: "Decisions and approvals"
-description: "Review and approve what the Manager wants to do."
+description: "Review, approve or decline the changes the Manager prepared, and follow them until they are confirmed."
 ---
 
 **Where to find it:** **Manager > Work** (`/work`)
@@ -9,8 +9,78 @@ description: "Review and approve what the Manager wants to do."
   <img src="/images/intelligence/manager/approvals.jpg" alt="Decisions and approvals screen in Resk" />
 </Frame>
 
-## What you can do here
+Work is the list of everything the Manager has prepared for your business: changes waiting for your yes, changes it is carrying out, and changes it has finished and checked. Owners and managers come here to clear decisions and to see what happened to each one.
 
-- See every decision waiting for you
-- Approve, change or decline a plan
-- Open the detail behind each decision
+## What you see
+
+The tabs along the top filter the list. Each shows a count.
+
+| Tab | What it shows |
+| --- | --- |
+| **All** | Everything, grouped by stage |
+| **Needs decision** | Changes waiting for your approval |
+| **Assigned to you** | Work someone gave to you |
+| **Executing** | Approved changes Resk is carrying out now |
+| **Verifying** | Changes Resk made and is reading back from the source to confirm |
+| **Done** | Finished and confirmed |
+
+On **All**, the list is split into groups: **Needs decision**, **Needs attention** (failed), **Executing**, **Verifying**, **Verified**, **Done, not confirmed** and **Cancelled**. Each row shows its title and status on the right.
+
+**Done, not confirmed** means Resk made the change but could not read it back from the system it changed. Open the item to check it yourself.
+
+## Approve a change
+
+<Steps>
+  <Step title="Open the item">
+    Click a row under **Needs decision**. The detail opens beside the list.
+  </Step>
+  <Step title="Check what will happen">
+    Read **What Resk will do**, the **Reason**, the **Affected records** and the **Evidence**. The details grid shows the **Owner**, **Due** date, **Authority**, **Area** and any **Amount**.
+  </Step>
+  <Step title="Approve">
+    Click **Approve change**. You see "Approved. Resk is carrying this out." and the item moves to **Executing**, then **Verifying**, then **Done**.
+  </Step>
+</Steps>
+
+<Warning>
+If you see "High-risk change. Check the affected records and sources before approving.", look at the affected records before you approve.
+</Warning>
+
+## Decline a change
+
+<Steps>
+  <Step title="Open the item">
+    Click the row under **Needs decision**.
+  </Step>
+  <Step title="Click Decline">
+    A reason box appears. Typing a reason is optional; it helps the Manager prepare better next time.
+  </Step>
+  <Step title="Confirm">
+    Click **Confirm decline**. Resk will not carry the change out. Click **Keep it** instead if you change your mind.
+  </Step>
+</Steps>
+
+## Undo a finished change
+
+Some finished changes can be put back. Open the item and, if an **Undo** section shows "Changed your mind? Resk can put it back.", click **Undo**, then **Undo change** to confirm. Everything the change set goes back to how it was. If there is no Undo section, that change cannot be undone from here.
+
+## Follow a change that is running
+
+Open an item under **Executing** or **Verifying**. The stage bar at the top shows where it is (**Needs decision**, **Executing**, **Verifying**, **Done**) and the step list shows each step as it finishes. The **Activity** timeline at the bottom lists what happened and when.
+
+If a change failed, the item says **What went wrong**. Resk does not retry failed work on its own: ask the Manager in chat to plan the change again.
+
+## Search and filter
+
+Click **Filters** to search the list and filter by status, priority or category. Active filters show as chips above the list; click **x** on a chip to remove it. The list loads the most recent work first; use search or a filter to find older items.
+
+<Note>
+You can also approve from the **Needs you** cards on the Manager screen, or from WhatsApp if you have linked your phone. A decision made in one place shows as decided everywhere.
+</Note>
+
+<Columns cols={2}>
+  <Card title="Meet the Manager" href="/intelligence/manager/overview">Chat, the brief and approval cards.</Card>
+  <Card title="What Resk can do" href="/intelligence/manager/autonomy">Choose what needs your approval.</Card>
+  <Card title="Records" href="/intelligence/manager/records">Proof of every action.</Card>
+  <Card title="The Manager on WhatsApp" href="/intelligence/manager/whatsapp">Approve from your phone.</Card>
+</Columns>

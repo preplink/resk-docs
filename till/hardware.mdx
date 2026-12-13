@@ -1,12 +1,88 @@
 ---
 title: "Printers, scales and card terminals"
-description: "Connect receipt printers, scales and card terminals."
+description: "Connect a receipt printer, cash drawer, label printer, barcode scanner, weighing scale and card terminal to the Resk till."
 ---
 
 **Where to find it:** Till > **More > Devices**
 
-## What you can do here
+The **Printers and terminal** page shows what this till is connected to and lets you set up its printer and scale. Settings here are saved on this till only, so set up each till separately.
 
-- Add a printer
-- Set up a scale
-- Pair a card terminal
+<Note>
+Most hardware needs the [desktop app](/devices/desktop-app). In a plain browser, receipts print through the browser's print dialog, and the till cannot open a cash drawer or read a scale.
+</Note>
+
+## What you see
+
+Across the top: **Terminals** (how many are active), **Printing**, **Internet** and **This till** (**Desktop app** or **Web**). Below are cards for each card terminal, **Screen size**, **Theme**, the desktop app, the **Receipt printer**, the **Scale** (shops only) and the **Tap sticker**.
+
+## What the till supports
+
+| Hardware | What works | Needs the desktop app |
+| --- | --- | --- |
+| Receipt printer | Any printer installed on the computer, 58 mm or 80 mm paper | To print straight to the printer. In a browser, the print dialog opens. |
+| Cash drawer | A drawer plugged into the receipt printer (ESC/POS). Opens on cash sales and **Open the drawer, no sale** | Yes |
+| Label printer | A separate printer for product labels, with its own label size (shops) | Yes |
+| Barcode scanner | Any USB or Bluetooth scanner that types like a keyboard. The device camera works too | No |
+| Weighing scale | Serial scales speaking CAS, Toledo 8217, Mettler MT-SICS, or another make that sends a continuous weight | Yes (shop mode) |
+| Card terminal | Mollie and Viva terminals linked in the dashboard | No |
+
+## Set up the receipt printer
+
+<Steps>
+  <Step title="Connect the printer">
+    Plug the printer into the computer and install its driver.
+  </Step>
+  <Step title="Find it">
+    On **More > Devices**, under **Receipt printer settings**, tap **Look for printers**.
+  </Step>
+  <Step title="Choose the settings">
+    Pick the **Printer** (or **System default printer**), the **Paper width**, and **When a receipt prints**: **Straight to the printer** or **Show the print dialog**.
+  </Step>
+  <Step title="Save and test">
+    Tap **Save printer**, then **Print a test**.
+  </Step>
+</Steps>
+
+If the till says the saved printer is not connected, reconnect it or pick another. If it says to update Resk Desktop, install the latest version from the dashboard.
+
+To print a kitchen ticket on this till's printer whenever an order first goes to the kitchen, switch on **Kitchen ticket on send** under **More > Features**.
+
+## Connect a scale
+
+Scales are read in shop mode on the desktop app.
+
+<Steps>
+  <Step title="Plug in the scale">
+    Connect it to the computer's serial or USB serial port.
+  </Step>
+  <Step title="Find the port">
+    Under **Scale settings**, tap **Look for ports** and pick the **Port**.
+  </Step>
+  <Step title="Set the make and speed">
+    Choose the **Make** (**CAS**, **Toledo 8217**, **Mettler MT-SICS** or **Other**) and the **Speed**. Both are in the scale's manual or its setup menu.
+  </Step>
+  <Step title="Save">
+    Tap **Save scale**. Weighed items now take the weight from the scale.
+  </Step>
+</Steps>
+
+To stop using the scale, choose **No scale, type weights**. Typing a weight always works.
+
+## Card terminals
+
+Card terminals are paired in the dashboard, not on the till. Go to **Money > Payment setup** and choose the terminal under **Till orders**. On the till, the terminal card shows **Used by this till**, **Active** or **Inactive**. See [Payments in Connect](/intelligence/connect/payments).
+
+To take cards on an Android tablet without a terminal, use Tap to Pay in the [Resk tablet app](/devices/android-tablet).
+
+## Screen size and theme
+
+- **Screen size**: **Compact**, **Standard** or **Large**. Compact fits more orders and dishes on a 15 inch screen. Large reads better on a small tablet.
+- **Theme**: **Light** or **Dark**. Dark is easier on the eyes in a dim bar.
+
+Both change this till only.
+
+## Tap sticker
+
+The **Tap sticker** card gives you one link for this till. Guests tap their phone on the sticker to collect points for the bill on this till. Write the link to an NFC sticker (NTAG213 or 215) with a free app such as NFC Tools, and use **Print QR** for phones without NFC.
+
+**Related:** [Desktop app](/devices/desktop-app) · [Taking payment](/till/payments) · [Retail till](/till/retail) · [Labels](/retail/labels)

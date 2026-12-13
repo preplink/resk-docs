@@ -1,6 +1,6 @@
 ---
 title: "Set up a till"
-description: "Pair a device, add staff PINs and keep it signed in."
+description: "Pair a till with a code from the dashboard or sign it in with the owner account, give staff their PINs, and remove a lost till."
 ---
 
 **Where to find it:** pos.resk.ai, and **Settings > Devices > Tills**
@@ -9,8 +9,69 @@ description: "Pair a device, add staff PINs and keep it signed in."
   <img src="/images/till/set-up.jpg" alt="Set up a till screen in Resk" />
 </Frame>
 
-## What you can do here
+The **Tills** tab lists every till paired with your business and lets you pair a new one. Owners and managers set tills up once. After that, staff open the till with their own PIN.
 
-- Pair a till with a code or QR
-- Give staff their PINs
-- Keep a till signed in on a shared device
+There are two ways to open a till:
+
+- **Pair it with a code** (recommended for a shared counter device). The till belongs to the business, not to a person, and nobody's dashboard password is stored on it.
+- **Sign in with the owner or manager email**. Useful on your own laptop or for a quick test.
+
+## What you see
+
+Each paired till shows its name, location, who is signed in, its status and when it was last seen. Tills that were removed or need pairing again are tucked under **Show tills that are removed or need pairing again**. Select **Refresh** to reload the list.
+
+## Pair a till with a code
+
+<Steps>
+  <Step title="Make a code in the dashboard">
+    Go to **Settings > Devices > Tills** and select **Pair a till**. A **Pairing code** appears with a countdown bar.
+  </Step>
+  <Step title="Open the till">
+    On the till device, open **pos.resk.ai** (or the desktop or tablet app). On the **Open the till** screen, tap **Pair this till with a code instead**.
+  </Step>
+  <Step title="Type the code">
+    On **Pair this till**, type the code under **Pairing code** and tap **Pair till**.
+  </Step>
+  <Step title="Check it worked">
+    The dashboard says the till is paired as soon as it connects. Select **Done**.
+  </Step>
+</Steps>
+
+<Note>
+A code works once and expires. If it runs out, select **Get a new code**. Select **Copy code** to paste it somewhere else.
+</Note>
+
+## Sign in with the owner email
+
+On the **Open the till** screen, enter the **Email** and **Password** of the owner or manager account and tap **Sign in**. Tick **Keep this till signed in** so the till renews the sign-in by itself if it runs out during service.
+
+To sign the till out of the business, tap **Switch admin** on the staff screen.
+
+## Give staff their PINs
+
+Staff are added in the dashboard under **Settings > Team > Cashiers**. See [Cashiers](/account/cashiers). Each person gets a four-digit PIN.
+
+On the till, staff tap their name under **Who is on the till?** and enter their PIN.
+
+- If someone signs in with a temporary PIN, the till asks them to choose their own four digits.
+- **Forgot your PIN?** emails the person a link to set a new one. If no email is sent, a manager resets it.
+- To change your own PIN, open the account menu and tap **My PIN**. The till refuses PINs like 1111 or 1234 and your old PIN.
+
+On a till signed in with the owner email, **Manage POS staff** on the staff screen lets you add and edit staff from the till. A paired till does not show this.
+
+## Remove a till
+
+<Steps>
+  <Step title="Find the till">
+    In **Settings > Devices > Tills**, find the till in the list.
+  </Step>
+  <Step title="Remove it">
+    Select **Remove**, then **Remove till** to confirm.
+  </Step>
+</Steps>
+
+<Warning>
+Whoever is signed in on that till is signed out straight away, and the till stops working until it is paired again. Use this for a lost or stolen device.
+</Warning>
+
+**Related:** [Your devices](/devices/overview) · [Cashiers](/account/cashiers) · [Roles](/account/roles) · [Desktop app](/devices/desktop-app)

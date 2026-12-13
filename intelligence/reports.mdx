@@ -1,6 +1,6 @@
 ---
 title: "Reports"
-description: "Every report Resk can run, and how to export it."
+description: "Find and run any report for your restaurant or shop, change the period and filters, save it, and download it as PDF, CSV or Excel."
 ---
 
 **Where to find it:** Sidebar > **Reports** (`/reports`)
@@ -9,8 +9,93 @@ description: "Every report Resk can run, and how to export it."
   <img src="/images/intelligence/reports.jpg" alt="Reports screen in Resk" />
 </Frame>
 
-## What you can do here
+Reports lists every report Resk can run for your business, grouped by topic, with the question each one answers. Open one, set the period, and download it for your accountant or your records. The count at the top right (for example **19 ready**) says how many you can run.
 
-- Find and run a report
-- Change the date range and filters
-- Export or share a report
+## What you see
+
+- **Find a report**: search by name or by what you want ("card vs cash", "best sellers").
+- **Recent**: reports the Manager built for you in chat.
+- **Your reports**: reports you saved, and on shops, **Build a report**.
+- The report list, in groups such as **Sales**, **Payments**, **Stock movements**, **Customers**, **Profit** and **Team**.
+
+A row with **>** opens the report here. A row with a diagonal arrow opens on another screen (Performance, Money, Staff), already set to the same period. A row marked **Coming soon** cannot be run yet.
+
+## For restaurants
+
+| Group | Reports |
+| --- | --- |
+| **Sales** | **Sales overview**, **Orders**, **Item sales**, **Discounts**, **Sales by channel**, **Forecast against actual** |
+| **Payments** | **Payments**, **Transactions**, **Refunds**, **Cash-ups and Z reports** |
+| **Stock movements** | **Waste** |
+| **Customers** | **Customers**, **Bookings** |
+| **Profit** | **Food cost**, **Profit & loss** |
+| **Team** | **Employee sales**, **Labour cost**, **Hours worked** |
+| **Chain** | **All sites** (only if you run more than one site) |
+
+The sales reports are the same figures the till prints, one section per report.
+
+## For shops
+
+Shops get a longer list, including:
+
+- **Sales**: daily sales and refunds, sales by product, by category and by cashier, and discounts.
+- **Payments**: sales by payment method, register sessions, and **Cash-ups and Z reports** (if you use the Resk till).
+- **Inventory**: stock on hand by location, and batches that expire soon.
+- **Suppliers** and **Customers**: purchases, top suppliers and top customers, and who owes you money.
+- **Accounting**: profit and loss, balance sheet, trial balance, general ledger and cash flow.
+- **Team**: shifts by cashier, with cash variance, and hours worked.
+
+If Wholesale is switched on for your business, you also see trade reports such as **Outstanding customers**, invoices, dispatch and traceability.
+
+## Run a report
+
+<Steps>
+  <Step title="Open it">
+    Click the report in the list, or search for it in **Find a report**.
+  </Step>
+  <Step title="Set the period">
+    Pick a period such as **Today**, **This week** or **Last month**; rarer periods are under **More**. Reports that show a position on one day ask for an **As of** date instead.
+  </Step>
+  <Step title="Add filters">
+    Set any filters the report offers, such as **Compare** (**Previous period** or **Same period last year**), a location, a staff member or a trade customer.
+  </Step>
+</Steps>
+
+Click **All reports** to go back to the list. If you run more than one site, some reports run one site at a time and ask you to choose a site.
+
+## Download, print or share
+
+- Click **Download** and pick **PDF**, **CSV**, **Excel**, **Print** or **Receipt printer** (the formats depend on the report). **Ctrl P** (or **Cmd P** on a Mac) prints too.
+- Click **Copy link** to share the report with its period and filters. Anyone with access to this business can open it.
+- Click **Save**, give it a name and click **Save report**. It appears under **Your reports** at the top of Reports. Saved reports are kept in this browser; on another device, use **Copy link** instead.
+
+## Build your own report (shops)
+
+<Steps>
+  <Step title="Start">
+    Under **Your reports**, click **Build a report**.
+  </Step>
+  <Step title="Choose the data">
+    Pick what to **Look at**, what to **Show by** (and **Then by**), and what to **Add up**. Add filters with **Add a filter**. If you run several sites, choose **This site** or **All sites**.
+  </Step>
+  <Step title="Save or download">
+    Click **Save**, name it, and choose **Share with the team** or keep it to yourself. You can also download it as PDF, CSV or Excel, or print it.
+  </Step>
+</Steps>
+
+Building a report only reads data; it never changes anything.
+
+## Ask the Manager for a report
+
+If a report is not in the list, ask the Manager in chat, for example "sales by product last month". It builds the report and it shows under **Recent**. When a search finds nothing, click **Ask Resk for it instead**.
+
+<Note>
+If a report says "Additional access required", your role does not include that report's data. Ask the owner or an admin to update your access in [Roles](/account/roles).
+</Note>
+
+<Columns cols={2}>
+  <Card title="Performance" href="/intelligence/performance">Charts and comparisons by period.</Card>
+  <Card title="Meet the Manager" href="/intelligence/manager/overview">Ask for a report in plain words.</Card>
+  <Card title="Wholesale reports" href="/wholesale/reports">Trade account reports.</Card>
+  <Card title="Money" href="/restaurant/money">Cash-ups, payouts and profit and loss.</Card>
+</Columns>

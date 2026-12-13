@@ -1,6 +1,6 @@
 ---
 title: "Money"
-description: "Payments, payouts, cash-ups, P&L, gift cards and what you are owed."
+description: "Daily takings, refunds, sales reports, payment links, payouts, gift cards, cash-ups and profit and loss."
 ---
 
 **Where to find it:** Sidebar > **Money** (`/money`)
@@ -9,9 +9,117 @@ description: "Payments, payouts, cash-ups, P&L, gift cards and what you are owed
   <img src="/images/restaurant/money.jpg" alt="Money screen in Resk" />
 </Frame>
 
-## What you can do here
+Money shows what came in, how customers paid, what went back and where the cash drawers ended up. Owners and managers use it to check the day, chase unpaid payment links and read the close of each period.
 
-- Check payments and payouts
-- Do a cash-up
-- Read your P&L
-- Sell and track gift cards
+## What you see
+
+The tabs along the top:
+
+- **Takings**: money in by day, with **By day**, **Refunds** and **Sales reports** views.
+- **Payments**: **Payment links**, **Payouts**, **Gift cards** and **What you owe**. More views can appear if you use Viva or have Xero connected.
+- **Invoices**: invoices and quotes you send to customers. See [Invoices](/restaurant/invoices).
+- **Cash-ups**: every cash drawer opened and closed on the till. Only shows if you use the Resk till.
+- **Profit & loss**: sales, costs and gross profit from your accounting close.
+
+On the right, the page shows the date range and currency in use, and a **Settings** button for payment setup. A number on **Settings** means no payment provider is connected yet. A number on a tab means something needs a look, such as refunds still waiting or cash counts that were off.
+
+If your role cannot see a view, it shows **Viewing access required**. Ask the owner for access.
+
+## Check daily takings
+
+Open **Takings > By day**. The four figures at the top cover the date range you pick:
+
+- **Took**: everything taken, with the number of sales.
+- **Refunded**: money paid back, and its share of takings.
+- **Net**: took minus refunds.
+- **Payments not finished**: payments that are pending or failed. Click **Open order** or **See orders** under it to deal with them.
+
+The **Every day** table lists each day with **Took**, a column per payment method (such as **Card** and **Cash**), **Refunds** and **Net**. Change the range with **Last 7 days**, **Last 14 days** or **Last 30 days**. **How customers paid** below shows each method's total and share.
+
+Click a day to open it. The day panel shows **Took**, **Refunds** and **Net**, then **How it was paid** with the split by method. Click **See the orders** to go to [Orders](/restaurant/orders).
+
+To download the table, click **Export** above it.
+
+## Review refunds
+
+Open **Takings > Refunds**. The figures show what was **Refunded** in the range, how many are **Waiting** and how many **Failed**. The table lists **When**, **Order**, **Amount**, **Paid back to**, **Reason**, **By** and **Status**. Use **Search refunds** to find an order number or reason.
+
+<Note>
+You do not refund from Money. Money goes back the way it came in, and refunds start from the order, on the till or in **Orders**. Click **Refund from an order** to go there. A failed refund is retried from the order.
+</Note>
+
+## Run a sales report
+
+Open **Takings > Sales reports**. This is the same sales report the till prints. Pick a section on the left: **Sales overview**, **Orders**, **Transactions**, **Employee sales**, **Item sales**, **Discounts**, **Payments**, **Refunds** or **VAT**. Choose a period or a custom date and time range, and narrow it to one employee if you need to. You can print the report or download the table as a CSV.
+
+## Request a payment
+
+<Steps>
+  <Step title="Open payment links">
+    Go to **Payments > Payment links** and click **Request payment**.
+  </Step>
+  <Step title="Choose the customer">
+    Search under **Find an existing customer**, or type their **Customer name**, **Email** and **Phone**.
+  </Step>
+  <Step title="Set what they pay">
+    Pick a **Type**: **Payment link**, **Deposit** or **Invoice**. Enter the **Amount**, or click **Add an invoice line** to list items with **Qty** and **Unit price**. Leave **Provider** on **Best available** unless you want a specific one.
+  </Step>
+  <Step title="Send it">
+    Add a **Note to the customer**, choose how long the **Link works for**, tick **Send by email** and/or **Send by SMS**, then click **Send payment link**.
+  </Step>
+</Steps>
+
+If the message could not be sent, Resk shows **Payment link ready** with the link so you can copy it and share it yourself.
+
+The **Payment links and invoices** table lists every request with its status. Use **Copy link**, **Resend** or **Cancel** on a row. The figures above show what is **Waiting to be paid**, what was **Paid** in the range and what **Failed or expired**.
+
+<Note>
+You need a connected payment provider to request payments. Set one up from **Settings**.
+</Note>
+
+## See payouts
+
+Open **Payments > Payouts**. If you take payments through Mollie, you see your **Mollie balances** (available and pending), then **Bank payouts** (transfers from Mollie to your bank) and **Fee invoices** (fees Mollie bills you). Click a row for details. If you also use Stripe or PayPal, **Other providers** has a button to open that provider's own dashboard.
+
+## Track gift cards
+
+Open **Payments > Gift cards**. **Still to spend** is the balance left on active cards. The table lists each **Card** with **Issued**, **Value**, **Balance** and **Status**. Click a card to see its history and code.
+
+To give a card without taking payment, click **Issue gift card**, enter a **Value** and an optional **Name on the card (optional)**, click **Review**, then confirm.
+
+<Note>
+No payment is taken when you issue a card here. To sell a gift card, sell it on the till. Customers spend gift cards on the till, so balances change there. Issuing needs permission to take payments.
+</Note>
+
+**What you owe** shows money customers paid in and have not spent yet: **Customer balances**, **Gift cards** and the total **Owed to customers**. Below it, **What you owe suppliers** lists unpaid supplier bills by supplier, with what is **Overdue**. Resk does not pay suppliers: pay in your bank, then mark the bill paid on the supplier's invoices.
+
+## Check cash-ups
+
+Open **Cash-ups**. Drawers are opened, counted and closed on the till, so this tab is for checking them afterwards. The figures show **Drawers counted**, the total **Over or short**, and how many counts were off by 1 or more in your currency.
+
+The table lists each drawer with **Till**, **Opened**, **Closed**, **By**, **Float**, **Should be**, **Counted** and **Difference**. A drawer still open shows **Open now** and **Not counted**. Differences of 1 or more show in red.
+
+Click a cash-up to open its report. An open drawer shows its **X report**, a closed one its **Z report**, with the sales and cash for that drawer. **Cash movements** lists every cash in, cash out and count. To count a drawer or print a report, see [Shifts and cash drawer](/till/shifts).
+
+## Read profit and loss
+
+Open **Profit & loss**. The figures are **Gross sales**, **Net revenue** and **Gross profit**. Gross profit uses the theoretical cost of your dishes.
+
+Choose a **Close period** of **Day** or **Week** and a **Date**. The table lists each line with its **Basis**: **Measured**, **Estimated** or **Missing**, and the reason anything is missing. If a day has no close yet, the page says the report is incomplete. Click **Generate close pack** to build the close for the period, then **Export** to download it.
+
+<Note>
+Generating a close pack needs full access to the restaurant.
+</Note>
+
+## Set up payments
+
+Click **Settings** at the top right. **Payment providers** shows who takes card payments and payment links for you. Once a provider is connected you can set **Defaults** (currency, card payment and invoice defaults) and **Collection rules**, which decide when Resk asks customers to pay a deposit, full payment or nothing. Without a rule, Resk never collects money on its own.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Invoices" href="/restaurant/invoices">Send invoices and quotes.</Card>
+  <Card title="Orders" href="/restaurant/orders">Refund an order.</Card>
+  <Card title="Shifts and cash drawer" href="/till/shifts">Count the drawer on the till.</Card>
+  <Card title="Staff" href="/restaurant/staff">Labour cost against sales.</Card>
+</Columns>

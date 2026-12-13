@@ -1,16 +1,116 @@
 ---
 title: "Tables"
-description: "Your floor plan, table QR codes and tap tags."
+description: "Add tables and areas, arrange your floor plan, download table QR codes and set up tap tags."
 ---
 
-**Where to find it:** Sidebar > **Tables** (or **Settings > Restaurant > Tables**)
+**Where to find it:** **Settings > Tables**
 
 <Frame>
   <img src="/images/restaurant/tables.jpg" alt="Tables screen in Resk" />
 </Frame>
 
-## What you can do here
+Tables lists every table you seat, where it sits on the floor, and the QR and tap tag links guests use to order. Managers set it up once; the till, bookings and QR ordering all use it.
 
-- Draw your floor plan
-- Print table QR codes
-- Set up tap tags on tables
+## What you see
+
+- **Tables**: tables in use, and how many are switched off.
+- **Seats**: seats at tables in use.
+- **Areas**: rooms or sections, such as Terrace or Bar.
+- **Order by QR**: how many tables guests can order from by scanning.
+- Three views: **List**, **Floor plan** and **Tap tags**.
+
+The **List** groups tables by area and shows **Seats**, **Party size**, **Order by QR** and whether each table is **Placed** on the floor plan.
+
+## Add a table
+
+<Steps>
+  <Step title="Start">
+    Select **Add table**. Resk suggests the next table name.
+  </Step>
+  <Step title="Fill in the details">
+    Set the **Name**, **Seats** (1 to 50) and an **Area**. Pick an area you already use or type a new one.
+  </Step>
+  <Step title="Set party size and shape">
+    **Smallest party** stops smaller bookings being seated here. **Largest party** defaults to the number of seats. Pick a **Shape on the plan**: **By seats**, **Round**, **Square** or **Long**.
+  </Step>
+  <Step title="Save">
+    Leave **In use** and **Order by QR** on, then select **Add table**.
+  </Step>
+</Steps>
+
+To change a table, select it in the list or on the plan, edit it and select **Save**. Each table name must be unique.
+
+<Check>
+Put a table away for the season by switching off **In use**. It keeps its place on the plan.
+</Check>
+
+## Arrange the floor plan
+
+<Steps>
+  <Step title="Open the plan">
+    Select **Floor plan**.
+  </Step>
+  <Step title="Move tables">
+    Drag a table to move it. Select a table and use **Turn** to rotate it. With a keyboard, use the arrow keys (hold Shift to move further) and press R to turn.
+  </Step>
+  <Step title="Save">
+    Select **Save plan**. **Undo moves** puts everything back to the last save.
+  </Step>
+</Steps>
+
+New tables that are not on the plan yet are set out in a block for you. Move them, or select **Save plan** to keep them there. If you leave with unsaved moves, the **Floor plan** button shows **unsaved**.
+
+## Download a table QR code
+
+Each table has its own order link. Guests who scan it order straight to that table.
+
+<Steps>
+  <Step title="Open the table">
+    Select the table in the list.
+  </Step>
+  <Step title="Get the QR">
+    Under **Table QR**, select **Download QR** to save a QR image, or **Copy link** to copy the order link.
+  </Step>
+  <Step title="Print it">
+    Print the QR and leave it on the table.
+  </Step>
+</Steps>
+
+<Note>
+The QR only appears once your website is published and the table has **In use** and **Order by QR** switched on. Until then, the table shows what is missing.
+</Note>
+
+## Set up tap tags
+
+Tap tags are NFC stickers guests tap with their phone. A tap opens a page with the options you choose.
+
+<Steps>
+  <Step title="Add a tag">
+    Select **Tap tags**, then **Add tag**. Pick the **Table** it sits on and, if you like, a **Name** only you see, such as Bar counter.
+  </Step>
+  <Step title="Write the sticker">
+    Open the tag and, under **Sticker link**, select **Copy link**. Write that link onto an NFC sticker with any NFC writer app. **Download QR** gives a printable QR of the same link.
+  </Step>
+  <Step title="Choose the options">
+    By default a tag shows your **Default options**. To change them for one tag, choose **Own for this tag**.
+  </Step>
+</Steps>
+
+Options include **Order**, **Menu**, **Loyalty card**, **Call staff**, **Pay the bill**, **Book a table**, **Review**, **Wi-Fi** and **Link**. You can rename, reorder or switch each one off. **Order**, **Call staff** and **Pay the bill** only show on tags placed on a table that takes QR orders.
+
+The tag list shows how many times each tag was tapped and when.
+
+## Remove a table or tag
+
+Open it and select **Remove**.
+
+<Warning>
+Removing a table stops its QR link working and takes any tap tag off it. Past orders keep the table name. Removing a tag stops the sticker working, and a new tag gets a new link that has to be written again.
+</Warning>
+
+<Columns cols={2}>
+  <Card title="Table tags" href="/devices/table-tags">What guests see when they tap.</Card>
+  <Card title="Restaurant settings" href="/restaurant/settings">Switch QR table ordering on or off.</Card>
+  <Card title="Bookings" href="/growth/bookings">Bookings seated at your tables.</Card>
+  <Card title="Website" href="/growth/website">Publish your website to switch on table links.</Card>
+</Columns>

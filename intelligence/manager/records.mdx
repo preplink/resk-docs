@@ -1,6 +1,6 @@
 ---
 title: "Records"
-description: "The audit trail and receipts for everything Resk did."
+description: "The proof trail of every action the Manager took, with whether each result was read back and confirmed."
 ---
 
 **Where to find it:** **Manager > Records** (`/records`)
@@ -9,7 +9,58 @@ description: "The audit trail and receipts for everything Resk did."
   <img src="/images/intelligence/manager/records.jpg" alt="Records screen in Resk" />
 </Frame>
 
-## What you can do here
+Records is the receipt trail for the Manager. Every action it takes is written here, newest first, together with proof: whether Resk read the result back from the system it changed and confirmed it landed. Use it to check what happened overnight or to answer "did that change actually go through?".
 
-- Find a record by category
-- Open the receipt or evidence for an action
+## What you see
+
+Three totals at the top count this week only (since Monday, in your device's time):
+
+- **Recorded this week**: how many actions Resk recorded.
+- **Read back and confirmed**: how many of those Resk checked and confirmed, for example **6 of 7**.
+- **Failed or short**: actions that failed, or results that did not match what was sent.
+
+Below them, **Everything that happened** lists each action under its date. The columns are:
+
+| Column | What it shows |
+| --- | --- |
+| **Time** | When the action was recorded |
+| **What happened** | The action in plain words, with its area underneath (Inventory, Calls, Money and so on) |
+| **By** | **Resk, approved** if the change was approved before it ran, **Resk** if the Manager ran it by itself |
+| **Proof** | **Confirmed**, **Not confirmed**, **Waiting** or **Failed** |
+
+**Not confirmed** means the action completed but Resk could not read the result back. Completion alone does not prove the change stuck, so check it yourself if it matters.
+
+## Find a record
+
+- Type in **Search records...** to search by what happened, area, who or status.
+- Use **Everything** to show **Actions** or **Failures** only.
+- Use **All areas** to show one area.
+- Use **Anyone** to filter by who ran it.
+
+The list loads recent records first. Click **Load more records** at the bottom to load older ones. Search and filters only cover records that are loaded.
+
+## Open a receipt
+
+<Steps>
+  <Step title="Click a row">
+    Click any row in **Everything that happened**. The receipt opens.
+  </Step>
+  <Step title="Read How it went">
+    **How it went** shows three steps: **Action recorded** (and its area), whether it completed and when, and whether it was **Read back and confirmed**.
+  </Step>
+  <Step title="Open the plan">
+    Under **Open in Resk**, click **Plan** to see the plan the action came from. If no plan was recorded, the receipt says so. The receipt ends with a **Reference** you can quote to support.
+  </Step>
+</Steps>
+
+Receipts are read-only. To reverse a change, open it in [Work](/intelligence/manager/approvals) and use **Undo** if it is offered.
+
+<Note>
+You need access to the Manager's receipts to see this list. If you see "Receipt access required", ask the owner or an admin to update your role in [Roles](/account/roles).
+</Note>
+
+<Columns cols={2}>
+  <Card title="Decisions and approvals" href="/intelligence/manager/approvals">Approve, follow and undo changes.</Card>
+  <Card title="What Resk did on its own" href="/intelligence/manager/on-its-own">Actions taken without asking.</Card>
+  <Card title="Meet the Manager" href="/intelligence/manager/overview">Chat, Work and Records together.</Card>
+</Columns>

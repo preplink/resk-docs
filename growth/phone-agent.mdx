@@ -1,6 +1,6 @@
 ---
 title: "AI phone agent"
-description: "Your AI receptionist answers calls, takes bookings and orders."
+description: "Set up the AI receptionist that answers your calls: its number, voice, greeting, knowledge and what it can handle."
 ---
 
 **Where to find it:** Sidebar > **AI phone agent**
@@ -9,8 +9,110 @@ description: "Your AI receptionist answers calls, takes bookings and orders."
   <img src="/images/growth/phone-agent.jpg" alt="AI phone agent screen in Resk" />
 </Frame>
 
-## What you can do here
+The phone agent answers calls to your Resk phone numbers. It greets callers, answers questions from what you teach it, takes bookings when booking types are set up, and puts callers through to a person when it cannot help. Owners and managers set it up here.
 
-- Set up your number or forward your existing one
-- Choose what the agent says and does
-- Teach it about your business
+## What you see
+
+- **Header:** **Phone agent**, the current **Version**, and a status such as **Answering calls**, **Answering** followed by your main number, or **Paused**. On the right are **Pause agent** (or **Turn back on**) and **Test call**.
+- **Agent card:** the agent's name, its voice, accent and tone, a player for the greeting in the agent's voice, and **Change the greeting**.
+- **Last 28 days:** **Calls answered** as a share and a count, **Passed to your team**, **Average call**, and when there is data, **Known callers**, **Repeat orders**, **Rewards used** and **Paid by saved card**. Test calls are not counted.
+- **Things that need you:** a list of setup gaps, each with a button that opens the right tab. For example **No phone line is live** (**Open phone**), **No number to pass callers to a person** (**See phone setup**), or the agent cannot take bookings yet (**See what it handles**).
+- **Tabs:** **Calls**, **What** *(agent name)* **handles**, **Knowledge**, **Voice**, **Numbers** and **Greeting and hours**.
+
+## Set up the phone agent for the first time
+
+If you have no agent yet, the page walks you through it.
+
+<Steps>
+  <Step title="Get a number">
+    Click **Get a number**. Pick a **Country**, an **Area** if there are several, and optionally the **Digits you would like**. Choose a number from the list (each shows its monthly price, or **Included**) and click **Get** with the number.
+  </Step>
+  <Step title="Wait for approval if needed">
+    Some countries and areas only offer numbers on request. You then see **Your number is on its way**. The number goes live once it is approved, usually within a few days.
+  </Step>
+  <Step title="Turn it on">
+    When the number is ready, click **Turn on phone agent**. Resk creates the agent with a starter greeting. Change the greeting and voice on the tabs below.
+  </Step>
+</Steps>
+
+<Note>Buying a number and turning the agent on need an owner-level role. If your role cannot do it, the page asks you to ask an owner.</Note>
+
+## Manage your numbers
+
+Open the **Numbers** tab.
+
+- **Get a number** adds another number. Calls to any live number reach the agent. Texts go out from the main number.
+- **Make main** sets which number is the main one. The main number shows the **Main** tag.
+- The **...** menu on a number has **Rename** (a name only your team sees, such as "Bookings line"), **Check this number**, and **Give back this number**.
+- A number you asked for shows **Waiting for approval** until it goes live.
+
+<Warning>Giving back a number stops calls and texts to it straight away. You cannot get the same number back.</Warning>
+
+### Pass callers to a person
+
+Under **Transfer to a person**, enter the phone number your team answers, like +353 87 123 4567, and click **Save**. When the agent cannot help, it puts the caller through to this number. With no transfer number, callers are offered a message instead.
+
+## Change the greeting and hours
+
+Open **Greeting and hours** (or click **Change the greeting** on the agent card).
+
+- **Greeting:** the first thing callers hear, up to 240 characters. **Listen to greeting** plays it. **Callers hear** shows the full opening: your greeting with the agent's name, then the call recording notice.
+- **When you are closed:** the message callers hear outside your opening hours.
+- **Agent name:** the name it gives callers. If the name does not fit the voice (for example a female name with a male voice), you see a warning and a **Pick a voice** link.
+- **Tone:** **Friendly**, **Professional** or **Casual**.
+- **Opening hours:** read from your business details. Use **Change in Business settings** to edit them.
+- **Speaking speed:** shown for reference. Resk support changes it for now.
+- **Agent active:** turn it off and calls ring your team.
+
+Click **Save** in the bar at the bottom. Changes apply from the next call.
+
+## Choose a voice
+
+Open **Voice**. Each voice card plays your own greeting when you press play. Turn on **Phone line** to hear it the way callers do, through a phone line. You can also set the **Language** (for example en-IE). Click **Save voice** to keep your choice, or **Discard**.
+
+## Teach it about your business
+
+Open **Knowledge**.
+
+- **Your documents:** click **Upload** or **Add a document** to add PDF, Word, Excel, CSV, text or Markdown files, such as a menu, price list or FAQ. Each file shows **Reading** and then **Ready**. A file marked **Could not read** needs uploading again or as a different file type.
+- **Answers you wrote:** click **Add answer**, pick a **Topic**, type the **Customer question** and the **Approved answer**. The agent says the answer word for word. Click an answer to edit or remove it.
+- **Try a question:** type what a caller would ask and click **Find the answer** to see which parts of your documents the agent would use.
+
+Removing a document stops the agent using it on calls straight away. Your written answers are not affected.
+
+## See what it handles
+
+The **What** *(agent name)* **handles** tab lists what the agent can do on a call today: **Answering calls**, **Questions**, **Bookings**, **Passing callers to a person** and **Phone lines**, each marked ready or off. Anything it cannot do goes to your team.
+
+For restaurants, **Booking setup** shows where bookings live, your **Booking types**, whether callers can choose a team member or book rooms and equipment, and your **Upcoming bookings**. The agent can only take bookings once booking types and availability are set up. Use **Open bookings** to go to [Bookings](/growth/bookings).
+
+## Make a test call
+
+<Steps>
+  <Step title="Open the test">
+    Click **Test call** at the top of the page.
+  </Step>
+  <Step title="Choose who you call as">
+    Leave **Call as** empty to call as a new caller, or type a guest's mobile number to hear how the agent greets someone it knows.
+  </Step>
+  <Step title="Talk to the agent">
+    Click **Start test call** and allow your microphone. The transcript fills in as you talk. Click **End call** when you are done.
+  </Step>
+</Steps>
+
+A test call uses the same agent your callers reach, but nothing is booked, charged or counted in your stats. You can also ring the number shown under **Or ring the number** from any phone. You can test a paused agent too.
+
+## Pause the agent
+
+Click **Pause agent**, then **Pause now**. Calls ring your team straight away until you click **Turn back on**.
+
+<Note>Every save makes a new version. If someone else saved after you opened the page, Resk reads the latest version and keeps their change. Click **Version** in the header to see when the agent was last changed.</Note>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Calls" href="/growth/calls">Every call the agent took.</Card>
+  <Card title="Bookings and waitlist" href="/growth/bookings">Where phone bookings land.</Card>
+  <Card title="Business settings" href="/account/business-settings">Opening hours and business details.</Card>
+  <Card title="Customers" href="/growth/customers">Known callers and their history.</Card>
+</Columns>

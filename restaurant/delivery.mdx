@@ -1,15 +1,122 @@
 ---
 title: "Delivery orders"
-description: "Delivery orders from your own site and delivery apps."
+description: "How delivery orders from your website, the phone, your own entry and delivery apps run in Orders, and how to send them with a courier."
 ---
 
 **Where to find it:** **Orders**, filtered to delivery
 
-<Frame>
-  <img src="/images/restaurant/delivery.jpg" alt="Delivery orders screen in Resk" />
-</Frame>
 
-## What you can do here
+There is no separate delivery screen. Delivery orders run on the same **Orders** board as every other order, so the kitchen and front of house see one queue. This page explains how the two kinds of delivery order behave there:
 
-- Accept and track delivery orders
-- Book a driver with Uber Direct
+- **Your own delivery orders**: placed on your website, taken by the phone agent, or typed in with **New order**. You deliver them with your own drivers, a linked delivery partner or an Uber Direct courier.
+- **Delivery app orders**: Deliveroo, Uber Eats and Just Eat orders that arrive through [Connect](/intelligence/connect/delivery). The app takes the payment and sends its own rider.
+
+## See only delivery orders
+
+<Steps>
+  <Step title="Open All orders">
+    Go to **Orders** and tap **All orders**.
+  </Step>
+  <Step title="Filter by type">
+    In the **Order type** list, pick **Delivery** for your own delivery orders, or pick a delivery app (for example **Deliveroo**) to see only its orders. Each choice shows how many orders it holds.
+  </Step>
+</Steps>
+
+On the **Live** board, delivery orders sit in the same columns as everything else. Their docket shows the delivery time and postcode.
+
+## Run your own delivery orders
+
+Your own delivery orders move through the board like any order:
+
+1. **Needs accepting**: tap **Accept** on website and phone orders.
+2. **In the kitchen**: **Start preparing**, then **Mark ready**.
+3. **Ready**: tap **Out for delivery** when the driver leaves.
+4. **On the way**: tap **Mark delivered** when it arrives. The order is completed.
+
+Online cash orders show **Pay on delivery** as their payment state, so the driver knows to collect.
+
+Open the order to see **Deliver to**: the address, how far away it is, the customer's note and the driver's name and phone once known. The **Details** section shows the delivery fee.
+
+## Send an order with a courier
+
+Your own delivery orders show a **Courier** section on the order page. To book Uber Direct couriers, set up courier delivery first under **Settings > Delivery partners & couriers**.
+
+<Steps>
+  <Step title="Open the delivery order">
+    Open the order from the board or the list.
+  </Step>
+  <Step title="Get a quote">
+    Tap **Get quote**. Resk shows the **Courier fee**, the **Guest fee**, pickup and drop-off times, and when the quote expires.
+  </Step>
+  <Step title="Book the courier">
+    Tap **Request courier** and confirm. The courier fee is charged to you, separate from the guest's order.
+  </Step>
+  <Step title="Track it">
+    The status updates on its own. Tap **Open courier tracking** to follow the courier, or **Refresh** to check now.
+  </Step>
+</Steps>
+
+<Note>
+You can request a courier once the order is paid and has been accepted, is being prepared or is ready. A quote must still be valid when you book. If it has expired, tap **Get quote** again.
+</Note>
+
+To call off a booked courier, type a **Cancellation reason** and tap **Cancel courier**. The provider may charge a cancellation fee. This does not cancel or refund the guest's order.
+
+### Delivery partners
+
+If you work with a local delivery partner linked in Resk, the order shows who it is waiting on, for example "Waiting for ... to accept" or "Picked up by ... (en route to customer)". Until the order is picked up, you can choose another partner under **Delivery partner** and tap **Switch courier**. When you take an order with **New order**, you can pick the partner before placing it.
+
+Courier and partner settings live under **Settings > Delivery partners & couriers**. The **Courier settings** link on the order opens the same page.
+
+## Run delivery app orders
+
+Delivery app orders show on the board with the app's name and number, for example "Deliveroo #7058", and always read **Paid**. They move with these steps:
+
+| Column | Button | What it tells the app |
+| --- | --- | --- |
+| **Needs accepting** | **Accept** | You have the order. |
+| **In the kitchen** | **Start preparing**, then **Mark ready** | The food is being made, then ready for the rider. |
+| **Ready** | **Rider collected** | The rider has the food. The order leaves the board. |
+
+Delivery app orders never go to **On the way**: once the rider collects, the app tracks the rest.
+
+### Reject a delivery app order
+
+You can only reject an order that is still waiting to be accepted.
+
+<Steps>
+  <Step title="Tap Reject">
+    Tap **Reject** on the docket, in the row's **...** menu, or on the order page.
+  </Step>
+  <Step title="Pick a reason">
+    Choose **Item out of stock**, **Kitchen too busy**, **Closing soon**, **Item unavailable today** or **Other**. For **Other**, type the reason. It is sent to the app.
+  </Step>
+  <Step title="Confirm">
+    Tap **Reject order**, or **Keep it** to go back.
+  </Step>
+</Steps>
+
+### The delivery app order page
+
+It shows the items with extras, the subtotal, delivery fee, service fee and total, the customer's first name and phone if the app shared it, the app's own reference, the address and a **Timeline** of each step.
+
+<Warning>
+The app holds the payment, so there is no refund, cancel or print on these orders. Handle refunds and cancellations in the delivery app itself.
+</Warning>
+
+<Note>
+Your role needs permission to view delivery orders to see app orders at all, and permission to update them to move them. With view only, you see "You can view delivery orders but not move them."
+</Note>
+
+## Delivery areas and fees
+
+Delivery areas, fees and minimum order are set up from **Growth > Online ordering**, under **Collection and delivery**. Turn **Delivery** on there, adjust each area's radius, fee and minimum, and use **Check a postcode** to test an address. **Manage delivery areas** opens the full area editor in the classic Restaurant settings view.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Orders" href="/restaurant/orders">The board, the list and the order page.</Card>
+  <Card title="Delivery apps" href="/intelligence/connect/delivery">Connect Deliveroo, Uber Eats and Uber Direct.</Card>
+  <Card title="Online ordering" href="/growth/online-ordering">Collection, delivery and your ordering page.</Card>
+  <Card title="Restaurant settings" href="/restaurant/settings">Delivery partners and other restaurant options.</Card>
+</Columns>

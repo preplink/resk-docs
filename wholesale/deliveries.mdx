@@ -1,6 +1,6 @@
 ---
 title: "Deliveries and driver runs"
-description: "Plan deliveries and run them stop by stop."
+description: "Put collected orders on delivery runs, plan the weekly schedule, and let drivers record each drop on their phone."
 ---
 
 **Where to find it:** **Wholesale > Deliveries** and `/wholesale/driver`
@@ -9,7 +9,82 @@ description: "Plan deliveries and run them stop by stop."
   <img src="/images/wholesale/deliveries.jpg" alt="Deliveries and driver runs screen in Resk" />
 </Frame>
 
-## What you can do here
+A delivery run is one trip: a date, a driver, a vehicle and its stops in order. The office plans runs on **Deliveries**. Drivers open their run on their phone and record each drop.
 
-- Plan the day's deliveries
-- Run a route stop by stop on the driver screen
+## What you see
+
+- **Waiting for a run**: collected orders with no run yet, or whose drop failed.
+- **Runs today** and **Drops today**: delivered stops out of all stops on today's runs.
+
+The tabs are **Runs**, **Waiting for a run** and **Delivery schedule**. On **Runs**, filter by **Planned**, **Out for delivery**, **Completed**, **Cancelled** or **All**, by date, or search by run, driver, vehicle or status. A run carrying chilled or frozen goods in a vehicle without room for them shows **Needs a colder vehicle**.
+
+Before your first run, add your drivers and vans under **Drivers and vehicles**.
+
+## Add drivers and vehicles
+
+Click **Drivers and vehicles** (also under **Settings > Wholesale**). Click **Add driver**, enter their name and phone, and pick the login they sign in with so their runs open on their phone. Click **Add vehicle**, name it (for example Van 1), add the registration and switch on each temperature it has room for: **Ambient**, **Chilled**, **Frozen**.
+
+A driver who leaves is made inactive, so old run sheets keep their name. Changing drivers and vehicles needs access to manage trade orders.
+
+## Make a run
+
+<Steps>
+  <Step title="Pick the orders">
+    Open **Waiting for a run**. It lists orders collected in the last two weeks that are not on a run, and failed drops. Tick them in the order you want to deliver them.
+  </Step>
+  <Step title="Start the run">
+    Click **New run with** (the number of orders you ticked). You can also click **New run** on the **Runs** tab and add stops later.
+  </Step>
+  <Step title="Set the details">
+    Choose the **Date**, **Driver** and **Vehicle**, add **Notes for the driver** if needed, and click **Make run**.
+  </Step>
+</Steps>
+
+## Run the day from the office
+
+Open a run to see its stops. From here you can:
+
+- **Add stop**: add another collected order.
+- Move a stop up or down, or take it off the run, from the stop's menu.
+- **Run sheet**: download the PDF for the driver.
+- **Payment report**: print what the driver should collect on each stop, with spaces for cash, cheque and card and signatures.
+- **Send out**: marks the run out for delivery. It needs at least one stop and a driver.
+- **Mark delivered** or **Not delivered** on each stop. **Not delivered** asks **What happened** and puts the order back on **Waiting for a run**.
+- **Complete run**: closes the run once no stops are waiting.
+- **Change driver or date**, or **Cancel run**.
+
+<Warning>Cancelling a run sends its waiting stops back to **Waiting for a run**. A cancelled run cannot be reopened.</Warning>
+
+## The driver screen
+
+Drivers go to `/wholesale/driver` on their phone. It shows today's run, its stops in order, and **Navigate** and **Call** buttons for each customer.
+
+<Steps>
+  <Step title="Start the run">
+    The driver taps **Start run**. Stops cannot be recorded until the run has started.
+  </Step>
+  <Step title="Record each stop">
+    At each stop the driver chooses **Delivered** or **Not delivered**. For a delivery, they enter who **Received by**, and take a **Signature** (sign with a finger) or a **Photo**. For a failed drop they pick the reason: **Closed**, **Nobody in**, **Refused**, **Wrong address** or **Other**.
+  </Step>
+</Steps>
+
+The office sees each drop as it is recorded, with the signature or photo under the stop. Someone without driver access sees "This page is for delivery drivers" and should ask the owner for driver access.
+
+## Plan the weekly schedule
+
+**Delivery schedule** holds your regular runs: for each weekday, the counties a run covers, its usual driver and vehicle. The weekly pattern repeats every week.
+
+- Click **Set up the weekly pattern** to add each weekday's runs.
+- In the **Week** or **Month** calendar, drag a county or a run to another day, or use its menu. A change on one day applies to that date only.
+- Click **Make runs** on a day to create a delivery run for each scheduled run, filled with the collected orders for its counties.
+- **Accounts to call** lists active trade accounts in the counties delivered that day, with their last order, so you can phone for orders.
+
+Accounts with no county on file never show on a delivery day. Set the county and they join every day that county is delivered.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Orders" href="/wholesale/orders">Pick, check and collect orders before they go out.</Card>
+  <Card title="Cheques and payments" href="/wholesale/money">Bank what drivers bring back.</Card>
+  <Card title="Wholesale settings" href="/wholesale/settings">Drivers, vehicles and departments.</Card>
+</Columns>

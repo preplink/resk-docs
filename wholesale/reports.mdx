@@ -1,6 +1,6 @@
 ---
 title: "Reports and DRS"
-description: "Wholesale reports, DRS and performance comparisons."
+description: "Wholesale sales, payment, invoice and debtor reports, batch code search, and the monthly DRS deposit registers."
 ---
 
 **Where to find it:** **Wholesale > Reports**
@@ -9,8 +9,68 @@ description: "Wholesale reports, DRS and performance comparisons."
   <img src="/images/wholesale/reports.jpg" alt="Reports and DRS screen in Resk" />
 </Frame>
 
-## What you can do here
+**Wholesale > Reports** opens the same list of reports as **Reports** in the main sidebar, so shop and trade reports sit together. Wholesale reports only appear when Wholesale is on for your business, and you only see the ones your role allows. **DRS**, under **More** in the Wholesale sidebar, holds the deposit return registers for drinks containers.
 
-- Run a wholesale report
-- Prepare DRS returns
-- Compare performance between periods
+## Find a report
+
+- Type in **Find a report** to filter the list by name.
+- Or type what you need in the **Ask for a report** box (for example "sales by trade customer last month") and click **Ask Resk**. Name a report and a period to open it, or describe what you need and Resk builds it.
+- **Build a report** under **Your reports** lets you pick what to look at, how to group it and what to add up.
+
+## Reports for wholesale
+
+Reports are grouped by subject. The ones most used on the trade side:
+
+| Group | Reports |
+| --- | --- |
+| Sales | **Sales by trade customer**, **Wholesale sales**, **All sales, retail and wholesale**, **Wholesale sales by category**, **Sales for one customer** |
+| Payments | **Payments in by method**, **Wholesale payments in**, **Payments by date**, **Payments by user**, **Payment receipt** |
+| Receivables | **Outstanding customers** (who owes money and how overdue), **Customer statement** |
+| Invoices | **Invoices**, **Invoices with VAT**, **Invoices with delivery**, **Credit notes**, **Invoice edits** |
+| Traceability | **Batch code search**: where one batch went, who received it and when |
+| DRS | **DRS deposits** |
+
+Open a report, set the period and any filters (account, customer, method), then read it on screen or export it.
+
+<Check>**Outstanding customers** is live. The saved ageing snapshots stay on [Ageing](/wholesale/money).</Check>
+
+## Compare periods
+
+To compare sales and margins between two periods, use [Performance](/intelligence/performance).
+
+## DRS
+
+DRS covers drinks sold in Re-turn deposit containers. It is off by default and the till does not change when you turn it on. If it is off, the **Month** view shows **Turn DRS on**; only someone with DRS access can do it.
+
+DRS has three views:
+
+- **Month**: the month's **Producer report**, **Stock and deposits**, **Distributor register** and, if you have your own shops, **Own shop sales**. The cards show producer units, producer fees, net deposits and when the report is due.
+- **Products**: the products that carry a deposit, with their size, material, deposit and registration. **With gaps** shows products missing a registration, approval, pack size or size band.
+- **Settings**: your DRS answers, such as whether a move to your own shop counts as first placement.
+
+### Prepare a DRS return
+
+<Steps>
+  <Step title="Add your DRS products">
+    In **Products**, click **Add DRS product**, find the product and fill in its facts (size in ml, material, whether you are the producer, reseller or both, and registration).
+  </Step>
+  <Step title="Pull in sales">
+    In **Month**, click **Pull till sales**, and **Pull shop sales** if you have your own shops.
+  </Step>
+  <Step title="Save and export">
+    Under **Reports**, save a version, review it and export the CSV.
+  </Step>
+  <Step title="File it">
+    File the CSV in Re-turn yourself, then mark the report as submitted in Resk with the units, fee and Re-turn reference.
+  </Step>
+</Steps>
+
+<Note>Resk does not file DRS returns for you. Empty boxes stay unknown, not zero, until you record a value. Producer units stay provisional until first placement is confirmed.</Note>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Reports" href="/intelligence/reports">The full reports list and report builder.</Card>
+  <Card title="Cheques and ageing" href="/wholesale/money">Live ageing and follow-up.</Card>
+  <Card title="Batches, trace and recall" href="/wholesale/batches">Trace a product back to its delivery.</Card>
+</Columns>

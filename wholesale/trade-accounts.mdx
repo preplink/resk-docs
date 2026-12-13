@@ -1,6 +1,6 @@
 ---
 title: "Trade accounts"
-description: "Your trade customers, their prices, orders and invoices."
+description: "Add trade customers, set credit limits and terms, record payments, credit invoices, print statements and give buyers portal access."
 ---
 
 **Where to find it:** **Wholesale > Trade accounts**
@@ -9,8 +9,83 @@ description: "Your trade customers, their prices, orders and invoices."
   <img src="/images/wholesale/trade-accounts.jpg" alt="Trade accounts screen in Resk" />
 </Frame>
 
-## What you can do here
+A trade account is a business you sell to on account: a café, a hotel, a staff canteen. Its page holds everything about it: orders, invoices, payments, credit and the people who can order for it online.
 
-- Add a trade account
-- See its orders and invoices
-- Export statements on your letterhead
+## What you see
+
+The cards count **Active accounts**, accounts **On hold** (they cannot place new orders) and **Closed** accounts. The tabs filter the same way, plus **All**. Each row shows the **Account** name and code, **Status**, **Open orders** and when it was **Added**. Use the row menu to put an account on hold, reactivate it or close it.
+
+## Add a trade account
+
+<Steps>
+  <Step title="Open the form">
+    Click **Add trade account**.
+  </Step>
+  <Step title="Choose the business customer">
+    Pick an **Existing business customer**, or choose **New business customer** and enter the **Business name**, **Contact name**, a **Phone** or **Email**, and the **Address**. Invoices need the address.
+  </Step>
+  <Step title="Name the account">
+    Give it an **Account code** (for example TA-001) and an **Account name**, which is shown on orders. Each code can be used once.
+  </Step>
+  <Step title="Save">
+    The account starts as **Active** and can order straight away.
+  </Step>
+</Steps>
+
+<Note>Code and name are fixed once the account exists. Change the billing address, VAT number and contact on the customer record; invoices print what the record says when they are issued.</Note>
+
+## Open an account
+
+Click an account to open its page. The header shows the **Balance** (invoiced, less payments and credit notes), **Owed on invoices**, **Paid, not applied** and the **Credit limit**. The sections are **Overview**, **Orders**, **Proformas**, **Invoices**, **Payments**, **Credit notes**, **Statement**, **Chasing**, **Buyers** and **Settings**. **New order** and **Record payment** sit at the top.
+
+## Set the credit limit and terms
+
+In the account's **Settings** section, under **Credit and terms**, click **Change** next to **Credit limit**. **Change terms** on the **Overview** opens the same form. Enter a **Credit limit** and **Payment terms** in days, add a reason, and save. Empty means no limit, or your default terms.
+
+New orders are refused when owed plus open orders plus the new order would pass the limit. Payment terms set when each new invoice falls due. See [Orders](/wholesale/orders) for what happens when an order is refused.
+
+The same section holds the account's **Price list**, **Invoicing** (turn it on so collected orders are invoiced and payments recorded), **Opening balance** and **Status**.
+
+<Check>Use **Opening balance** to bring over what the account owed in your old system on the day you moved to Resk. It starts the statement and counts towards the credit limit. You can only record one on an account with no invoices or payments in Resk.</Check>
+
+## Record a payment
+
+<Steps>
+  <Step title="Start">
+    Click **Record payment** on the account, or on an invoice.
+  </Step>
+  <Step title="Enter the payment">
+    Choose how it was paid (**Bank transfer**, **Cash** or **Card**), the amount, **Received on**, and the bank reference or terminal receipt number.
+  </Step>
+  <Step title="Apply it">
+    A payment recorded on an invoice goes against that invoice. A payment recorded on the account is kept on the account until you apply it: open the payment's menu in **Payments** and choose **Apply**. Amounts start with the oldest due invoice; change any line. Whatever is not applied stays on the account as credit.
+  </Step>
+</Steps>
+
+Resk does not move money. Recording a payment updates the customer's statement. A partial payment leaves the rest outstanding. Cheques are taken on the [Cheques](/wholesale/money) page.
+
+## Correct or credit an invoice
+
+Issued invoices never change. Open the invoice and click **Edit invoice**, change quantities, prices, lines or the due date, then **Review** and **Confirm**. Resk issues a credit note for the original (whole or just the changed lines) and a corrected invoice. Payments move to the new invoice, then to other unpaid invoices oldest first; anything left stays on the account.
+
+To credit a whole invoice, go to **Credit notes** and click **Credit an invoice**. The credit note reverses the full total, VAT included, and cannot be undone. Set up credit note numbering in [Wholesale settings](/wholesale/settings) first.
+
+## Print a statement
+
+Open the **Statement** section, choose the dates, then download it as **PDF** or **CSV**, or click **Print**.
+
+## Let buyers order online
+
+Under **Buyers**, click **Add buyer** and enter their mobile number or email. They get a link to the trade portal, where they can see the account's orders, invoices and statement, place orders and pay. **Remove buyer** takes their access away. Trade customer access must be on in **Settings > Wholesale**.
+
+## Put an account on hold or close it
+
+From the row menu or the account's **Status**, choose **Put on hold**: no new orders until you click **Reactivate**. **Close account** needs its open orders cancelled or completed first.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Orders" href="/wholesale/orders">Take and invoice trade orders.</Card>
+  <Card title="Cheques and ageing" href="/wholesale/money">Who owes what, and cheques to bank.</Card>
+  <Card title="Wholesale settings" href="/wholesale/settings">Price lists, credit control and numbering.</Card>
+</Columns>

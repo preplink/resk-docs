@@ -1,13 +1,81 @@
 ---
 title: "Resk tablet app (Android)"
-description: "The Resk app for Android tablets: till, orders and Tap to Pay."
+description: "The Resk Kiosk app turns an Android tablet into a staff till: pair it, take a quick card sale with Tap to Pay, or build orders on the floor."
 ---
 
 **Where to find it:** Resk Kiosk app on Android
 
-## What you can do here
+The **Resk Kiosk** app is a till for staff on an Android tablet or phone. It pairs as a till, uses the same staff PINs, menu and orders as the browser till, and takes card payments on the device itself with Tap to Pay, so you do not need a separate card terminal.
 
-- Pair the tablet
-- Take a quick sale with **Pay now**
-- Take cards with Tap to Pay
-- Show a customer display
+<Note>
+Despite its name, the app is not a self-order kiosk for guests. Staff use it. See [Kiosks](/devices/kiosk).
+</Note>
+
+## Pair the tablet
+
+<Steps>
+  <Step title="Make a till code">
+    In the dashboard, go to **Settings > Devices > Tills** and select **Pair a till**.
+  </Step>
+  <Step title="Open the app">
+    Open **Resk Kiosk** on the tablet. On **Open the till**, choose **Pairing code**.
+  </Step>
+  <Step title="Enter the code">
+    Type the one-time code from the dashboard and tap **Pair with this code**.
+  </Step>
+</Steps>
+
+<Warning>
+Use a code from the **Tills** tab. Codes from the **Kiosks** tab do not work in this app.
+</Warning>
+
+You can also choose **Owner email** and sign in with the owner or manager account. Tick **Keep this till signed in** so the sign-in is stored, encrypted, on the device. Staff still need their PIN before the till opens.
+
+## Sign in with your PIN
+
+Staff tap their name and enter their four-digit PIN. If a manager reset the PIN, the app asks the person to choose a new one first. On a tablet signed in with the owner email, **Manage staff** lets you add and edit staff after entering the Resk admin password.
+
+## Set up Tap to Pay
+
+The first time, the home screen shows a card reader banner.
+
+<Steps>
+  <Step title="Install the card reader app">
+    Tap **Install card reader** and install the Tap to Pay companion app when the tablet asks. It is installed and activated once per device.
+  </Step>
+  <Step title="Activate it">
+    Come back to Resk Kiosk and tap **Set up card reader**. Tap **Check again** if the banner does not clear.
+  </Step>
+</Steps>
+
+The app can also use Mollie Tap to Pay through the Mollie POS app. The banner offers **Use Mollie instead**.
+
+## Take a quick sale with Pay now
+
+<Steps>
+  <Step title="Open Pay now">
+    On the home screen, tap **Pay now**.
+  </Step>
+  <Step title="Enter the amount">
+    Type the **Amount** and, if you like, what the payment is for.
+  </Step>
+  <Step title="Charge">
+    Tap **Charge** with the amount. The guest taps their card or phone on the device.
+  </Step>
+</Steps>
+
+When the card is approved, the app shows **Payment received** and records the sale on the till. **View card receipt** opens the card receipt.
+
+<Note>
+If the card was approved but the sale could not be recorded, the app keeps it safely and shows it on the home screen so it can be recorded without charging the guest again. Your staff profile needs permission to take payments.
+</Note>
+
+## Build an order on the floor
+
+Tap **Create order** to open the floor, choose a table and build the order from the menu. Send it to the kitchen and take payment by card or cash. The **More** screen has sales history, menu stock, floor plan, the kitchen screen, activity, the cash drawer and settings.
+
+## End a shift or unpair
+
+Tap the lock in the top right. **End shift** keeps the tablet paired and goes back to the staff PIN screen. **Unpair till** removes the till from the device. To remove it from the dashboard, use **Settings > Devices > Tills**.
+
+**Related:** [Set up a till](/till/set-up) · [Taking payment](/till/payments) · [Your devices](/devices/overview) · [Mollie](/intelligence/connect/mollie)

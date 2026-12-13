@@ -1,6 +1,6 @@
 ---
 title: "Products"
-description: "Your catalogue: products, prices, variants and barcodes."
+description: "Your catalogue: add and import products, set prices, costs and variants, fix barcodes and print shelf labels."
 ---
 
 **Where to find it:** Sidebar > **Products** (`/products`)
@@ -9,8 +9,89 @@ description: "Your catalogue: products, prices, variants and barcodes."
   <img src="/images/retail/products.jpg" alt="Products screen in Resk" />
 </Frame>
 
-## What you can do here
+Products is your shop's catalogue. Everything sold at the till, in your online shop and to trade accounts comes from here. Owners and managers add products, set prices and keep barcodes right.
 
-- Add and edit products
-- Import a catalogue
-- Set prices and barcodes
+## What you see
+
+- **Products**: how many products are in the catalogue.
+- **Average margin**: across your products, excluding VAT.
+- **Below target margin**: products earning less than their target.
+- **Barcodes to fix**: barcodes missing or failing the EAN-13 check.
+
+The **Catalogue** table shows each product with its category, **SKU and barcode** (or the number of variants), **Price**, **Cost**, **Margin**, **Stock** (the total across every location) and **Status**. If the product has a trade price, it shows under the price. Click the arrow to see its variants, or **Expand all**.
+
+Filter by category and by status (**Active**, **Archived** or **All**), or search by name, SKU or barcode.
+
+## Add a product
+
+<Steps>
+  <Step title="Open the editor">
+    Click **New product**.
+  </Step>
+  <Step title="Fill in the details">
+    Enter the **Name**, **Brand** and **Category**. Choose **Storage** (**Ambient**, **Chilled** or **Frozen**). For food, set the **Date on the pack** and **Shelf life (days)**.
+  </Step>
+  <Step title="Set the variants">
+    A product starts with one variant. To sell it in more than one version, add an option such as Size with its values. Every combination becomes a variant with its own **SKU**, **Barcode** and **Price**. Enter the barcode printed on the pack, or click **Generate** for an in-store one.
+  </Step>
+  <Step title="Add costs and suppliers">
+    Enter the cost, a target margin and the **Low at** level. Under **Supplier codes**, link each variant to a supplier with their code, pack size and cost; the preferred row is used for reorder suggestions.
+  </Step>
+  <Step title="Save">
+    Click **Create product**. Add images, a description, box sizes and search details in the same editor.
+  </Step>
+</Steps>
+
+<Note>Barcodes must be 8, 12 or 13 digits with a correct check digit, and no two products can share one.</Note>
+
+### Options worth knowing
+
+- **Use by** is the safety date: nothing is sold after it. **Best before** is the quality date. Receiving asks for this one date and labels print it.
+- **Track lots and expiry** makes receiving ask for a lot and use-by date. Lots are then sold oldest first from **Inventory > Batches**.
+- **Age check at the till** makes the till ask for an age check before it sells this product.
+- **Box sizes** let you sell or receive a product by the box, with its own barcode and price.
+
+## Import a catalogue
+
+<Steps>
+  <Step title="Open the import">
+    Click **Import CSV**.
+  </Step>
+  <Step title="Add your file">
+    **Paste CSV** or **Choose a file**. Use **Template** to see the columns. Use one row per variant.
+  </Step>
+  <Step title="Check and import">
+    Resk checks every row and shows **Looks right** or what is wrong. Tick **Only rows with problems** to fix them, then click **Import**.
+  </Step>
+</Steps>
+
+Rows with a SKU you already have update that variant. New SKUs are added. Stock on the file goes into the location shown.
+
+## Change prices and costs
+
+- **One product**: open its row menu and choose **Edit product**.
+- **Many at once**: click **Edit as grid** and type into the price, cost and low-stock cells. Margin updates as you type. Save when done.
+- **Selected products**: tick them and click **Edit** to change prices by a percentage, set a target margin or a low-stock level.
+
+## Print shelf labels
+
+Tick products and click **Print labels**, or choose **Print labels** in a product's menu. See [Labels](/retail/labels).
+
+## Archive a product
+
+Choose **Archive** in the row menu. It no longer shows in stock or at the till. Find it with the **Archived** filter and **Restore** it any time. **Duplicate** makes a copy to start a similar product; check the barcodes before you print labels.
+
+## More catalogue tools
+
+- **Catalogue setup**: brands, categories and units.
+- **Product images**: add images to many products at once from files.
+- **Export**: download the catalogue as CSV or PDF.
+- **Share catalogue to group sites**: if your business has several shops, head office can copy its catalogue to the others.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Inventory" href="/retail/inventory">Stock levels, counts and movements.</Card>
+  <Card title="Labels" href="/retail/labels">Shelf, food and custom labels.</Card>
+  <Card title="Goods in and suppliers" href="/retail/goods-in">Receive deliveries.</Card>
+</Columns>

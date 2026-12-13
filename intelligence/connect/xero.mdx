@@ -1,6 +1,6 @@
 ---
 title: "Xero"
-description: "Send sales, invoices and payments to Xero."
+description: "Connect Xero so each day's restaurant sales go to Xero as one invoice, ready for your accountant."
 ---
 
 **Where to find it:** **Connect** > Xero
@@ -9,7 +9,58 @@ description: "Send sales, invoices and payments to Xero."
   <img src="/images/intelligence/connect/xero.jpg" alt="Xero screen in Resk" />
 </Frame>
 
-## What you can do here
+The **Xero** card, under **Accounting**, sends your daily sales to Xero. It is for restaurants, and only owners and managers who can manage connections can link it.
 
-- Connect Xero
-- Fix items Xero rejected in **Money**
+## What gets sent
+
+Every night after midnight, Resk sends the previous day's sales to Xero as one sales invoice to the contact **Daily Sales Guest**. The invoice splits the day into:
+
+- **Food Sales**
+- **Tax Collected**
+- **Tips / Service Charge**
+
+Resk sends a daily total, not each order. Nothing else in Xero is changed.
+
+## Connect Xero
+
+<Steps>
+  <Step title="Start">
+    Click **Connect** on the **Xero** card. The window shows the steps **Sign in to Xero**, **Checking** and **Connected**.
+  </Step>
+  <Step title="Continue to Xero">
+    Click **Continue to Xero**. Sign in to Xero and allow access.
+  </Step>
+  <Step title="Wait for the check">
+    Xero sends you back to Resk. The window shows **Confirming with Xero**, then **Xero is connected.**
+  </Step>
+</Steps>
+
+The card moves to **Connected** and shows when the last daily export ran.
+
+## Check the daily exports
+
+If a day did not reach Xero, the card shows **Needs attention** and lists **Failed export days** with their dates. Click **Details** to see the **Problem**.
+
+If Xero stopped accepting Resk, click **Reconnect** on the card and sign in to Xero again.
+
+<Check>
+For refunds that need correcting in Xero, see **Xero refunds** under **Money > Payments**, if your restaurant has it.
+</Check>
+
+## Disconnect Xero
+
+Resk has no disconnect button for Xero. A connected Xero card offers **Reconnect** instead, to sign in again. To stop Resk sending invoices, remove Resk's access from your Xero account.
+
+## If something goes wrong
+
+- **Xero has not confirmed the connection yet**: click **Check again**, or **Sign in again**.
+- **The provider did not complete authorization**: you stopped on Xero's screen. Click **Connect** to start again.
+- **The Connect button is greyed out**: Xero is for restaurants, and needs permission to manage connections.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Money" href="/restaurant/money" />
+  <Card title="Reports" href="/intelligence/reports" />
+  <Card title="How Connect works" href="/intelligence/connect/overview" />
+</Columns>

@@ -1,6 +1,6 @@
 ---
 title: "Counts and movements"
-description: "Stock counts and every movement."
+description: "Count each zone of the warehouse with a scanner, find shrink, and see every unit that moved in or out."
 ---
 
 **Where to find it:** **Wholesale > Stock > Counts**
@@ -9,7 +9,58 @@ description: "Stock counts and every movement."
   <img src="/images/wholesale/counts.jpg" alt="Counts and movements screen in Resk" />
 </Frame>
 
-## What you can do here
+**Counts** is where you check the shelves against what Resk expects. **Movements**, next to it in the Stock group, is the log of where goods came from and where they went. Both work the same way in **Inventory** on the main dashboard.
 
-- Run a count
-- See every stock movement
+## What you see on Counts
+
+Pick the location at the top. The cards show:
+
+- **Last count**: when this location was last counted.
+- **Counts**: how many counts have been done here.
+- **Shrink found**: counted minus expected, at cost. A minus figure means stock is missing.
+- **Zones not counted**: zones that have never had a count.
+
+The **Zones** tab shows one card per zone (for example Stockroom) with the number of products, when it was **Last counted** and its **Variance**. The **History** tab lists past counts: when, how many lines, lines off, variance at cost and who counted. Open one to see every line it checked.
+
+## Set up zones
+
+Click **Edit zones** to add or rename the zones of your warehouse and put them in walk order. Each product sits in one zone at each location, so each zone gets its own count sheet.
+
+## Count a zone
+
+<Steps>
+  <Step title="Start the count">
+    On the **Zones** tab, click **Start count** on the zone's card.
+  </Step>
+  <Step title="Scan or type">
+    Scan each item. An item barcode adds one; a box barcode adds that box size. Or type the count on each line. Use **Skip line** for anything you cannot count now.
+  </Step>
+  <Step title="Check the variances">
+    Each line shows whether it **Matches expected stock** or the difference. Lines that need a look are marked **Needs correction**.
+  </Step>
+  <Step title="Submit">
+    Click **Submit count**. On hand becomes what you counted, and the difference is recorded.
+  </Step>
+</Steps>
+
+<Note>Counts change on-hand totals only. Lot quantities follow deliveries and write-offs, so a count does not change which batches are on the shelf.</Note>
+
+## See every movement
+
+Open **Movements** in the Stock group. **Stock movements** lists where goods came from and where they went, newest first: **When / movement**, **Product**, **From**, **To**, **Items** and **Supplier / cost**.
+
+- Choose a product and a date range with **Movements from** and **Movements through**.
+- Click a row to open its **Stock trace**: the supplier, lot, location, item change and cost per item for that stock.
+- **Adjust stock** and **Write off** sit at the top for quick corrections.
+
+<Note>Reserving stock for a trade order does not move goods, so reservations are not on this list. Stock moves when an order is collected.</Note>
+
+If your shops ask the warehouse for stock from the till, their requests also show at the top of **Movements**, ready to accept and send.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Stock levels and receiving" href="/wholesale/stock">Stock at each location and deliveries in.</Card>
+  <Card title="Batches, trace and recall" href="/wholesale/batches">Lots, holds and recalls.</Card>
+  <Card title="Retail inventory" href="/retail/inventory">The same tools in the main dashboard.</Card>
+</Columns>

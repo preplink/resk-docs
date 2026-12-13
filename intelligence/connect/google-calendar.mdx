@@ -1,6 +1,6 @@
 ---
 title: "Google Calendar"
-description: "Sync bookings with Google Calendar."
+description: "Connect Google Calendar so Resk checks your free times and adds, moves and cancels bookings in your calendar."
 ---
 
 **Where to find it:** **Connect** > Google Calendar
@@ -9,7 +9,49 @@ description: "Sync bookings with Google Calendar."
   <img src="/images/intelligence/connect/google-calendar.jpg" alt="Google Calendar screen in Resk" />
 </Frame>
 
-## What you can do here
+The **Google Calendar** card, under **Calendar**, links a Google calendar to Resk. When it is connected, Resk checks the calendar for free and busy times before it offers a booking, and adds, moves or cancels the matching event in your calendar when a booking is made, changed or cancelled.
 
-- Connect a calendar
-- Choose which bookings sync
+## Connect Google Calendar
+
+<Steps>
+  <Step title="Start">
+    Click **Connect** on the **Google Calendar** card. The window shows the steps **Sign in to Google Calendar**, **Checking** and **Connected**.
+  </Step>
+  <Step title="Continue to Google">
+    Click **Continue to Google Calendar**. Sign in with the Google account that holds your calendar and allow access.
+  </Step>
+  <Step title="Wait for the check">
+    You come back to Connect. Resk shows **Confirming with Google Calendar** while it checks, then **Google Calendar is connected.**
+  </Step>
+</Steps>
+
+The card then moves to **Connected** and shows when it last synced. Click **Details** to see its status and what Resk can do with it.
+
+## Disable Google Calendar
+
+<Steps>
+  <Step title="Find the card">
+    Go to **Connected** and find **Google Calendar**.
+  </Step>
+  <Step title="Disable">
+    Click **Disable**.
+  </Step>
+  <Step title="Confirm">
+    Click **Disable** in the confirmation. Resk stops reading your calendar and bookings stop syncing to it. Your Google account is not changed, and you can connect again any time.
+  </Step>
+</Steps>
+
+## If something goes wrong
+
+- **Google Calendar has not confirmed the connection yet**: click **Check again**, or **Sign in again**.
+- **The provider did not complete authorization**: you stopped on Google's screen. Start again from **Connect**.
+- **Needs attention** on the card: click **Reconnect** and sign in again.
+- **The button is greyed out**: ask an owner or manager to connect it.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Bookings" href="/growth/bookings" />
+  <Card title="AI phone agent" href="/growth/phone-agent" />
+  <Card title="How Connect works" href="/intelligence/connect/overview" />
+</Columns>

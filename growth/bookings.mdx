@@ -1,6 +1,6 @@
 ---
 title: "Bookings and waitlist"
-description: "Reservations, the waitlist and your public booking page."
+description: "Take, seat and manage table bookings, walk-ins, deposits and the waitlist."
 ---
 
 **Where to find it:** Sidebar > **Bookings** (`/growth/bookings`)
@@ -9,8 +9,87 @@ description: "Reservations, the waitlist and your public booking page."
   <img src="/images/growth/bookings.jpg" alt="Bookings and waitlist screen in Resk" />
 </Frame>
 
-## What you can do here
+Bookings is your reservation book. Front-of-house staff use it through service to see who is coming, seat guests, add walk-ins and keep the waitlist moving. Bookings from your website, the phone, the AI phone agent and staff all land here.
 
-- Take and change bookings
-- Manage the waitlist
-- Share your booking page and widget
+Where it sits depends on your sidebar:
+
+- **Manager-first sidebar:** **Operations > Bookings**.
+- **Classic sidebar:** **Marketing > Take demand > Bookings**.
+
+<Note>Bookings are for restaurants. A shop that opens this page sees **Bookings are for restaurants**: shops take click and collect orders in Orders instead.</Note>
+
+## What you see
+
+- **Header:** **Bookings** with the number of bookings and covers, plus **Waitlist**, the **List** and **Timeline** views, **Export**, **Walk-in** and **Add booking**.
+- **Day summary:** lunch covers, dinner covers, how many bookings are **to confirm**, and **deposits waiting**.
+- **Filters:** **Search bookings...**, status chips (**All**, **Confirmed**, **Seated**, **Completed** and others when they have bookings), and the day: **Yesterday**, **Today**, **Tomorrow** or **All dates**.
+- **The list:** **Time**, **Guest** (with phone number and any dietary note or occasion), **Party**, **Table**, **Status** and **Came from**, such as **Website**, **Phone**, **Phone agent**, **Walk-in** or **Added by staff**.
+
+**Timeline** shows the same bookings laid out by time and table.
+
+## Add a booking
+
+<Steps>
+  <Step title="Open the form">
+    Click **Add booking**.
+  </Step>
+  <Step title="Enter the guest">
+    Fill in the **Guest name** and **Phone** (both required), and optionally **Email**, **Dietary notes** and **Occasion**.
+  </Step>
+  <Step title="Pick the time">
+    Set the **Date**, **Time**, **Party size** and **Duration (minutes)**. Resk tells you whether the time is available. Choose a **Table**, or leave it to **Assign automatically**. You can also set a **Minimum spend**.
+  </Step>
+  <Step title="Save">
+    Click **Create booking**, then confirm. Availability is checked again when you save, and your booking automations (such as a confirmation message) may run.
+  </Step>
+</Steps>
+
+## Seat a walk-in
+
+Click **Walk-in**. The guest name defaults to "Walk-in". Enter the party size and table, then click **Create and seat**. The guest is booked and seated in one step.
+
+## Move a booking through service
+
+The button on each row moves the booking to its next step:
+
+- **Seat** a confirmed booking when the guest arrives.
+- **Complete** a seated booking when the table leaves.
+- **Confirm** a booking that is waiting to be confirmed once its deposit is paid.
+
+The **...** menu on a row has **Open booking**, **Edit booking**, **Assign table**, **Mark no-show**, **Release to waitlist** and **Cancel booking**.
+
+<Warning>Cancelling asks for a reason and may run your cancellation automations. Completed, cancelled and no-show bookings cannot be edited.</Warning>
+
+## Handle deposits
+
+When a booking needs a deposit, the booking shows whether the **Deposit** is paid.
+
+- **Release to waitlist** is for a booking whose deposit was never paid. It cancels the booking and offers the table to the first guest on the waitlist who fits.
+- **Refund deposit** in an open booking sends money back to the guest. Choose the full deposit or **Part of it**, enter **How much** and a **Reason**, then click **Refund to the guest**.
+
+<Note>If a refund is not confirmed straight away, do not send another. Use **Try the refund again**: it repeats the same request, so the guest is not refunded twice.</Note>
+
+## Use the waitlist
+
+Click **Waitlist** to see guests waiting for a table on a service date.
+
+<Steps>
+  <Step title="Add a guest">
+    Click **Add guest**, enter the **Guest name**, **Phone**, **Party size**, **Service date** and **Preferred time**, and click **Add to waitlist**.
+  </Step>
+  <Step title="Offer a slot">
+    Open the entry and click **Offer a slot**. Pick the **Offer time** and how long the offer lasts (**Expires after (minutes)**), then click **Record offer**. No message is sent: contact the guest yourself.
+  </Step>
+  <Step title="Book them in">
+    When the guest says yes, click **Create booking** on the entry. Or click **Cancel entry** if they no longer need a table.
+  </Step>
+</Steps>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="AI phone agent" href="/growth/phone-agent">Take bookings on the phone.</Card>
+  <Card title="Tables" href="/restaurant/tables">Floor plan and table setup.</Card>
+  <Card title="Customers" href="/growth/customers">Guest history and notes.</Card>
+  <Card title="Offers and recovery" href="/growth/offers">Rebook guests after a no-show.</Card>
+</Columns>

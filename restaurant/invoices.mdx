@@ -1,15 +1,128 @@
 ---
 title: "Invoices"
-description: "Invoices you send and receive."
+description: "Send invoices with a card payment link, track who opened and paid them, send reminders and print quotes."
 ---
 
-**Where to find it:** Sidebar > **Invoices** or **Money > Invoices**
+**Where to find it:** **Money > Invoices**
 
 <Frame>
   <img src="/images/restaurant/invoices.jpg" alt="Invoices screen in Resk" />
 </Frame>
 
-## What you can do here
+Invoices are for anything paid later: catering, events, private hire, trade orders. Each invoice carries a link so the customer can pay by card, and you see when they open it. Depending on how your dashboard is laid out, invoices sit in the **Invoices** tab of **Money** or on their own **Invoices** page in the sidebar. Both show the same thing.
 
-- Create and send an invoice
-- Track what is paid
+## What you see
+
+Two views sit at the top: **Invoices** and **Quotes**. Beside them are **Settings** and **New invoice** (or **New quote** on the Quotes view).
+
+The four figures at the top of **Invoices**:
+
+- **Owed to you**: the total of invoices still open, with how many.
+- **Overdue**: the total past its due date. When it fits, the names of late customers are listed.
+- **Paid, last 30 days**: what customers paid on invoices in the last 30 days.
+- **Opened, not paid**: open invoices the customer has looked at, and how many are not opened yet.
+
+**Sent invoices** lists every invoice sent from here or from the till, newest first, with **Invoice**, **Customer**, **Issued**, **Due**, **Amount** and **Status**. Under the status you see whether the customer opened it, and how many times.
+
+## Connect a payment provider first
+
+If no card provider is connected, a banner says **Invoices carry a payment link, so connect a card provider before sending one.** and **New invoice** is greyed out. Click **Open payment setup** to connect one. You can still print quotes without a provider.
+
+## Send an invoice
+
+<Steps>
+  <Step title="Start a new invoice">
+    Click **New invoice**.
+  </Step>
+  <Step title="Fill in Bill to">
+    Type the customer's **Name**. Resk suggests saved customers and people you invoiced before. Pick one to fill in their **Email** and **Phone**, or type them in.
+  </Step>
+  <Step title="Add items">
+    Under **Items**, type what you are charging for or search your menu, then set the quantity and **Price**. Click **Add an item** for more lines and **Add detail** for a line of detail under an item, such as dates.
+  </Step>
+  <Step title="Add a note">
+    Under **Note**, add payment terms, a PO number or anything else the customer needs.
+  </Step>
+  <Step title="Choose how it is sent">
+    Under **Sending**, pick **Due in** (7, 14, 30, 60 or 90 days). The payment link works until the due date. Tick **Email**, **SMS** or both under **Send by**. If you have more than one provider, choose one under **Paid through**.
+  </Step>
+  <Step title="Send it">
+    Check the preview on the right and the **To collect** total, then click **Send invoice**.
+  </Step>
+</Steps>
+
+After sending, Resk confirms who it went to. If it could not be delivered, the screen says **Invoice ready**: click **Copy payment link** and send it to the customer yourself.
+
+<Note>
+An invoice needs at least one item with a name and a price. If you send by email it needs a valid email address, and by SMS a phone number.
+</Note>
+
+## Open an invoice
+
+Click a row to open it. You see its status, the due date and these actions:
+
+- **Send a reminder**: sends the customer a reminder now.
+- **Copy pay link**: copies the payment link.
+- **Edit**: change an invoice that is unpaid and still open. Click **Save and send again** to send the new version.
+- **Send again**: sends an invoice again once its link has closed.
+
+**Where it stands** shows when it was **Sent**, **Opened**, **Due**, how many **Reminders** went out and when it was **Paid**. Below that, **See the page they pay on** opens the customer's payment page, **Print or save as PDF** prints it, and **Send a copy as a new invoice** starts a new invoice with the same details.
+
+<Check>
+You can also send a reminder straight from the list: click **Remind** on any open invoice.
+</Check>
+
+## How invoices get marked paid
+
+There is no button to mark an invoice paid. When the customer pays through the link, the status changes to **Paid** on its own and the paid date shows on the invoice.
+
+## Cancel an invoice
+
+Open the invoice and click **Cancel this invoice**, then **Cancel invoice** to confirm. The payment link stops working and no more reminders go out.
+
+<Warning>
+Cancelling cannot be undone. Click **Keep it** if you change your mind before confirming.
+</Warning>
+
+## Find an invoice
+
+Use **Search invoices**, filter by status (**Any status**, **Open (unpaid or late)**, or a single status such as **Overdue** or **Paid**) and by date issued (**Any time**, **Today**, **Last 7 days**, **Last 30 days** or **Custom dates**). Click **Export** to download the invoices shown.
+
+## Print a quote
+
+A quote prices a job before you invoice it. It prints or saves as a PDF for the customer to keep. Resk does not send or store quotes.
+
+<Steps>
+  <Step title="Start a quote">
+    Open **Quotes** and click **New quote**, or switch to **Quote** at the top of a new invoice.
+  </Step>
+  <Step title="Fill it in">
+    Add the customer under **Prepared for**, then **Items** and a **Note**.
+  </Step>
+  <Step title="Print it">
+    Click **Print quote**. A printable copy opens, ready to print or save as a PDF.
+  </Step>
+</Steps>
+
+The **Quotes** list only shows quotes printed in this browser. When the customer agrees, create the invoice with **New invoice**. There is no button to turn a quote into an invoice.
+
+## Change invoice settings
+
+Click **Settings** beside **New invoice**. These apply to every new invoice, here and on the till.
+
+- **New invoices**: the default **Payment due** period, a **Note on every invoice**, and whether to **Send by email** and **Send by SMS**.
+- **Reminders**: switch on **Remind customers automatically**, then set **First after (days)**, **Then every (days)** (up to 30) and **At most** (up to 10 reminders). Reminders only go to customers whose invoice is still unpaid.
+
+Click **Save settings**. Currency and payment providers are set in **Money > Settings**.
+
+<Note>
+You need payment access to see invoices, and payment management access to send, change or cancel them. Ask the owner if a button is missing.
+</Note>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Money" href="/restaurant/money">Payment links, payouts and payment setup.</Card>
+  <Card title="Catering" href="/restaurant/catering">Catering orders.</Card>
+  <Card title="Customers" href="/growth/customers">Saved customer details.</Card>
+</Columns>

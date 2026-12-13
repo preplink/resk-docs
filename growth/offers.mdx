@@ -1,6 +1,6 @@
 ---
 title: "Offers and recovery"
-description: "Offers that bring customers in, and recovery for lost orders and no-shows."
+description: "Create promo codes and offers, choose where they work, and set up follow-ups for missed calls and no-shows."
 ---
 
 **Where to find it:** **Growth > Offers** and **Recovery**
@@ -9,7 +9,89 @@ description: "Offers that bring customers in, and recovery for lost orders and n
   <img src="/images/growth/offers.jpg" alt="Offers and recovery screen in Resk" />
 </Frame>
 
-## What you can do here
+**Offers and promo codes** is where you create discount codes customers type at checkout, and see how often each one is used. **Recovery** follows up with customers after a missed call, an unfinished call or a no-show. Both sit under **Marketing > Take demand** in the sidebar.
 
-- Create an offer
-- Recover deposits and abandoned orders
+<Note>If your restaurant uses the Manager-first sidebar (no **Marketing** group), opening Offers takes you to the [Manager](/intelligence/manager/overview), which lists your live offers and promo codes. Recovery results show on **Performance > Recovery**.</Note>
+
+## What you see
+
+- **Search offers or codes...** finds an offer by name or code.
+- Status filters: **All**, and any of **Draft**, **Active**, **Scheduled**, **Paused**, **Expired** and **Ended** that have offers in them.
+- The table: **Offer** (name and discount), **Code**, **Rules** (such as "All products, Minimum €60"), **Ends**, **Used** and **Status**.
+
+Click an offer to open it. The panel shows **Performance** (how many times it was used and its limits), **Details** (status, start, end and rules) and **Share**, with **Copy code**. For restaurants it also shows **Channels**: where the offer is live and when it was last checked.
+
+## Create an offer
+
+<Steps>
+  <Step title="Start a new offer">
+    Click **New offer**.
+  </Step>
+  <Step title="Name it and pick the code">
+    Fill in **Offer name** and **Code**. Codes are saved in capitals.
+  </Step>
+  <Step title="Set the discount">
+    Under **Discount**, choose **Percentage off** or **Fixed amount off**, then enter the value. A percentage cannot be more than 100.
+  </Step>
+  <Step title="Add limits">
+    Set a **Minimum spend** and a **Usage limit** (the total number of uses). Shops can also set **Per customer**. Leave a limit blank for no cap.
+  </Step>
+  <Step title="Set the dates">
+    Optionally set **Starts** and **Ends**, in your business time zone. The end must be after the start.
+  </Step>
+  <Step title="Choose where it works">
+    Shops pick **Works on**: **Till and online shop**, **Till only** or **Online shop only**, and whether to **List on the online shop**. Restaurants pick an **Audience** (such as **Everyone**, **New guests** or **Birthdays this week**), the **Currency** and an **Offer description**.
+  </Step>
+  <Step title="Save">
+    Click **Save draft**. Restaurant offers are saved as drafts. Shop offers are saved switched off, until you switch them on.
+  </Step>
+</Steps>
+
+## Switch an offer on
+
+- **Shops:** click **Switch on** on the row (or **Resume** for an offer that ran before), then confirm. Click **Pause** to stop it at checkout.
+- **Restaurants:** open the **...** menu and click **Publish**. Tick the channels: **Website**, **Online ordering and till**, **Uber Eats** or **Deliveroo**, then click **Publish offer**. Publishing does not send any text messages.
+
+<Warning>For restaurants, a code only works at the till when the offer is published to **Online ordering and till**. Leave it off and staff cannot enter the code at the till.</Warning>
+
+## How codes apply
+
+- The discount, rounding and tax are worked out at checkout by the till or online shop.
+- A shop code that is not listed on the online shop still works when a shopper types it.
+- An offer stops working when it reaches its end date (**Expired**), its usage limit, or when you end it.
+- The per customer limit cannot be higher than the total usage limit.
+
+## Change, copy or end an offer
+
+Use the **...** menu on a row:
+
+- **Edit:** shop offers can be edited any time. Restaurant offers can only be edited while they are drafts. To change a published one, use **Duplicate as draft**.
+- **Duplicate as draft:** makes a copy with a blank code. Shop offers limited to selected products cannot be duplicated.
+- **Copy code:** copies the code to share.
+- **End now:** customers can no longer use the offer. This cannot be undone.
+- **Delete:** only for restaurant drafts that were never used. Shop offers are paused or ended instead.
+
+An existing start date, end date or usage cap cannot be cleared. Duplicate the offer to start again with new dates.
+
+## Set up recovery
+
+Open **Recovery** from **Marketing > Take demand**. The rules you can switch on are:
+
+- **Text back missed calls**
+- **Follow up unresolved calls**
+- **Rebook after a no-show**
+- **Booking reminders**
+
+Save your choices. The top of the page shows the last 30 days: what was **Recovered**, the **Recovery rate** and the messages delivered.
+
+To send a one-off follow-up, click **Schedule follow-up**, choose the customer and the call or booking it follows, pick an approved message and a future time, then click **Review and schedule**. Use **Cancel pending follow-ups** to stop messages that have not gone out. Messages already sending or sent cannot be recalled.
+
+<Note>Recovery sends text messages. If text messages are switched off for your business, the rules save but send nothing until they are switched on.</Note>
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Campaigns and automations" href="/growth/campaigns">Send a code to the right customers.</Card>
+  <Card title="Loyalty, rewards and referrals" href="/growth/loyalty">Points and rewards that bring people back.</Card>
+  <Card title="Online ordering" href="/growth/online-ordering">Where customers enter codes online.</Card>
+</Columns>

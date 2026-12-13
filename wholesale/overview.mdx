@@ -1,15 +1,68 @@
 ---
 title: "Wholesale on Resk"
-description: "Trade orders, deliveries, stock and money for wholesalers."
+description: "Sell to trade customers: accounts, orders, picking, deliveries, invoices, payments and stock in one workspace."
 ---
 
 **Where to find it:** Sidebar > **Wholesale** (opens its own sidebar)
 
-<Frame>
-  <img src="/images/wholesale/overview.jpg" alt="Wholesale on Resk screen in Resk" />
-</Frame>
 
-## What you can do here
+Wholesale is where a shop or distributor sells to other businesses on account. Office staff take orders and chase money, the floor team picks and packs, and drivers deliver. Everything a trade customer buys comes from the same stock as your shop and till.
 
-- Turn Wholesale on in **Settings > Wholesale**
-- Go back to the main dashboard with the **Resk** link
+<Note>
+Wholesale is only switched on for some businesses, and only for shops (not restaurants). If you do not see **Wholesale** under **Operations** in the sidebar, or the page says "Wholesale is not available for this business yet", contact Resk to ask for it.
+</Note>
+
+## What you see
+
+Opening **Wholesale** swaps the main sidebar for the Wholesale one. Click **Resk** at the top to go back to the main dashboard. The sidebar is grouped by job:
+
+- **Today**: **Day** (what was ordered, collected, invoiced and paid on one day), **Needs someone** (work waiting for a person) and **Floor** (the picking tablet).
+- **Sell**: **Orders**, **Deliveries** and **Trade accounts**.
+- **Money**: **Cheques** and **Ageing**.
+- **Stock**: **Stock levels**, **Receive stock**, **Purchase orders**, **Batches and lots**, **Counts**, **Movements**, **Suppliers**, **Labels**, **Stock holds**, **Trace** and **Recall**.
+- **More**: **Reports**, and **DRS** if you sell drinks in deposit containers.
+
+You only see the entries your role allows. A number next to an entry shows work waiting: orders waiting for a check, jobs that need someone, or accounts on hold.
+
+## Turn wholesale on
+
+Once Wholesale is available for your business, the owner, or anyone with access to wholesale settings, switches it on.
+
+<Steps>
+  <Step title="Open the settings">
+    Go to **Settings > Wholesale** and stay on the **General** tab.
+  </Step>
+  <Step title="Switch on Sell wholesale">
+    Turn on **Sell wholesale** and check the **Currency**. It must match your shop currency.
+  </Step>
+  <Step title="Add what you sell">
+    On the **Catalogue** tab, turn on each product trade accounts can order and set a wholesale price if it differs from the shop price.
+  </Step>
+  <Step title="Add your first trade account">
+    Go to **Wholesale > Trade accounts** and click **Add trade account**.
+  </Step>
+</Steps>
+
+<Warning>The wholesale currency cannot change once a trade account exists.</Warning>
+
+If you turn **Sell wholesale** off later, no new wholesale orders can be placed. Existing orders stay readable and can still be cancelled.
+
+## How an order moves
+
+1. Someone places an order for a trade account. Stock is reserved at one location.
+2. The floor picks it and marks it packed.
+3. A second person checks the pick.
+4. The order is collected by the customer or goes out on a delivery run. Stock comes off at that point.
+5. An invoice is raised, either automatically on collection or by hand.
+6. You record the payment against the invoice.
+
+Each step has its own page in this section.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Orders" href="/wholesale/orders">Take, edit, pick, check and invoice trade orders.</Card>
+  <Card title="Trade accounts" href="/wholesale/trade-accounts">Customers, credit limits, statements and buyers.</Card>
+  <Card title="Wholesale settings" href="/wholesale/settings">Catalogue, price lists, departments and credit control.</Card>
+  <Card title="Deliveries" href="/wholesale/deliveries">Plan runs and deliver stop by stop.</Card>
+</Columns>
