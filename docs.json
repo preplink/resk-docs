@@ -1,54 +1,299 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
+  "theme": "almond",
   "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "Resk Help Center",
+  "description": "Guides for every part of Resk: the Manager, Growth, Operations, the till and your devices.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#D93F1D",
+    "light": "#EC7A4B",
+    "dark": "#B42E1A"
   },
-  "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
+  "background": {
+    "color": {
+      "light": "#FFFFFF",
+      "dark": "#0C0C0D"
     }
   },
+  "favicon": "/favicon.png",
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/logo/light.png",
+    "dark": "/logo/dark.png",
+    "href": "https://resk.ai"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Get started",
+        "groups": [
+          {
+            "group": "Welcome",
+            "pages": [
+              "index",
+              "get-started/what-is-resk"
+            ]
+          },
+          {
+            "group": "Set up your business",
+            "pages": [
+              "get-started/create-account",
+              "get-started/guided-setup",
+              "get-started/launch-checklist"
+            ]
+          },
+          {
+            "group": "Find your way around",
+            "pages": [
+              "get-started/dashboard",
+              "get-started/multiple-sites",
+              "get-started/mobile-app"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Intelligence",
+        "groups": [
+          {
+            "group": "Manager",
+            "pages": [
+              "intelligence/manager/overview",
+              "intelligence/manager/brief",
+              "intelligence/manager/approvals",
+              "intelligence/manager/records",
+              "intelligence/manager/on-its-own",
+              "intelligence/manager/whatsapp",
+              "intelligence/manager/autonomy",
+              "intelligence/manager/memory"
+            ]
+          },
+          {
+            "group": "Insights",
+            "pages": [
+              "intelligence/performance",
+              "intelligence/reports"
+            ]
+          },
+          {
+            "group": "Connect",
+            "pages": [
+              "intelligence/connect/overview",
+              "intelligence/connect/delivery",
+              "intelligence/connect/payments",
+              "intelligence/connect/mollie",
+              "intelligence/connect/stripe",
+              "intelligence/connect/xero",
+              "intelligence/connect/whatsapp",
+              "intelligence/connect/meta",
+              "intelligence/connect/tiktok",
+              "intelligence/connect/google-business-profile",
+              "intelligence/connect/google-search-console",
+              "intelligence/connect/google-calendar",
+              "intelligence/connect/hubrise",
+              "intelligence/connect/coming-soon"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Growth",
+        "groups": [
+          {
+            "group": "Be found",
+            "pages": [
+              "growth/website",
+              "growth/social",
+              "growth/ai-visibility",
+              "growth/reviews"
+            ]
+          },
+          {
+            "group": "Take demand",
+            "pages": [
+              "growth/phone-agent",
+              "growth/calls",
+              "growth/bookings",
+              "growth/events",
+              "growth/online-ordering",
+              "growth/offers"
+            ]
+          },
+          {
+            "group": "Bring them back",
+            "pages": [
+              "growth/customers",
+              "growth/campaigns",
+              "growth/loyalty",
+              "growth/inbox"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Operations",
+        "groups": [
+          {
+            "group": "Restaurant",
+            "pages": [
+              "restaurant/overview",
+              "restaurant/orders",
+              "restaurant/delivery",
+              "restaurant/menu",
+              "restaurant/tables",
+              "restaurant/inventory",
+              "restaurant/suppliers",
+              "restaurant/staff",
+              "restaurant/money",
+              "restaurant/invoices",
+              "restaurant/catering",
+              "restaurant/settings"
+            ]
+          },
+          {
+            "group": "Retail",
+            "pages": [
+              "retail/overview",
+              "retail/products",
+              "retail/inventory",
+              "retail/goods-in",
+              "retail/labels",
+              "retail/storefront",
+              "retail/settings"
+            ]
+          },
+          {
+            "group": "Wholesale",
+            "pages": [
+              "wholesale/overview",
+              {
+                "group": "Today",
+                "pages": [
+                  "wholesale/day",
+                  "wholesale/floor"
+                ]
+              },
+              {
+                "group": "Sell",
+                "pages": [
+                  "wholesale/orders",
+                  "wholesale/deliveries",
+                  "wholesale/trade-accounts"
+                ]
+              },
+              {
+                "group": "Money",
+                "pages": [
+                  "wholesale/money"
+                ]
+              },
+              {
+                "group": "Stock",
+                "pages": [
+                  "wholesale/stock",
+                  "wholesale/batches",
+                  "wholesale/counts"
+                ]
+              },
+              {
+                "group": "More",
+                "pages": [
+                  "wholesale/reports",
+                  "wholesale/settings"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Till and devices",
+        "groups": [
+          {
+            "group": "Get started",
+            "pages": [
+              "till/overview",
+              "till/set-up"
+            ]
+          },
+          {
+            "group": "Selling",
+            "pages": [
+              "till/restaurant",
+              "till/retail",
+              "till/register-only",
+              "till/payments"
+            ]
+          },
+          {
+            "group": "Shifts and reports",
+            "pages": [
+              "till/shifts",
+              "till/stock-at-the-till"
+            ]
+          },
+          {
+            "group": "Hardware",
+            "pages": [
+              "till/hardware",
+              "till/offline"
+            ]
+          },
+          {
+            "group": "Devices and apps",
+            "pages": [
+              "devices/overview",
+              "devices/android-tablet",
+              "devices/kiosk",
+              "devices/kitchen-screens",
+              "devices/table-tags",
+              "devices/desktop-app"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Account",
+        "groups": [
+          {
+            "group": "Team",
+            "pages": [
+              "account/team",
+              "account/roles",
+              "account/cashiers"
+            ]
+          },
+          {
+            "group": "Business and billing",
+            "pages": [
+              "account/business-settings",
+              "account/notifications",
+              "account/billing"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "account/faq",
+              "account/troubleshooting",
+              "account/glossary",
+              "account/contact"
+            ]
+          }
+        ]
+      }
+    ]
   },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "label": "Contact support",
+        "href": "mailto:support@resk.ai"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Open Resk",
+      "href": "https://app.resk.ai"
     }
   },
   "contextual": {
@@ -56,18 +301,271 @@
       "copy",
       "view",
       "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+      "claude"
     ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "website": "https://resk.ai"
     }
-  }
+  },
+  "seo": {
+    "metatags": {
+      "canonical": "https://support.resk.ai"
+    }
+  },
+  "redirects": [
+    {
+      "source": "/onboarding/account-and-login.html",
+      "destination": "/get-started/create-account"
+    },
+    {
+      "source": "/onboarding/first-week-checklist.html",
+      "destination": "/get-started/launch-checklist"
+    },
+    {
+      "source": "/onboarding/phone-number-and-forwarding.html",
+      "destination": "/growth/phone-agent"
+    },
+    {
+      "source": "/onboarding/team-invites-and-roles.html",
+      "destination": "/account/team"
+    },
+    {
+      "source": "/onboarding/data-and-knowledge-setup.html",
+      "destination": "/intelligence/manager/memory"
+    },
+    {
+      "source": "/onboarding/voice-capabilities-and-go-live.html",
+      "destination": "/growth/phone-agent"
+    },
+    {
+      "source": "/core/agent-and-voice.html",
+      "destination": "/growth/phone-agent"
+    },
+    {
+      "source": "/core/analytics.html",
+      "destination": "/intelligence/performance"
+    },
+    {
+      "source": "/core/billing.html",
+      "destination": "/account/billing"
+    },
+    {
+      "source": "/core/bookings.html",
+      "destination": "/growth/bookings"
+    },
+    {
+      "source": "/core/calls.html",
+      "destination": "/growth/calls"
+    },
+    {
+      "source": "/core/customers.html",
+      "destination": "/growth/customers"
+    },
+    {
+      "source": "/core/dashboard.html",
+      "destination": "/get-started/dashboard"
+    },
+    {
+      "source": "/core/integrations.html",
+      "destination": "/intelligence/connect/overview"
+    },
+    {
+      "source": "/core/messages.html",
+      "destination": "/growth/inbox"
+    },
+    {
+      "source": "/core/settings.html",
+      "destination": "/account/business-settings"
+    },
+    {
+      "source": "/core/tasks-and-follow-ups.html",
+      "destination": "/intelligence/manager/approvals"
+    },
+    {
+      "source": "/core/team.html",
+      "destination": "/account/team"
+    },
+    {
+      "source": "/core/google-actions-center.html",
+      "destination": "/intelligence/connect/google-business-profile"
+    },
+    {
+      "source": "/core/phone-numbers-and-outbound-calls.html",
+      "destination": "/growth/phone-agent"
+    },
+    {
+      "source": "/core/role-presets-and-permissions.html",
+      "destination": "/account/roles"
+    },
+    {
+      "source": "/general/calendar-and-integrations.html",
+      "destination": "/intelligence/connect/google-calendar"
+    },
+    {
+      "source": "/general/elyx-number-vs-your-number.html",
+      "destination": "/growth/phone-agent"
+    },
+    {
+      "source": "/general/notifications-and-sms.html",
+      "destination": "/account/notifications"
+    },
+    {
+      "source": "/general/public-site-and-qr-codes.html",
+      "destination": "/growth/website"
+    },
+    {
+      "source": "/general/availability-and-business-hours.html",
+      "destination": "/account/business-settings"
+    },
+    {
+      "source": "/general/bookings-and-services-overview.html",
+      "destination": "/growth/bookings"
+    },
+    {
+      "source": "/payments/overview.html",
+      "destination": "/intelligence/connect/payments"
+    },
+    {
+      "source": "/payments/mollie-connect.html",
+      "destination": "/intelligence/connect/mollie"
+    },
+    {
+      "source": "/payments/stripe-connect-status.html",
+      "destination": "/intelligence/connect/stripe"
+    },
+    {
+      "source": "/restaurant/",
+      "destination": "/restaurant/overview"
+    },
+    {
+      "source": "/restaurant/campaigns.html",
+      "destination": "/growth/campaigns"
+    },
+    {
+      "source": "/restaurant/delivery.html",
+      "destination": "/restaurant/delivery"
+    },
+    {
+      "source": "/restaurant/delivery-integrations.html",
+      "destination": "/intelligence/connect/delivery"
+    },
+    {
+      "source": "/restaurant/guests.html",
+      "destination": "/growth/customers"
+    },
+    {
+      "source": "/restaurant/inventory.html",
+      "destination": "/restaurant/inventory"
+    },
+    {
+      "source": "/restaurant/kitchen-display.html",
+      "destination": "/devices/kitchen-screens"
+    },
+    {
+      "source": "/restaurant/menu.html",
+      "destination": "/restaurant/menu"
+    },
+    {
+      "source": "/restaurant/orders.html",
+      "destination": "/restaurant/orders"
+    },
+    {
+      "source": "/restaurant/public-booking.html",
+      "destination": "/growth/bookings"
+    },
+    {
+      "source": "/restaurant/reservations.html",
+      "destination": "/growth/bookings"
+    },
+    {
+      "source": "/restaurant/waitlist.html",
+      "destination": "/growth/bookings"
+    },
+    {
+      "source": "/restaurant/restaurant-ai-and-core.html",
+      "destination": "/intelligence/manager/overview"
+    },
+    {
+      "source": "/restaurant/restaurant-dashboard-and-analytics.html",
+      "destination": "/intelligence/performance"
+    },
+    {
+      "source": "/restaurant/restaurant-settings.html",
+      "destination": "/restaurant/settings"
+    },
+    {
+      "source": "/restaurant/tables.html",
+      "destination": "/restaurant/tables"
+    },
+    {
+      "source": "/restaurant/sync-status-and-desktop-app.html",
+      "destination": "/devices/desktop-app"
+    },
+    {
+      "source": "/faq/",
+      "destination": "/account/faq"
+    },
+    {
+      "source": "/faq/account-and-billing-faq.html",
+      "destination": "/account/faq"
+    },
+    {
+      "source": "/faq/calls-and-quality-faq.html",
+      "destination": "/account/faq"
+    },
+    {
+      "source": "/faq/bookings-and-calendar-faq.html",
+      "destination": "/account/faq"
+    },
+    {
+      "source": "/faq/restaurant-faq.html",
+      "destination": "/account/faq"
+    },
+    {
+      "source": "/faq/garage-faq.html",
+      "destination": "/account/faq"
+    },
+    {
+      "source": "/faq/barber-faq.html",
+      "destination": "/account/faq"
+    },
+    {
+      "source": "/faq/troubleshooting.html",
+      "destination": "/account/troubleshooting"
+    },
+    {
+      "source": "/glossary.html",
+      "destination": "/account/glossary"
+    },
+    {
+      "source": "/how-to.html",
+      "destination": "/"
+    },
+    {
+      "source": "/todos.html",
+      "destination": "/"
+    },
+    {
+      "source": "/contact-and-escalation.html",
+      "destination": "/account/contact"
+    },
+    {
+      "source": "/garage/",
+      "destination": "/"
+    },
+    {
+      "source": "/garage/:slug*",
+      "destination": "/"
+    },
+    {
+      "source": "/barber/",
+      "destination": "/"
+    },
+    {
+      "source": "/barber/:slug*",
+      "destination": "/"
+    }
+  ]
 }

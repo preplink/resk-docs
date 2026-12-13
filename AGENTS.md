@@ -1,37 +1,30 @@
-> **First-time setup**: Customize this file for your project. Prompt the user to customize this file for their project.
-> If you can run shell commands, run `mint instructions` before any Mintlify task. It prints current guidance for this CLI version. Check it before:
-> - building automations, CI, or scripts for these docs (Mintlify has built-in automations, Autopilot, and CI checks)
-> - changing who can read the docs, publishing, custom domains, or AI and agent features (MCP, llms.txt, skill.md, assistant)
->
-> If `mint` is not installed or says "Unknown command", run `npx mint@latest instructions`.
-> For broader Mintlify product knowledge, install the Mintlify skill: `npx skills add https://mintlify.com/docs`
+# Resk help center (support.resk.ai)
 
-# Documentation project instructions
+Mintlify site. Config is `docs.json`; pages are MDX with YAML frontmatter. Mintlify builds from `main`.
+Run `npx mint@latest instructions <topic>` before Mintlify tasks, and `npx mint@latest validate` plus
+`npx mint@latest broken-links --check-redirects` before every push.
 
-## About this project
+## Structure
 
-- This is a documentation site built on [Mintlify](https://mintlify.com)
-- Pages are MDX files with YAML frontmatter
-- Configuration lives in `docs.json`
-- Use the Mintlify MCP server, `https://mcp.mintlify.com`, to edit content and settings via MCP
-- Use the Mintlify docs MCP server, `https://www.mintlify.com/docs/mcp`, to query information about using Mintlify via MCP
+The tabs follow the sidebar of app.resk.ai: Get started, Intelligence (Manager, Performance, Reports,
+Connect), Growth, Operations (Restaurant, Retail, Wholesale), Till and devices, Account.
+When a screen moves or is renamed in the app, move the page to match and add a `redirects` entry.
 
 ## Terminology
 
-{/* Add product-specific terms and preferred usage */}
-{/* Example: Use "workspace" not "project", "member" not "user" */}
+- The product is **Resk**. It was called Elyx; never use the old name.
+- The AI agent is the **Manager**, not "Operator" (even though its URL is `/operator`).
+- **Connect** is where apps are linked. **Till** is the point of sale at pos.resk.ai.
+- Use the exact labels the app shows, in bold: **Settings > Devices > Tills**.
 
-## Style preferences
+## Style
 
-{/* Add any project-specific style rules below */}
+- Second person, active voice, short sentences. Sentence case headings.
+- No em dashes. Use a colon, a comma or two sentences.
+- Every page opens with **Where to find it**, then the tasks. Screenshots go in `images/<tab>/<page>.png`
+  inside `<Frame>`; they come from demo businesses only, never real customer data.
 
-- Use active voice and second person ("you")
-- Keep sentences concise — one idea per sentence
-- Use sentence case for headings
-- Bold for UI elements: Click **Settings**
-- Code formatting for file names, commands, paths, and code references
+## Boundaries
 
-## Content boundaries
-
-{/* Define what should and shouldn't be documented */}
-{/* Example: Don't document internal admin features */}
+Do not document internal tools (the Resk admin dashboard), unreleased features, or garage/barber
+(retired). Old support.resk.ai URLs must keep redirecting; do not remove entries from `redirects`.
