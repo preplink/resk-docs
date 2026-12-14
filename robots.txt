@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /cdn-cgi/
+Disallow: /_next/
+Allow: /_next/image
+
+Sitemap: https://support.resk.ai/sitemap.xml
